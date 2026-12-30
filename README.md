@@ -162,7 +162,7 @@ python fast_reader.py --file chapters/ch5pl.txt --wpm 287
 | Path | Role |
 | :--- | :--- |
 | [`main.py`](main.py) | Orchestrates chapter loading, similarity matching, and interleaved output formatting |
-| [`algorithms.py`](algorithms.py) | `O(n log n)` Longest Increasing Subsequence & bidirectional anchor intersection (`prefect_match`) |
+| [`algorithms.py`](algorithms.py) | CSLS margin debiasing, `O(n log n)` bidirectional LIS anchors (`perfect_match`), local submatrix gap filling (`fill_in_gaps`), and Vecalign-style DP (`dp_align`) |
 | [`nlp.py`](nlp.py) | spaCy sentence segmentation (`en`, `pl`, `de`) and `MiniLM-L12-v2` cosine similarity |
 | [`get_chapter.py`](get_chapter.py) | Regex chapter extractors for the Polish and German full-book `.txt` files |
 | [`fast_reader.py`](fast_reader.py) | Bonus terminal RSVP speed reader with `--file` and `--wpm` flags |

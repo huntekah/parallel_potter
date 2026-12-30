@@ -1,84 +1,149 @@
-from typing import List, Tuple
+from typing import List, Sequence, Tuple
+import textwrap
 import torch
 from tqdm import tqdm
-import textwrap
 
-from nlp import (compare_embeddings, get_embeddings, sentence_transformer,
-                 split_to_sentences)
-from algorithms import longest_increasing_subsequence, prefect_match, fill_in_gaps
+from algorithms import (
+    AlignmentBlock,
+    argmax_matches,
+    coalesce_skips,
+    csls_similarity,
+    dp_align,
+    fill_in_gaps,
+    merge_adjacent_embeddings,
+    perfect_match,
+)
 from get_chapter import get_german_chapter, get_polish_chapter
+from nlp import compare_embeddings, get_embeddings, split_to_sentences
 
-# chapter_n = 9
-def match_by_sim_score(embeddings_learn, embeddings_known) -> List[Tuple[int,int]]:
+
+def compute_debiased_scores(embeddings_learn, embeddings_known, csls_k: int = 10):
+    """Compute CSLS-debiased similarity matrices for 1:1, 1:2, and 2:1 alignments."""
+    sims_11 = compare_embeddings(embeddings_learn, embeddings_known)
+    csls_11 = csls_similarity(sims_11, k=csls_k)
+
+    merged_learn = merge_adjacent_embeddings(embeddings_learn)
+    csls_12 = (
+        csls_similarity(compare_embeddings(merged_learn, embeddings_known), k=csls_k)
+        if len(merged_learn) > 0
+        else None
+    )
+
+    merged_known = merge_adjacent_embeddings(embeddings_known)
+    csls_21 = (
+        csls_similarity(compare_embeddings(embeddings_learn, merged_known), k=csls_k)
+        if len(merged_known) > 0
+        else None
+    )
+    return csls_11, csls_12, csls_21
+
+
+def align_sentences(
+    embeddings_learn,
+    embeddings_known,
+    csls_k: int = 10,
+    skip_penalty: float = -0.05,
+    use_anchor_gaps: bool = False,
+) -> List[AlignmentBlock]:
+    """Align target and known sentence embeddings using CSLS margin scoring and Vecalign-style DP.
+
+    By default runs globally optimal monotonic DP across 1:1, 1:2, 2:1, 1:0, and 0:1 moves.
+    Set `use_anchor_gaps=True` to lock bidirectional LIS anchors first and run local submatrix DP
+    inside each bounded gap via `fill_in_gaps`.
+    """
+    if len(embeddings_learn) == 0 and len(embeddings_known) == 0:
+        return []
+    if len(embeddings_learn) == 0:
+        return [AlignmentBlock(0, len(embeddings_known), 0, 0, "1:0")]
+    if len(embeddings_known) == 0:
+        return [AlignmentBlock(0, 0, 0, len(embeddings_learn), "0:1")]
+
+    csls_11, csls_12, csls_21 = compute_debiased_scores(
+        embeddings_learn, embeddings_known, csls_k=csls_k
+    )
+    if use_anchor_gaps:
+        best_l_matches, best_k_matches = argmax_matches(csls_11)
+        anchors = perfect_match(best_l_matches, best_k_matches)
+        return fill_in_gaps(
+            anchors, csls_11, csls_12, csls_21, skip_penalty=skip_penalty
+        )
+    return dp_align(csls_11, csls_12, csls_21, skip_penalty=skip_penalty)
+
+
+def match_by_sim_score(
+    embeddings_learn, embeddings_known, csls_k: int = 10
+) -> List[Tuple[int, int]]:
+    """Find monotonic 1:1 mutual-best-match anchors on CSLS-debiased similarities."""
     sims = compare_embeddings(embeddings_learn, embeddings_known)
-    # sims[l][k]
-    # sims[l][?] -> how l matches each of sentences from k
-    # sims[?][k] -> how known sentence k matches any of the learn sentences
-    # TODO MAY Switch dim 0 and dim 1, not sure if correct.
-    best_k_matches = list(map(int,torch.argmax(sims,dim=1))) # best k matches for each of l. max for each row
-    best_l_matches = list(map(int,torch.argmax(sims,dim=0))) # max for each column
+    csls = csls_similarity(sims, k=csls_k)
+    best_l_matches, best_k_matches = argmax_matches(csls)
 
-    increasing_subsequence_k = longest_increasing_subsequence([int(k_match) for k_match in best_k_matches])
-    increasing_subsequence_l = longest_increasing_subsequence([int(l_match) for l_match in best_l_matches])
-
-    print(f"{increasing_subsequence_k=}")
-    print(f"{increasing_subsequence_l=}")
-
-    print(f"{len(best_l_matches)=}")
-    print(f"{len(best_k_matches)=}")
-    print(f"{len(increasing_subsequence_l)=}")
-    print(f"{len(increasing_subsequence_k)=}")
-    # now we have two sets of sentences, which should (in theory) have best matches over the langs. what to do now?
-    # [-1, 2, 3, 7, 9, 10]
-    # [0, 3, 4, 5, 7, 9, 10]
-    perfect_matches = prefect_match(increasing_subsequence_l,
-                                    increasing_subsequence_k,
-                                    best_l_matches,
-                                    best_k_matches)
-    # all_matches = fill_in_gaps(perfect_matches, sims)
-    print(f"{perfect_matches=}")
+    perfect_matches = perfect_match(best_l_matches, best_k_matches)
+    print(f"{len(best_l_matches)=}, {len(best_k_matches)=}, {len(perfect_matches)=}")
     return perfect_matches
 
-def print_perfect_matches(f_handle, perfect_matches, sents_learn, sents_known, lg_learn, lg_known):
-    next_l = 0
-    next_k = 0
-    for k,l in perfect_matches:
-        # print(f"{k=},{l=},{next_k=},{next_l=}")
-        if k == next_k and l == next_l:
-            learn_sentences_to_print = sents_learn[l]
-            known_sentences_to_print = sents_known[k]
-            # print(learn_sentences_to_print)
+
+def print_aligned_blocks(
+    f_handle,
+    blocks: Sequence[AlignmentBlock],
+    sents_learn: Sequence[str],
+    sents_known: Sequence[str],
+    lg_learn: str,
+    lg_known: str,
+) -> None:
+    """Write aligned blocks to `f_handle` (`--` for 1:1 pairs, `~^` for splits/merges/skips)."""
+    for block in coalesce_skips(blocks):
+        is_single_pair = (
+            block.kind in ("anchor", "1:1")
+            and (block.k_end - block.k_start == 1)
+            and (block.l_end - block.l_start == 1)
+        )
+        if is_single_pair:
             printable_sents = textwrap.dedent(f"""\
-            {k}[{lg_known}]:{known_sentences_to_print}
-            {l}[{lg_learn}]:{learn_sentences_to_print}
-            --""")
-            next_k += 1
-            next_l += 1
+                {block.k_start}[{lg_known}]:{sents_known[block.k_start]}
+                {block.l_start}[{lg_learn}]:{sents_learn[block.l_start]}
+                --""")
+            print(printable_sents, file=f_handle)
         else:
-            printable_sents = "" # prefix on top of section
-            if next_k < k:
-                known_sentences_to_print = f"\n[{lg_known}] ".join(sents_known[next_k:k])
-                printable_sents += f"{next_k}-{k}[{lg_known}]:{known_sentences_to_print}\n"
-                next_k = k
-            if next_l < l:
-                learn_sentences_to_print = f"\n[{lg_learn}] ".join(sents_learn[next_l:l])
-                printable_sents += f"{next_l}-{l}[{lg_learn}]:{learn_sentences_to_print}\n"
-                next_l = l
-            printable_sents += "~^" # suffix on bottom of section
-        print(printable_sents, file=f_handle)
-    if next_k < len(sents_known):
-        known_sentences_to_print = f"\n[{lg_known}] ".join(sents_known[next_k:])
-        printable_sents = f"{next_k}-{len(sents_known)}[{lg_known}]:{known_sentences_to_print}\n"
-        print(printable_sents, file=f_handle)
-    if next_l < len(sents_learn):
-        learn_sentences_to_print = f"\n[{lg_learn}] ".join(sents_learn[next_l:])
-        printable_sents = f"{next_l}-{len(sents_learn)}[{lg_learn}]:{learn_sentences_to_print}\n"
-        print(printable_sents, file=f_handle)
+            lines = []
+            if block.k_start < block.k_end:
+                known_span = f"\n[{lg_known}] ".join(
+                    sents_known[block.k_start : block.k_end]
+                )
+                lines.append(f"{block.k_start}-{block.k_end}[{lg_known}]:{known_span}")
+            if block.l_start < block.l_end:
+                learn_span = f"\n[{lg_learn}] ".join(
+                    sents_learn[block.l_start : block.l_end]
+                )
+                lines.append(f"{block.l_start}-{block.l_end}[{lg_learn}]:{learn_span}")
+            lines.append("~^")
+            print("\n".join(lines), file=f_handle)
+
+
+def print_perfect_matches(
+    f_handle, perfect_matches, sents_learn, sents_known, lg_learn, lg_known
+):
+    blocks: List[AlignmentBlock] = []
+    next_k = 0
+    next_l = 0
+    for k, l in perfect_matches:
+        if next_k < k or next_l < l:
+            blocks.append(AlignmentBlock(next_k, k, next_l, l, "gap"))
+        blocks.append(AlignmentBlock(k, k + 1, l, l + 1, "anchor"))
+        next_k = k + 1
+        next_l = l + 1
+
+    if next_k < len(sents_known) or next_l < len(sents_learn):
+        blocks.append(
+            AlignmentBlock(next_k, len(sents_known), next_l, len(sents_learn), "gap")
+        )
+
+    print_aligned_blocks(f_handle, blocks, sents_learn, sents_known, lg_learn, lg_known)
 
 
 def prepare_file(chapter_n, lg_know, lg_learn):
     f_name = f"chapters/ch{chapter_n}{lg_know}{lg_learn}.txt"
-    return open(f_name, "w")
+    return open(f_name, "w", encoding="utf-8")
 
 
 def process_sentences(ch_text, lg_text):
@@ -118,10 +183,8 @@ def print_matches(f_handle, matches, sents_learn, sents_known, lg_learn, lg_know
 def match_sentences(ch_known, ch_learn, chapter_n):
     lg_known = "pl"
     lg_learn = "de"
-    window_size = 3
-    DIMINISH_FACTOR = 0.1
 
-    with prepare_file(chapter_n,lg_know=lg_known,lg_learn=lg_learn) as f_handle:
+    with prepare_file(chapter_n, lg_know=lg_known, lg_learn=lg_learn) as f_handle:
         sents_learn = split_to_sentences(ch_learn, lg_learn)
         sents_known = split_to_sentences(ch_known, lg_known)
         print(f"{len(sents_learn)=}\n{len(sents_known)=}")
@@ -129,25 +192,21 @@ def match_sentences(ch_known, ch_learn, chapter_n):
         embeddings_learn = get_embeddings(sents_learn)
         embeddings_known = get_embeddings(sents_known)
 
-        matches = match_by_sim_score(embeddings_learn,embeddings_known)
-        # matches = calculate_similarity(embeddings_learn, embeddings_known, window_size, DIMINISH_FACTOR)
-
-        # print_matches(f_handle, matches, sents_learn, sents_known, lg_learn, lg_known)
-        print_perfect_matches(f_handle, matches, sents_learn, sents_known, lg_learn, lg_known)
+        blocks = align_sentences(embeddings_learn, embeddings_known)
+        print_aligned_blocks(
+            f_handle, blocks, sents_learn, sents_known, lg_learn, lg_known
+        )
 
 
 def main():
-    for chapter_n in range(1,19):
+    for chapter_n in range(1, 19):
         print(f"Chapter {chapter_n}")
-        ch_de = get_german_chapter(chapter_n).replace("\n"," ")
-        ch_pl = get_polish_chapter(chapter_n).replace("\n"," ")
+        ch_de = get_german_chapter(chapter_n).replace("\n", " ")
+        ch_pl = get_polish_chapter(chapter_n).replace("\n", " ")
         print(f"{len(ch_pl)=},{len(ch_de)=}")
         print(f"{ch_de[:50]=}...{ch_de[-50:]=}")
         print(f"{ch_pl[:50]=}...{ch_pl[-50:]=}")
-        # ch_de = open("chapters/ch7de.txt", "r").read().replace("\n", " ").replace("\r", "")
-        # ch_pl = open("chapters/ch7pl.txt", "r").read()#.replace("\n", ". ").replace("\r", "")
-        # ch_en = open("chapters/ch5en.txt", "r").read()#.replace("\n", ". ").replace("\r", "")
-        match_sentences(ch_pl, ch_de,chapter_n)
+        match_sentences(ch_pl, ch_de, chapter_n)
 
 
 if __name__ == "__main__":
