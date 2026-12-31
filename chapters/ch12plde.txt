@@ -1,1155 +1,1294 @@
-0[pl]:ROZDZIAŁ DWUNASTY ELIKSIR WIELOSOKOWY  Zeszli z kamiennych ruchomych schodów i profesor McGonagall zakołatała w drzwi.
-0[de]:Der Vielsaft-Trank Sie stiegen die letzte Stufe der steinernen Treppe empor und Professor McGonagall klopfte an die Tür.
+0[pl]:ROZDZIAŁ DWUNASTY ELIKSIR WIELOSOKOWY  
+0[de]:Der Vielsaft-Trank
 --
-1[pl]:Otworzyły się cicho i weszli do środka.
-1[de]:Geräuschlos öffnete sie sich und die beiden traten ein.
+1[pl]:Zeszli z kamiennych ruchomych schodów i profesor McGonagall zakołatała w drzwi.
+1[de]:Sie stiegen die letzte Stufe der steinernen Treppe empor und Professor McGonagall klopfte an die Tür.
 --
-2[pl]:Profesor McGonagall poleciła Harry’emu zaczekać i zostawiła go samego.
-2[de]:Professor McGonagall gebot Harry zu warten und ließ ihn allein.
+2[pl]:Otworzyły się cicho i weszli do środka.
+2[de]:Geräuschlos öffnete sie sich und die beiden traten ein.
 --
-3[pl]:Harry rozejrzał się.
-3[de]:Harry sah sich um.
+3-4[pl]:Profesor McGonagall poleciła Harry’emu zaczekać i zostawiła go samego.
+3-5[de]:Professor McGonagall gebot
+[de] Harry zu warten und ließ ihn allein.
+~^
+4[pl]:Harry rozejrzał się.
+5[de]:Harry sah sich um.
 --
-4-5[pl]:Jednego był pewien: ze wszystkich gabinetów profesorskich, które widział, ten wydał mu się najbardziej interesujący.
-4-6[de]:Eins war gewiss:
-[de] von allen Lehrerbüros, die Harry bisher gesehen hatte, war Dumbledores das bei weitem interessanteste.
-~^
-5-6[pl]:Gdyby go nie dręczyło okropne przeczucie, że za chwilę zostanie wyrzucony ze szkoły, byłby szczerze uradowany, mogąc go obejrzeć.
-6-7[de]:Wenn er vor Angst nicht fast vergangen wäre, man würde ihn von der Schule werfen, dann hätte er ganz gerne einmal hier herumgestöbert.
-~^
-6-8[pl]:Był to wielki i piękny okrągły pokój, pełen dziwnych cichych odgłosów.
-[pl] Na stołach o cienkich, wrzecionowatych nogach stały rozmaite srebrne urządzenia, warczące, wirujące i wypuszczające obłoczki dymu.
-7-9[de]:Es war ein großer und schöner runder Raum, erfüllt mit merkwürdigen leisen Geräuschen.
-[de] Auf den storchbeinigen Tischen standen merkwürdige silberne Instrumente, die surrten und kleine Rauchwolken ausstießen.
-~^
-8-9[pl]:Ściany były obwieszone portretami byłych dyrektorów i dyrektorek, które drzemały sobie spokojnie w ramach.
-9-10[de]:An den Wänden hingen Bilder ehemaliger Schulleiter und Schulleiterinnen, die alle friedlich in ihren Rahmen dösten.
-~^
-9-10[pl]:Było również olbrzymie biurko z nogami w kształcie szponów, a za nim, na półce, rozsiadła się wyświechtana, postrzępiona Tiara Przydziału.
-10-11[de]:Es gab auch einen gewaltigen klauenfüßigen Schreibtisch, und auf einem Bord dahinter lag ein schäbiger und rissiger Zaubererhut - der Sprechende Hut.
-~^
-10-11[pl]:Harry zawahał się.
-11-12[de]:Harry zögerte.
-~^
-11-12[pl]:Przyjrzał się uważnie śpiącym czarodziejom na ścianach.
-12-13[de]:Er warf einen wachsamen Blick auf die schlafenden Hexen und Zauberer an den Wänden.
-~^
-12-15[pl]:A gdyby tak jeszcze raz nałożyć na głowę Tiarę Przydziału?
-[pl] To chyba nic złego...
-[pl] tylko żeby sprawdzić... żeby się upewnić, czy Tiara przydzieliła go do właściwego domu.
-13-15[de]:Gewiss konnte es nicht schaden, wenn er den Hut herunternahm und ihn noch mal anprobierte?
+5[pl]:Jednego był pewien: ze wszystkich gabinetów profesorskich, które widział, ten wydał mu się najbardziej interesujący.
+6[de]:Eins war gewiss: von allen Lehrerbüros, die Harry bisher gesehen hatte, war Dumbledores das bei weitem interessanteste.
+--
+6[pl]:Gdyby go nie dręczyło okropne przeczucie, że za chwilę zostanie wyrzucony ze szkoły, byłby szczerze uradowany, mogąc go obejrzeć.
+7[de]:Wenn er vor Angst nicht fast vergangen wäre, man würde ihn von der Schule werfen, dann hätte er ganz gerne einmal hier herumgestöbert.
+--
+7[pl]:Był to wielki i piękny okrągły pokój, pełen dziwnych cichych odgłosów.
+8[de]:Es war ein großer und schöner runder Raum, erfüllt mit merkwürdigen leisen Geräuschen.
+--
+8[pl]:Na stołach o cienkich, wrzecionowatych nogach stały rozmaite srebrne urządzenia, warczące, wirujące i wypuszczające obłoczki dymu.
+9[de]:Auf den storchbeinigen Tischen standen merkwürdige silberne Instrumente, die surrten und kleine Rauchwolken ausstießen.
+--
+9[pl]:Ściany były obwieszone portretami byłych dyrektorów i dyrektorek, które drzemały sobie spokojnie w ramach.
+10[de]:An den Wänden hingen Bilder ehemaliger Schulleiter und Schulleiterinnen, die alle friedlich in ihren Rahmen dösten.
+--
+10[pl]:Było również olbrzymie biurko z nogami w kształcie szponów, a za nim, na półce, rozsiadła się wyświechtana, postrzępiona Tiara Przydziału.
+11[de]:Es gab auch einen gewaltigen klauenfüßigen Schreibtisch, und auf einem Bord dahinter lag ein schäbiger und rissiger Zaubererhut - der Sprechende Hut.
+--
+11[pl]:Harry zawahał się.
+12[de]:Harry zögerte.
+--
+12[pl]:Przyjrzał się uważnie śpiącym czarodziejom na ścianach.
+13[de]:Er warf einen wachsamen Blick auf die schlafenden Hexen und Zauberer an den Wänden.
+--
+13-14[pl]:A gdyby tak jeszcze raz nałożyć na głowę Tiarę Przydziału?
+14-16[de]:Gewiss konnte es nicht schaden, wenn er den Hut herunternahm und ihn noch mal anprobierte?
 [de] Nur mal sehen ...
 ~^
-15-16[pl]:Obszedł na palcach biurko, zdjął tiarę z półki i powoli opuścił ją na głowę.
-15-16[de]:einfach um sicherzugehen, dass er ihn tatsächlich ins richtige Haus gesteckt hatte Leise ging er um den Schreibtisch herum, nahm den Hut vom Bord und ließ ihn langsam auf seinen Kopf sinken.
+14-15[pl]:To chyba nic złego...
 ~^
-16-18[pl]:Była o wiele za duża i natychmiast opadła mu na oczy, tak jak za pierwszym razem.
-[pl] Pogrążony w ciemności wnętrza tiary, czekał.
-16-18[de]:Er  war ihm viel zu groß und rutschte ihm über die Augen, genau wie das letzte Mal, als er ihn aufgesetzt hatte.
-[de] Harry starrte ins Schwarze im Innern des Hutes und wartete.
+15-17[pl]:tylko żeby sprawdzić... żeby się upewnić, czy Tiara przydzieliła go do właściwego domu.
+[pl] Obszedł na palcach biurko, zdjął tiarę z półki i powoli opuścił ją na głowę.
+16-17[de]:einfach um sicherzugehen, dass er ihn tatsächlich ins richtige Haus gesteckt hatte Leise ging er um den Schreibtisch herum, nahm den Hut vom Bord und ließ ihn langsam auf seinen Kopf sinken.
 ~^
-18-20[pl]:Wreszcie usłyszał cichy głosik: - Masz bzika, Harry Potterze?
-[pl] - Ee... chyba tak - wyjąkał Harry.
-18-20[de]:Schließlich wisperte ihm eine leise Stimme ins Ohr: »Hast 'nen kleinen Fimmel, Harry Potter?«
-[de] »Ähm, ja«, murmelte Harry.
+17[pl]:Była o wiele za duża i natychmiast opadła mu na oczy, tak jak za pierwszym razem.
+17[de]:Er  war ihm viel zu groß und rutschte ihm über die Augen, genau wie das letzte Mal, als er ihn aufgesetzt hatte.
+--
+18[pl]:Pogrążony w ciemności wnętrza tiary, czekał.
+18[de]:Harry starrte ins Schwarze im Innern des Hutes und wartete.
+--
+19[pl]:Wreszcie usłyszał cichy głosik: - Masz bzika
+19[de]:Schließlich wisperte ihm eine leise Stimme ins Ohr:
+--
+20[pl]:, Harry Potterze?
+20[de]:»Hast 'nen kleinen Fimmel, Harry Potter?«
+--
+21[pl]:- Ee... chyba tak - wyjąkał Harry.
+21[de]:»Ähm, ja«, murmelte Harry.
+--
+22[pl]:- Ee... przepraszam, że zawracam ci...
+22[de]:»Ähm - tut mir Leid, dass ich dich störe - ich wollte nur fragen -«
+--
+23-25[pl]:no właśnie... głowę...
+[pl] chciałem tylko zapytać...
 ~^
-20-23[pl]:- Ee... przepraszam, że zawracam ci...
-[pl] no właśnie...
-[pl] głowę... chciałem tylko zapytać...
-20-21[de]:»Ähm - tut mir Leid, dass ich dich störe - ich wollte nur fragen -«
-~^
-23-24[pl]:- Jesteś ciekaw, czy umieściłam cię we właściwym domu - przerwał mu głos.
-21-22[de]:»Du fragst dich, ob ich dich ins richtige Haus gesteckt habe«, sagte der Hut gewitzt.
-~^
-24-25[pl]:- Tak... ciebie było wyjątkowo trudno przydzielić, to prawda.
-22-23[de]:>ja ... bei dir war es besonders schwierig.
-~^
-25-26[pl]:Ale podtrzymuję to, co już ci powiedziałam - Harry’emu zabiło serce - że pasowałbyś do Slytherinu.
-23-24[de]:Aber ich bleibe bei dem, was ich schon gesagt habe« - Harrys Herz machte einen Hüpfer - »dir wäre es in Slytherin gut ergangen -«
-~^
-26-27[pl]:Harry poczuł niemiły skurcz w żołądku.
-24-25[de]:Harrys Magen krampfte sich zusammen.
-~^
-27-28[pl]:Chwycił za koniec tiary i ściągnął ją z głowy.
-25-26[de]:Er packte den Hut an der Spitze und zog ihn vom Kopf.
-~^
-28-30[pl]:Zwisła mu w ręku, brudna i wypłowiała.
-[pl] Odłożył ją szybko na półkę, czując, że robi mu się niedobrze.
-26-29[de]:Lasch baumelte er in seiner Hand, schmutzig und verschlissen.
-[de] Harry schob ihn zurück ins Regal.
+25[pl]:- Jesteś ciekaw, czy umieściłam cię we właściwym domu - przerwał mu głos.
+23[de]:»Du fragst dich, ob ich dich ins richtige Haus gesteckt habe«, sagte der Hut gewitzt.
+--
+26[pl]:- Tak... ciebie było wyjątkowo trudno przydzielić, to prawda.
+24[de]:>ja ... bei dir war es besonders schwierig.
+--
+27[pl]:Ale podtrzymuję to, co już ci powiedziałam - Harry’emu zabiło serce - że pasowałbyś do Slytherinu.
+25[de]:Aber ich bleibe bei dem, was ich schon gesagt habe« - Harrys Herz machte einen Hüpfer - »dir wäre es in Slytherin gut ergangen -«
+--
+28[pl]:Harry poczuł niemiły skurcz w żołądku.
+26[de]:Harrys Magen krampfte sich zusammen.
+--
+29[pl]:Chwycił za koniec tiary i ściągnął ją z głowy.
+27[de]:Er packte den Hut an der Spitze und zog ihn vom Kopf.
+--
+30[pl]:Zwisła mu w ręku, brudna i wypłowiała.
+28[de]:Lasch baumelte er in seiner Hand, schmutzig und verschlissen.
+--
+31-32[pl]:Odłożył ją szybko na półkę, czując, że robi mu się niedobrze.
+29-31[de]:Harry schob ihn zurück ins Regal.
 [de] Ihm war übel.
 ~^
-30-31[pl]:- Mylisz się - powiedział na głos do nieruchomej i cichej tiary.
-29-30[de]:»Das stimmt nicht«, sagte er laut zu dem reglosen und stummen Hut.
-~^
-31-33[pl]:Nie drgnęła.
-[pl] Harry cofnął się, nie spuszczając jej z oczu.
-30-32[de]:Er bewegte sich nicht.
-[de] Harry wich zurück, die Augen starr auf ihn gerichtet.
-~^
-33-34[pl]:Nagle za plecami usłyszał dziwne gęganie, więc obrócił się szybko na pięcie.
-32-33[de]:Dann hörte er hinter sich ein merkwürdig würgendes Geräusch und wirbelte herum.
-~^
-34-35[pl]:A jednak nie był sam w gabinecie.
-33-34[de]:Er war doch nicht allein.
-~^
-35-39[pl]:Na złotej żerdzi obok drzwi siedział jakiś wyliniały ptak, przypominający niedokładnie oskubanego indyka.
-[pl] Harry wpatrywał się w niego z ciekawością, a ptak najwyraźniej odwzajemniał to zainteresowanie, bo utkwił w Harrym smętne spojrzenie i znowu zagęgał.
-[pl] Wyglądał na bardzo chorego.
-[pl] Oczy miał mętne, a kiedy tak patrzył żałośnie, z ogona wypadło mu kilka piór.
-34-38[de]:Auf einer goldenen Stange hinter der Tür saß ein altersschwacher Vogel, der aussah wie ein halb gerupfter Truthahn.
-[de] Harry starrte ihn an und der Vogel starrte boshaft zurück und ließ erneut sein würgendes Geräusch hören.
-[de] Er sieht sehr krank aus, dachte Harry.
-[de] Die Augen des Vogels waren trübe, und während Harry ihn ansah, fielen Federn aus dem Schwanz.
-~^
-39-40[pl]:Harry właśnie pomyślał, że jeszcze tego tylko brakuje, żeby ulubiony ptak Dumbledore’a wyzionął ducha, będąc z nim sam na sam w gabinecie, kiedy ptak nagle stanął w płomieniach.
-38-39[de]:Hätte mir gerade noch gefehlt, wenn Dumbledores Vogel stirbt, während ich allein mit ihm bin, dachte Harry gerade als der Vogel in Flammen aufging.
-~^
-40-41[pl]:Harry krzyknął ze strachu i cofnął się gwałtownie, wpadając na biurko.
-39-40[de]:Vor Schreck schrie Harry auf, wich zurück und stieß mit dem Rücken gegen den Schreibtisch;
-~^
-41-42[pl]:Rozejrzał się gorączkowo w poszukiwaniu jakiegoś dzbanka z wodą lub wazonu, ale nic takiego nie spostrzegł.
-40-41[de]:fieberhaft schaute er sich um, ob es nicht irgendwo ein Glas Wasser gäbe, aber er  sah keines;
-~^
-42-43[pl]:Tymczasem ptak zamienił się w kulę ognia, zaskrzeczał przeraźliwie i po chwili zniknął z żerdzi, a na podłodze pojawiła się kupka popiołu.
-41-43[de]:der Vogel war mittlerweile ein Feuerball geworden;
+32[pl]:- Mylisz się - powiedział na głos do nieruchomej i cichej tiary.
+31[de]:»Das stimmt nicht«, sagte er laut zu dem reglosen und stummen Hut.
+--
+33[pl]:Nie drgnęła.
+32[de]:Er bewegte sich nicht.
+--
+34[pl]:Harry cofnął się, nie spuszczając jej z oczu.
+33[de]:Harry wich zurück, die Augen starr auf ihn gerichtet.
+--
+35[pl]:Nagle za plecami usłyszał dziwne gęganie, więc obrócił się szybko na pięcie.
+34[de]:Dann hörte er hinter sich ein merkwürdig würgendes Geräusch und wirbelte herum.
+--
+36[pl]:A jednak nie był sam w gabinecie.
+35[de]:Er war doch nicht allein.
+--
+37[pl]:Na złotej żerdzi obok drzwi siedział jakiś wyliniały ptak, przypominający niedokładnie oskubanego indyka.
+36[de]:Auf einer goldenen Stange hinter der Tür saß ein altersschwacher Vogel, der aussah wie ein halb gerupfter Truthahn.
+--
+38[pl]:Harry wpatrywał się w niego z ciekawością, a ptak najwyraźniej odwzajemniał to zainteresowanie, bo utkwił w Harrym smętne spojrzenie i znowu zagęgał.
+37[de]:Harry starrte ihn an und der Vogel starrte boshaft zurück und ließ erneut sein würgendes Geräusch hören.
+--
+39[pl]:Wyglądał na bardzo chorego.
+38[de]:Er sieht sehr krank aus, dachte Harry.
+--
+40[pl]:Oczy miał mętne, a kiedy tak patrzył żałośnie, z ogona wypadło mu kilka piór.
+39[de]:Die Augen des Vogels waren trübe, und während Harry ihn ansah, fielen Federn aus dem Schwanz.
+--
+41[pl]:Harry właśnie pomyślał, że jeszcze tego tylko brakuje, żeby ulubiony ptak Dumbledore’a wyzionął ducha, będąc z nim sam na sam w gabinecie, kiedy ptak nagle stanął w płomieniach.
+40[de]:Hätte mir gerade noch gefehlt, wenn Dumbledores Vogel stirbt, während ich allein mit ihm bin, dachte Harry gerade als der Vogel in Flammen aufging.
+--
+42[pl]:Harry krzyknął ze strachu i cofnął się gwałtownie, wpadając na biurko.
+41[de]:Vor Schreck schrie Harry auf, wich zurück und stieß mit dem Rücken gegen den Schreibtisch;
+--
+43[pl]:Rozejrzał się gorączkowo w poszukiwaniu jakiegoś dzbanka z wodą lub wazonu, ale nic takiego nie spostrzegł.
+42[de]:fieberhaft schaute er sich um, ob es nicht irgendwo ein Glas Wasser gäbe, aber er  sah keines;
+--
+44-45[pl]:Tymczasem ptak zamienił się w kulę ognia, zaskrzeczał przeraźliwie i po chwili zniknął z żerdzi, a na podłodze pojawiła się kupka popiołu.
+43-45[de]:der Vogel war mittlerweile ein Feuerball geworden;
 [de] er gab einen lauten Schrei von sich und schon war nichts mehr von ihm übrig als ein schwelender Haufen Asche auf dem Boden.
 ~^
-43-45[pl]:Drzwi gabinetu otworzyły się.
+45-47[pl]:Drzwi gabinetu otworzyły się.
 [pl] Wkroczył Dumbledore, a minę miał niezbyt wesołą.
-43-44[de]:Die Bürotür ging auf und Dumbledore kam mit ernstem Gesichtsausdruck herein.
+45-46[de]:Die Bürotür ging auf und Dumbledore kam mit ernstem Gesichtsausdruck herein.
 ~^
-45-48[pl]:- Panie profesorze - wyjąkał Harry - pana ptak...
+47-49[pl]:- Panie profesorze - wyjąkał Harry - pana ptak...
 [pl] nie mogłem nic na to poradzić...
-[pl] on się właśnie spalił...
-44-45[de]:»Professor«, keuchte Harry, »Ihr Vogel - ich konnte nichts machen - er hat einfach Feuer gefangen -«
+46-47[de]:»Professor«, keuchte Harry, »Ihr Vogel - ich konnte nichts machen - er hat einfach Feuer gefangen -«
 ~^
-48-49[pl]:Ku jego zdumieniu Dumbledore uśmiechnął się.
-45-46[de]:Zu Harrys Verblüffung lächelte Dumbledore.
+49-50[pl]:on się właśnie spalił...
 ~^
-49-54[pl]:- Najwyższy czas - powiedział.
-[pl] - Już od wielu dni wyglądał okropnie,
-[pl] powtarzałem mu, żeby coś ze sobą zrobił.
-[pl] Na widok miny Harry’ego zachichotał.
-[pl] - Fawkes jest feniksem.
-46-50[de]:»Wurde auch Zeit«, sagte er.
-[de] »Sah seit Tagen schon fürchterlich aus, ich hab ihm gesagt, er solle sich mal sputen.«
-[de] Er kicherte beim Anblick von Harrys verdutztem Gesicht.
-[de] »Fawkes ist ein Phönix, Harry.
-~^
-54-57[pl]:Kiedy nadchodzi czas ich śmierci, feniksy spalają się i odradzają z własnych popiołów.
-[pl] Popatrz...
-[pl] Harry spojrzał na podłogę i zobaczył maleńką, pomarszczoną główkę wyłaniającą się z kupki popiołu.
-50-52[de]:Phönixe gehen in Flammen auf, wenn es an der Zeit für sie ist zu sterben, und werden aus der Asche neu geboren.
-[de] Sieh mal ...« Harry sah gerade noch rechtzeitig hin, um einen winzigen, verschrumpelten, neugeborenen Vogel den Kopf aus der Asche stecken zu sehen.
-~^
-57-58[pl]:Była równie brzydka, jak ta poprzednia.
-52-53[de]:Er war genauso hässlich wie der alte.
-~^
-58-61[pl]:- Przykro mi, że musiałeś go zobaczyć akurat w Dniu Spalenia - powiedział Dumbledore, siadając za biurkiem.
-[pl] - Przez większość swojego życia jest naprawdę pięknym ptakiem, ma wspaniałe czerwono-złote upierzenie.
-[pl] To fascynujące stworzenia.
-53-56[de]:»Ein Jammer, dass du ihn an einem Brandtag sehen musstest«, sagte Dumbledore und setzte sich hinter seinen Schreibtisch.
-[de] »Eigentlich ist er die meiste Zeit sehr hübsch, herrlich rot und gold gefiedert.
-[de] Faszinierende Geschöpfe, diese Phönixe.
-~^
-61-64[pl]:Mogą przenosić największe ciężary, ich łzy mają uzdrawiającą moc i są bardzo wiernymi towarzyszami.
-[pl] Harry był tak wstrząśnięty sceną, której był świadkiem, że zdążył już zapomnieć, dlaczego tu się znalazł.
+50[pl]:Ku jego zdumieniu Dumbledore uśmiechnął się.
+47[de]:Zu Harrys Verblüffung lächelte Dumbledore.
+--
+51[pl]:- Najwyższy czas - powiedział.
+48[de]:»Wurde auch Zeit«, sagte er.
+--
+52[pl]:- Już od wielu dni wyglądał okropnie, powtarzałem mu, żeby coś ze sobą zrobił.
+49[de]:»Sah seit Tagen schon fürchterlich aus, ich hab ihm gesagt, er solle sich mal sputen.«
+--
+53[pl]:Na widok miny Harry’ego zachichotał.
+50[de]:Er kicherte beim Anblick von Harrys verdutztem Gesicht.
+--
+54[pl]:- Fawkes jest feniksem.
+51[de]:»Fawkes ist ein Phönix, Harry.
+--
+55[pl]:Kiedy nadchodzi czas ich śmierci, feniksy spalają się i odradzają z własnych popiołów.
+52[de]:Phönixe gehen in Flammen auf, wenn es an der Zeit für sie ist zu sterben, und werden aus der Asche neu geboren.
+--
+56[pl]:Popatrz...
+53[de]:Sieh mal ...«
+--
+57[pl]:Harry spojrzał na podłogę i zobaczył maleńką, pomarszczoną główkę wyłaniającą się z kupki popiołu.
+54[de]:Harry sah gerade noch rechtzeitig hin, um einen winzigen, verschrumpelten, neugeborenen Vogel den Kopf aus der Asche stecken zu sehen.
+--
+58[pl]:Była równie brzydka, jak ta poprzednia.
+55[de]:Er war genauso hässlich wie der alte.
+--
+59[pl]:- Przykro mi, że musiałeś go zobaczyć akurat w Dniu Spalenia - powiedział Dumbledore, siadając za biurkiem.
+56[de]:»Ein Jammer, dass du ihn an einem Brandtag sehen musstest«, sagte Dumbledore und setzte sich hinter seinen Schreibtisch.
+--
+60[pl]:- Przez większość swojego życia jest naprawdę pięknym ptakiem, ma wspaniałe czerwono-złote upierzenie.
+57[de]:»Eigentlich ist er die meiste Zeit sehr hübsch, herrlich rot und gold gefiedert.
+--
+61[pl]:To fascynujące stworzenia.
+58[de]:Faszinierende Geschöpfe, diese Phönixe.
+--
+62[pl]:Mogą przenosić największe ciężary, ich łzy mają uzdrawiającą moc i są bardzo wiernymi towarzyszami.
+59[de]:Sie können unglaublich schwere Lasten tragen, ihre Tränen haben heilende Kraft und sie sind außerordentlich treue Haustiere.«
+--
+63-65[pl]:Harry był tak wstrząśnięty sceną, której był świadkiem, że zdążył już zapomnieć, dlaczego tu się znalazł.
 [pl] Teraz, kiedy Dumbledore zasiadł za biurkiem w fotelu o wysokim oparciu i utkwił w nim badawcze spojrzenie swoich blado-niebieskich oczu, przypomniał sobie wszystko.
-56-58[de]:Sie können unglaublich schwere Lasten tragen, ihre Tränen haben heilende Kraft und sie sind außerordentlich treue Haustiere.«
-[de] Vor Entsetzen über den in Flammen aufgehenden Fawkes hatte Harry ganz vergessen, weshalb er hier war, doch als Dumbledore sich auf dem hohen Stuhl hinter dem Schreibtisch niederließ und Harry mit seinen durchdringenden, hellblauen Augen festnagelte, erinnerte er sich jäh wieder.
+60-61[de]:Vor Entsetzen über den in Flammen aufgehenden Fawkes hatte Harry ganz vergessen, weshalb er hier war, doch als Dumbledore sich auf dem hohen Stuhl hinter dem Schreibtisch niederließ und Harry mit seinen durchdringenden, hellblauen Augen festnagelte, erinnerte er sich jäh wieder.
 ~^
-64-66[pl]:Zanim jednak przemówił, drzwi gabinetu otworzyły się z hukiem i wpadł Hagrid z dzikim wyrazem twarzy, w kominiarce sterczącej na czubku kędzierzawej głowy i z martwym kogutem w dłoni.
-[pl] - To nie Harry, panie psorze! -- zawołał od progu.
-58-61[de]:Bevor Dumbledore allerdings noch ein Wort sagen konnte, flog laut krachend die Bürotür auf und Hagrid stürzte herein,  mit der Kapuze auf den zottigen schwarzen Haaren und einem wilden Blick in den Augen.
-[de] Noch immer baumelte der tote Hahn in seiner Pranke.
-[de] »Es war nicht Harry, Professor Dumbledore!«, sagte Hagrid eindringlich, »Sekunden bevor dieses Kind gefunden wurde, hab ich mit ihm geredet, er hätte nie die Zeit gehabt, Sir -«
+65[pl]:Zanim jednak przemówił, drzwi gabinetu otworzyły się z hukiem i wpadł Hagrid z dzikim wyrazem twarzy, w kominiarce sterczącej na czubku kędzierzawej głowy i z martwym kogutem w dłoni.
+61[de]:Bevor Dumbledore allerdings noch ein Wort sagen konnte, flog laut krachend die Bürotür auf und Hagrid stürzte herein,  mit der Kapuze auf den zottigen schwarzen Haaren und einem wilden Blick in den Augen.
+--
+62-63[de]:Noch immer baumelte der tote Hahn in seiner Pranke.
 ~^
-66-69[pl]:- Rozmawiałem z nim parę sekund przed tym, jak to się stało, naprawdę, nie miał czasu, żeby... Dumbledore próbował coś powiedzieć, ale Hagrid nie dał się uciszyć, wymachując rękami i rozsiewając pióra po całym gabinecie.
-[pl] - ...to nie mógł być on... przysięgnę przed całym Ministerstwem Magii...
-[pl] - Hagridzie, ja... - ...złapał pan nie tego chłopaka, panie psorze...
-61-62[de]:Dumbledore versuchte etwas zu sagen, doch Hagrid drang weiter auf ihn ein, dabei wedelte er vor Aufregung mit dem Hahn, dessen Federn durch den ganzen Raum schwebten.
+66-68[pl]:- To nie Harry, panie psorze! -- zawołał od progu.
+[pl] - Rozmawiałem z nim parę sekund przed tym, jak to się stało, naprawdę, nie miał czasu, żeby... Dumbledore próbował coś powiedzieć, ale Hagrid nie dał się uciszyć, wymachując rękami i rozsiewając pióra po całym gabinecie.
+63-64[de]:»Es war nicht Harry, Professor Dumbledore!«, sagte Hagrid eindringlich, »Sekunden bevor dieses Kind gefunden wurde, hab ich mit ihm geredet, er hätte nie die Zeit gehabt, Sir -« Dumbledore versuchte etwas zu sagen, doch Hagrid drang weiter auf ihn ein, dabei wedelte er vor Aufregung mit dem Hahn, dessen Federn durch den ganzen Raum schwebten. »- er kann's nicht gewesen sein, ich schwör's vor dem Ministerium für Zauberei, wenn nötig -« »Hagrid, ich -« »- Sie haben den falschen Jungen, Sir, ich weiß, dass Harry nie -« »Hagrid!«, sagte Dumbledore laut.
 ~^
-69-70[pl]:Ja wiem, że Harry nigdy... - Hagridzie! - krzyknął Dumbledore.
-62-63[de]:»- er kann's nicht gewesen sein, ich schwör's vor dem Ministerium für Zauberei, wenn nötig -« »Hagrid, ich -« »- Sie haben den falschen Jungen, Sir, ich weiß, dass Harry nie -« »Hagrid!«, sagte Dumbledore laut.
+68-74[pl]:- ...to nie mógł być on...
+[pl] przysięgnę przed całym Ministerstwem Magii...
+[pl] - Hagridzie, ja...
+[pl] - ...złapał pan nie tego chłopaka, panie psorze...
+[pl] Ja wiem, że Harry nigdy...
+[pl] - Hagridzie! - krzyknął Dumbledore.
 ~^
-70-71[pl]:- Wcale nie myślę, że to Harry zaatakował tych ludzi.
-63-64[de]:»Ich glaube nicht, dass Harry diese Leute angegriffen hat.«
-~^
-71-73[pl]:- Och - wysapał Hagrid, a kogut wypadł mu z ręki i pacnął cicho o podłogę.
-[pl] - No to dobra.
-64-66[de]:»Oh«, sagte Hagrid, und der Hahn schwang leblos um sein Bein.
-[de] »Gut.
-~^
-73-75[pl]:Więc... tego... poczekam na zewnątrz, panie psorze.
-[pl] I wyszedł, wyraźnie zakłopotany.
-66-68[de]:Dann warte ich draußen.«
-[de] Und verlegen stapfte er hinaus.
-~^
-75-77[pl]:- Nie myśli pan, że to ja? - powtórzył Harry z nadzieją, gdy Dumbledore strzepywał z biurka kogucie pierze.
-[pl] - Nie, Harry, nie myślę - odrzekł Dumbledore, ale minę miał znowu posępną.
-68-70[de]:»Sie glauben nicht, dass ich es war?«, wiederholte Harry hoffnungsvoll, während Dumbledore die Hahnenfedern von seinem Schreibtisch blies.
-[de] »Nein, Harry, ich glaube es nicht«, sagte Dumbledore, wenn auch wieder mit ernstem Gesicht.
-~^
-77-79[pl]:- Chcę jednak z tobą porozmawiać.
-[pl] Harry czekał w napięciu, a dyrektor przyglądał mu się w milczeniu, zetknąwszy końce swoich długich palców.
-70-73[de]:»Aber ich will trotzdem mit dir reden.«
-[de] Dumbledore legte die Fingerspitzen zusammen und musterte ihn.
+74[pl]:- Wcale nie myślę, że to Harry zaatakował tych ludzi.
+64[de]:»Ich glaube nicht, dass Harry diese Leute angegriffen hat.«
+--
+75[pl]:- Och - wysapał Hagrid, a kogut wypadł mu z ręki i pacnął cicho o podłogę.
+65[de]:»Oh«, sagte Hagrid, und der Hahn schwang leblos um sein Bein.
+--
+76[pl]:- No to dobra.
+66[de]:»Gut.
+--
+77[pl]:Więc... tego... poczekam na zewnątrz, panie psorze.
+67[de]:Dann warte ich draußen.«
+--
+78[pl]:I wyszedł, wyraźnie zakłopotany.
+68[de]:Und verlegen stapfte er hinaus.
+--
+79[pl]:- Nie myśli pan, że to ja? - powtórzył Harry z nadzieją, gdy Dumbledore strzepywał z biurka kogucie pierze.
+69[de]:»Sie glauben nicht, dass ich es war?«, wiederholte Harry hoffnungsvoll, während Dumbledore die Hahnenfedern von seinem Schreibtisch blies.
+--
+80[pl]:- Nie, Harry, nie myślę - odrzekł Dumbledore, ale minę miał znowu posępną.
+70[de]:»Nein, Harry, ich glaube es nicht«, sagte Dumbledore, wenn auch wieder mit ernstem Gesicht.
+--
+81[pl]:- Chcę jednak z tobą porozmawiać.
+71[de]:»Aber ich will trotzdem mit dir reden.«
+--
+82-83[pl]:Harry czekał w napięciu, a dyrektor przyglądał mu się w milczeniu, zetknąwszy końce swoich długich palców.
+72-74[de]:Dumbledore legte die Fingerspitzen zusammen und musterte ihn.
 [de] Harry wartete nervös.
 ~^
-79-80[pl]:- Muszę cię zapytać, Harry, czy jest coś, o czym chciałbyś mi powiedzieć - wyrzekł w końcu.
-73-74[de]:»Harry, ich muss dich fragen, ob es etwas gibt, was du mir erzählen möchtest«, sagte er sanft.
+83[pl]:- Muszę cię zapytać, Harry, czy jest coś, o czym chciałbyś mi powiedzieć - wyrzekł w końcu.
+74[de]:»Harry, ich muss dich fragen, ob es etwas gibt, was du mir erzählen möchtest«, sagte er sanft.
+--
+84[pl]:- Cokolwiek by to było.
+75[de]:»Was es auch immer sein mag.«
+--
+85[pl]:Harry nie wiedział, co powiedzieć.
+76[de]:Harry wusste nicht, was er antworten sollte.
+--
+86[pl]:Pomyślał o okrzyku Malfoya („Ty będziesz następna, szlamo!”) i o Eliksirze Wielosokowym, bulgocącym w toalecie Jęczącej Marty.
+77[de]:Er dachte an Malfoy, der »Ihr seid die Nächsten, Schlammblüter!« gerufen  hatte, und an den Vielsaft-Trank, der im Klo der Maulenden Myrte vor sich hin köchelte.
+--
+87-89[pl]:Potem pomyślał o głosie, który usłyszał dwukrotnie, i przypomniał sobie, co powiedział Ron:
+[pl] Słyszenie głosów, których nikt inny nie słyszy, nie jest dobrą oznaką, nawet w świecie czarodziejów.
+78-79[de]:Dann fiel ihm die körperlose Stimme ein, die er zweimal gehört hatte, und das, was Ron gesagt hatte: »Stimmen zu hören, die niemand sonst hören kann, ist kein gutes Zeichen, nicht einmal in der Zaubererwelt.«
 ~^
-80-81[pl]:- Cokolwiek by to było.
-74-75[de]:»Was es auch immer sein mag.«
+89[pl]:Pomyślał też o tym, co mówi o nim cała szkoła, i o narastającym lęku, że naprawdę może go coś łączyć z Salazarem Slytherinem...
+79[de]:Auch dachte er daran, was alle über ihn sagten, und an seine wachsende Angst, dass ihn irgendetwas mit Salazar Slytherin verband ... »Nein«, sagte Harry, »es gibt nichts, Professor ...«
+--
+90-91[pl]:- Nie, panie profesorze - odpowiedział.
 ~^
-81-82[pl]:Harry nie wiedział, co powiedzieć.
-75-76[de]:Harry wusste nicht, was er antworten sollte.
+91[pl]:Podwójny atak na Justyna i Prawie Bezgłowego Nicka sprawił, że to, co dotąd było niepokojem, zamieniło się w prawdziwą panikę.
+80[de]:Der Doppelangriff auf Justin und den Fast Kopflosen Nick verwandelte die angespannte Stimmung im Schloss in helle Panik.
+--
+92[pl]:To dziwne, ale najbardziej przerażał wszystkich los Prawie Bezgłowego Nicka.
+81[de]:Eigenartigerweise war es das Schicksal des Fast Kopflosen Nick, das den Leuten offenbar die größte Sorge bereitete.
+--
+93[pl]:Co zaatakowało ducha?
+82[de]:Was für ein Wesen konnte einem Geist so etwas antun, fragten sich Lehrer und Schüler;
+--
+94[pl]:Cóż za straszliwa potęga mogła skrzywdzić kogoś, kto już był martwy?
+83[de]:was für eine schreckliche Macht konnte jemandem Schaden zufügen, der bereits tot war?
+--
+95[pl]:Wszyscy gorączkowo rezerwowali sobie miejsca w ekspresie Hogwart-Londyn, pragnąc wrócić do domu na Boże Narodzenie.
+84[de]:Fast kam es zu einem Ansturm auf die Fahrkarten für den Hogwarts-Express, denn alle wollten über Weihnachten nach Hause.
+--
+96[pl]:- Wygląda na to, że tylko my zostajemy - powiedział Ron do Harry’ego i Hermiony.
+85[de]:»Wenn das so weitergeht, bleiben wir als Einzige hier«, sagte Ron zu Harry und Hermine.
+--
+97[pl]:- My, Malfoy, Crabbe i Goyle.
+86[de]:»Wir, Malfoy, Crabbe und Goyle.
+--
+98[pl]:Szykują się wesołe ferie, nie ma co!
+87[de]:Das werden lustige Ferien.«
+--
+99[pl]:Crabbe i Goyle, którzy zawsze robili to samo co Malfoy, również wpisali się na listę pozostających w zamku.
+88[de]:Crabbe und Goyle, die Malfoy alles nachmachten, hatten sich ebenfalls in die Liste derer eingetragen, die in den Ferien dableiben wollten.
+--
+100[pl]:Harry cieszył się jednak z tego, że prawie wszyscy wyjeżdżają.
+89[de]:Doch Harry war froh, dass die meisten gingen.
+--
+101[pl]:Miał już dość ludzi obchodzących go wielkim łukiem, jakby się bali, że pokaże im kły albo opluje jadem; miał już dość szeptów, syków i pokazywania palcami.
+90[de]:Er war es leid, dass die andern immer einen großen Bogen um ihn machten, wenn sie ihm begegneten, als ob er gleich Fangarme auswerfen oder Gift spucken würde;
+--
+102-103[pl]:Dla Freda i George’a był to jeszcze jeden powód do wygłupów.
+91-93[de]:er war es leid, dass sie im Vorbeigehen murmelnd und zischelnd mit dem Finger auf ihn zeigten.
+[de] Fred und George allerdings fanden das alles sehr lustig.
 ~^
-82-83[pl]:Pomyślał o okrzyku Malfoya („Ty będziesz następna, szlamo!”) i o Eliksirze Wielosokowym, bulgocącym w toalecie Jęczącej Marty.
-76-77[de]:Er dachte an Malfoy, der »Ihr seid die Nächsten, Schlammblüter!« gerufen  hatte, und an den Vielsaft-Trank, der im Klo der Maulenden Myrte vor sich hin köchelte.
+103[pl]:Zdarzało się, że szli przed Harrym korytarzami, wołając: - Przejście dla dziedzica Slytherina, potężnego czarnoksiężnika!
+93[de]:Sie ließen es sich nicht nehmen, als Harrys Vorhut durch die Gänge zu marschieren und zu rufen: »Macht Platz für den  Erben von Slytherin, ein gaaanz böser Zauberer kommt hier durch ...«
+--
+104[pl]:Percy był wyraźnie zgorszony takim zachowaniem.
+94[de]:Percy missbilligte dieses Verhalten zutiefst.
+--
+105[pl]:- To wcale nie jest powód do śmiechu - skarcił ich za którymś razem.
+95[de]:»Das ist nicht zum Lachen«, sagte er kühl.
+--
+106-108[pl]:- Zjeżdża],
+[pl] Percy - odpowiedział Fred.
+96-97[de]:»Ach, geh aus dem Weg, Percy«, sagte Fred. »
 ~^
-83-84[pl]:Potem pomyślał o głosie, który usłyszał dwukrotnie, i przypomniał sobie, co powiedział Ron: Słyszenie głosów, których nikt inny nie słyszy, nie jest dobrą oznaką, nawet w świecie czarodziejów.
-77-78[de]:Dann fiel ihm die körperlose Stimme ein, die er zweimal gehört hatte, und das, was Ron gesagt hatte: »Stimmen zu hören, die niemand sonst hören kann, ist kein gutes Zeichen, nicht einmal in der Zaubererwelt.«
+108[pl]:- Harry się spieszy.
+97[de]:Harry hat's eilig.«
+--
+109[pl]:- Tak, zasuwa do Komnaty Tajemnic na filiżankę herbaty ze swoim jadowitym sługą - dodał George, chichocąc.
+98[de]:»Ja, er macht schnell einen Abstecher in die Kammer des Schreckens auf eine Tasse Tee mit seinem reißzähnigen Knecht«, sagte George glucksend.
+--
+110[pl]:Ginny też nie widziała w tym nic zabawnego.
+99[de]:Auch Ginny fand das nicht lustig.
+--
+111[pl]:- Och, przestańcie! - jęczała za każdym razem, kiedy Fred pytał głośno Harry’ego, kto ma być jego następną ofiarą, albo gdy George udawał, że przed każdym spotkaniem z Harrym musi zjeść wielką główkę czosnku.
+100[de]:»Ach, hört auf«, flehte sie jedes Mal, wenn Fred Harry lauthals fragte, wen er denn als Nächsten anzugreifen gedenke, oder George so tat, als wehre er Harry mit einem Knoblauchzopf ab.
+--
+112-113[pl]:Harry’emu to nie przeszkadzało; czuł się nawet lepiej, widząc, że uznawanie go za dziedzica Slytherina wydaje się śmieszne przynajmniej Fredowi i George’owi.
+101-103[de]:Harry war es gleich;
+[de] er fühlte sich wohler bei dem Gedanken, dass wenigstens Fred und George die Vorstellung, er sei der Erbe Slytherins, für ausgesprochen lächerlich hielten.
 ~^
-84-86[pl]:Pomyślał też o tym, co mówi o nim cała szkoła, i o narastającym lęku, że naprawdę może go coś łączyć z Salazarem Slytherinem...
-[pl] - Nie, panie profesorze - odpowiedział.
-78-79[de]:Auch dachte er daran, was alle über ihn sagten, und an seine wachsende Angst, dass ihn irgendetwas mit Salazar Slytherin verband ... »Nein«, sagte Harry, »es gibt nichts, Professor ...«
-~^
-86-87[pl]:Podwójny atak na Justyna i Prawie Bezgłowego Nicka sprawił, że to, co dotąd było niepokojem, zamieniło się w prawdziwą panikę.
-79-80[de]:Der Doppelangriff auf Justin und den Fast Kopflosen Nick verwandelte die angespannte Stimmung im Schloss in helle Panik.
-~^
-87-88[pl]:To dziwne, ale najbardziej przerażał wszystkich los Prawie Bezgłowego Nicka.
-80-81[de]:Eigenartigerweise war es das Schicksal des Fast Kopflosen Nick, das den Leuten offenbar die größte Sorge bereitete.
-~^
-88-89[pl]:Co zaatakowało ducha?
-81-82[de]:Was für ein Wesen konnte einem Geist so etwas antun, fragten sich Lehrer und Schüler;
-~^
-89-90[pl]:Cóż za straszliwa potęga mogła skrzywdzić kogoś, kto już był martwy?
-82-83[de]:was für eine schreckliche Macht konnte jemandem Schaden zufügen, der bereits tot war?
-~^
-90-91[pl]:Wszyscy gorączkowo rezerwowali sobie miejsca w ekspresie Hogwart-Londyn, pragnąc wrócić do domu na Boże Narodzenie.
-83-84[de]:Fast kam es zu einem Ansturm auf die Fahrkarten für den Hogwarts-Express, denn alle wollten über Weihnachten nach Hause.
-~^
-91-94[pl]:- Wygląda na to, że tylko my zostajemy - powiedział Ron do Harry’ego i Hermiony.
-[pl] - My, Malfoy, Crabbe i Goyle.
-[pl] Szykują się wesołe ferie, nie ma co!
-84-86[de]:»Wenn das so weitergeht, bleiben wir als Einzige hier«, sagte Ron zu Harry und Hermine.
-[de] »Wir, Malfoy, Crabbe und Goyle. Das werden lustige Ferien.«
-~^
-94-95[pl]:Crabbe i Goyle, którzy zawsze robili to samo co Malfoy, również wpisali się na listę pozostających w zamku.
-86-87[de]:Crabbe und Goyle, die Malfoy alles nachmachten, hatten sich ebenfalls in die Liste derer eingetragen, die in den Ferien dableiben wollten.
-~^
-95-96[pl]:Harry cieszył się jednak z tego, że prawie wszyscy wyjeżdżają.
-87-88[de]:Doch Harry war froh, dass die meisten gingen.
-~^
-96-97[pl]:Miał już dość ludzi obchodzących go wielkim łukiem, jakby się bali, że pokaże im kły albo opluje jadem; miał już dość szeptów, syków i pokazywania palcami.
-88-90[de]:Er war es leid, dass die andern immer einen großen Bogen um ihn machten, wenn sie ihm begegneten, als ob er gleich Fangarme auswerfen oder Gift spucken würde;
-[de] er war es leid, dass sie im Vorbeigehen murmelnd und zischelnd mit dem Finger auf ihn zeigten.
-~^
-97-100[pl]:Dla Freda i George’a był to jeszcze jeden powód do wygłupów.
-[pl] Zdarzało się, że szli przed Harrym korytarzami, wołając: - Przejście dla dziedzica Slytherina, potężnego czarnoksiężnika!
-[pl] Percy był wyraźnie zgorszony takim zachowaniem.
-90-95[de]:Fred und George allerdings fanden das alles sehr lustig.
-[de] Sie ließen es sich nicht nehmen, als Harrys Vorhut durch die Gänge zu marschieren und zu rufen: »
-[de] Macht
-[de] Platz für den  Erben von Slytherin, ein gaaanz böser Zauberer kommt hier durch ...«
-[de] Percy missbilligte dieses Verhalten zutiefst.
-~^
-100-101[pl]:- To wcale nie jest powód do śmiechu - skarcił ich za którymś razem.
-95-96[de]:»Das ist nicht zum Lachen«, sagte er kühl.
-~^
-101-102[pl]:- Zjeżdża], Percy - odpowiedział Fred.
-96-97[de]:»Ach, geh aus dem Weg, Percy«, sagte Fred.
-~^
-102-103[pl]:- Harry się spieszy.
-97-98[de]:»Harry hat's eilig.«
-~^
-103-104[pl]:- Tak, zasuwa do Komnaty Tajemnic na filiżankę herbaty ze swoim jadowitym sługą - dodał George, chichocąc.
-98-99[de]:»Ja, er macht schnell einen Abstecher in die Kammer des Schreckens auf eine Tasse Tee mit seinem reißzähnigen Knecht«, sagte George glucksend.
-~^
-104-105[pl]:Ginny też nie widziała w tym nic zabawnego.
-99-100[de]:Auch Ginny fand das nicht lustig.
-~^
-105-106[pl]:- Och, przestańcie! - jęczała za każdym razem, kiedy Fred pytał głośno Harry’ego, kto ma być jego następną ofiarą, albo gdy George udawał, że przed każdym spotkaniem z Harrym musi zjeść wielką główkę czosnku.
-100-102[de]:»Ach, hört auf«, flehte sie jedes Mal, wenn Fred Harry lauthals fragte, wen er denn als Nächsten anzugreifen gedenke, oder George so tat, als wehre er Harry mit einem Knoblauchzopf ab.
-[de] Harry war es gleich;
-~^
-106-107[pl]:Harry’emu to nie przeszkadzało; czuł się nawet lepiej, widząc, że uznawanie go za dziedzica Slytherina wydaje się śmieszne przynajmniej Fredowi i George’owi.
-102-103[de]:er fühlte sich wohler bei dem Gedanken, dass wenigstens Fred und George die Vorstellung, er sei der Erbe Slytherins, für ausgesprochen lächerlich hielten.
-~^
-107-111[pl]:Natomiast ich wygłupy wyraźnie złościły Dracona Malfoya, jeśli był ich świadkiem.
-[pl] - A wiecie dlaczego?
+113[pl]:Natomiast ich wygłupy wyraźnie złościły Dracona Malfoya, jeśli był ich świadkiem.
+103[de]:Doch ihr Gekasper schien Draco Malfoy in Rage zu bringen, der bei jedem ihrer Auftritte ein wenig saurer aussah.
+--
+114-116[pl]:- A wiecie dlaczego?
 [pl] Bo aż go rozsadza, żeby oznajmić, że to on jest prawdziwym dziedzicem Slytherina - powiedział Ron tonem znawcy.
-[pl] - Wiecie, jak nie znosi, kiedy ktoś go w czymś wyprzedza, a Harry skupia na sobie całą uwagę.
-103-106[de]:Doch ihr Gekasper schien Draco Malfoy in Rage zu bringen, der bei jedem ihrer Auftritte ein wenig saurer aussah.
-[de] »Eben weil es fast aus ihm herausplatzt, dass es in Wahrheit er ist«, sagte Ron ahnungsvoll.
-[de] »Ihr wisst ja, wie er jeden hasst, der besser ist als er, und du, Harry, kriegst die ganze Anerkennung für seine schmutzige Arbeit.«
+104-105[de]:»Eben weil es fast aus ihm herausplatzt, dass es in Wahrheit er ist«, sagte Ron ahnungsvoll.
 ~^
-111-113[pl]:- Już niedługo - powiedziała Hermiona z mściwą satysfakcją.
-[pl] - Eliksir Wielosokowy jest już prawie gotowy.
-106-108[de]:»Nicht mehr lange«, sagte Hermine zufrieden.
-[de] »Der Vielsaft-Trank ist fast fertig.
+116[pl]:- Wiecie, jak nie znosi, kiedy ktoś go w czymś wyprzedza, a Harry skupia na sobie całą uwagę.
+105[de]:»Ihr wisst ja, wie er jeden hasst, der besser ist als er, und du, Harry, kriegst die ganze Anerkennung für seine schmutzige Arbeit.«
+--
+117[pl]:- Już niedługo - powiedziała Hermiona z mściwą satysfakcją.
+106[de]:»Nicht mehr lange«, sagte Hermine zufrieden.
+--
+118[pl]:- Eliksir Wielosokowy jest już prawie gotowy.
+107[de]:»Der Vielsaft-Trank ist fast fertig.
+--
+119[pl]:Za dzień lub dwa wyciągniemy z niego całą prawdę.
+108[de]:In den nächsten Tagen holen wir die Wahrheit aus ihm heraus.«
+--
+120[pl]:W końcu nadszedł koniec semestru i zamek ogarnęła cisza głęboka jak śnieg na otaczających go łąkach.
+109[de]:Endlich hatten die Weihnachtsferien begonnen und eine Stille, so tief wie der Schnee auf den Ländereien, senkte sich über das Schloss.
+--
+121[pl]:Harry’emu nie wydawała się wcale ponura; odnajdywał w niej spokój i cieszył się, że teraz on, Weasleyowie i Hermiona mają całą wieżę Gryffindoru dla siebie, co oznaczało, że mogą grać w Eksplodującego Durnia, nie przeszkadzając nikomu, i ćwiczyć pojedynki.
+110[de]:Harry stimmte sie friedlich, nicht düster, und er freute sich, dass er, Hermine und die Weasleys den Gryffindor-Turm für sich allein hatten, was hieß, sie konnten lautstark »Snape explodiert« spielen, ohne jemanden zu  stören, und in Ruhe Duellieren üben.
+--
+122-123[pl]:Fred, George i Ginny woleli zostać w zamku niż jechać z rodzicami do Egiptu, żeby odwiedzić Billa.
+111-113[de]:Fred, George und Ginny waren lieber in der Schule geblieben als mit Mr und Mrs
+[de] Weasley Bill in Ägypten zu besuchen.
 ~^
-113-115[pl]:Za dzień lub dwa wyciągniemy z niego całą prawdę.
-[pl] W końcu nadszedł koniec semestru i zamek ogarnęła cisza głęboka jak śnieg na otaczających go łąkach.
-108-111[de]:In den nächsten Tagen holen wir die Wahrheit aus ihm heraus.
-[de] «
-[de] Endlich hatten die Weihnachtsferien begonnen und eine Stille, so tief wie der Schnee auf den Ländereien, senkte sich über das Schloss.
-~^
-115-116[pl]:Harry’emu nie wydawała się wcale ponura; odnajdywał w niej spokój i cieszył się, że teraz on, Weasleyowie i Hermiona mają całą wieżę Gryffindoru dla siebie, co oznaczało, że mogą grać w Eksplodującego Durnia, nie przeszkadzając nikomu, i ćwiczyć pojedynki.
-111-112[de]:Harry stimmte sie friedlich, nicht düster, und er freute sich, dass er, Hermine und die Weasleys den Gryffindor-Turm für sich allein hatten, was hieß, sie konnten lautstark »Snape explodiert« spielen, ohne jemanden zu  stören, und in Ruhe Duellieren üben.
-~^
-116-117[pl]:Fred, George i Ginny woleli zostać w zamku niż jechać z rodzicami do Egiptu, żeby odwiedzić Billa.
-112-113[de]:Fred, George und Ginny waren lieber in der Schule geblieben als mit Mr und Mrs Weasley Bill in Ägypten zu besuchen.
-~^
-117-119[pl]:Percy krzywił się na ich zachowanie, które uważał za dziecinne, i nie spędzał wiele czasu w salonie Gryffindoru.
+123-125[pl]:Percy krzywił się na ich zachowanie, które uważał za dziecinne, i nie spędzał wiele czasu w salonie Gryffindoru.
 [pl] Oświadczył im pompatycznie, że on zostaje na ferie bożonarodzeniowe tylko dlatego, że jest jego obowiązkiem jako prefekta wspieranie profesorów w tak trudnym okresie.
 113-114[de]:Percy, der ihr, wie er es nannte, kindisches Betragen verachtete, tauchte selten im Gemeinschaftsraum der Gryffindors auf Er hatte ihnen mit dem Brustton der Überzeugung erklärt, dass er nur deshalb über Weihnachten bleibe, weil es seine Pflicht als Vertrauensschüler sei, die Lehrer in diesen unruhigen Zeiten zu unterstützen.
 ~^
-119-120[pl]:Nadszedł ranek Bożego Narodzenia, zimny i mokry.
-114-115[de]:Der Weihnachtsmorgen brach an, kalt und weiß.
-~^
-120-121[pl]:Harry’ego i Rona wcześnie obudziła Hermiona, która wpadła do dormitorium już kompletnie ubrana, przynosząc im prezenty.
-115-116[de]:Harry und Ron, die Einzigen im Schlafsaal, wurden sehr früh von Hermine geweckt, die vollständig angezogen hereinplatzte und Geschenke für beide in den Armen trug.
-~^
-121-122[pl]:- Pobudka! - krzyknęła, rozsuwając zasłony na oknie.
-116-117[de]:»Aufwachen!«, rief sie laut und zog die Vorhänge zurück.
-~^
-122-123[pl]:- Hermiono... nie powinnaś wchodzić do sypialni dla chłopców - powiedział Ron, zasłaniając sobie oczy przed światłem.
-117-118[de]:»Hermine, du darfst eigentlich nicht hier drin sein sagte Ron und hob die Hand gegen das Licht.
-~^
-123-124[pl]:- Wesołych świąt! - zawołała Hermiona, rzucając w niego prezentem.
-118-119[de]:»Ebenfalls frohe Weihnachten«, sagte Hermine und warf ihm ein Geschenk zu.
-~^
-124-128[pl]:- Jestem już na nogach od godziny, dodałam do eliksiru trochę much siatkoskrzydłych.
-[pl] Jest gotowy.
-[pl] Harry usiadł gwałtownie, całkowicie rozbudzony.
-[pl] - Jesteś pewna?
-119-122[de]:»Ich bin schon fast eine Stunde auf den Beinen und hab noch ein paar Florfliegen in den Zaubertrank gemischt.
-[de] Er ist fertig.«
-[de] Harry, plötzlich hellwach, setzte sich auf.
-~^
-128-129[pl]:- Absolutnie - oznajmiła Hermiona, podnosząc szczura Parszywka, żeby móc usiąść w nogach łóżka.
-122-123[de]:»Bist du sicher?« »Vollkommen«, sagte Hermine und schob Krätze, die Ratte, beiseite, so dass sie sich ans Ende seines Himmelbetts setzen konnte.
-~^
-129-130[pl]:- Jeśli mamy to zrobić, to możemy dziś wieczorem.
-123-124[de]:»Wenn wir's versuchen, dann würd ich sagen, heute Abend.«
-~^
-130-131[pl]:W tym momencie do pokoju wleciała Hedwiga, niosąc w dziobie bardzo małą paczuszkę.
-124-126[de]:In diesem Augenblick schwebte Hedwig herein.
+125[pl]:Nadszedł ranek Bożego Narodzenia, zimny i mokry.
+114[de]:Der Weihnachtsmorgen brach an, kalt und weiß.
+--
+126[pl]:Harry’ego i Rona wcześnie obudziła Hermiona, która wpadła do dormitorium już kompletnie ubrana, przynosząc im prezenty.
+115[de]:Harry und Ron, die Einzigen im Schlafsaal, wurden sehr früh von Hermine geweckt, die vollständig angezogen hereinplatzte und Geschenke für beide in den Armen trug.
+--
+127[pl]:- Pobudka! - krzyknęła, rozsuwając zasłony na oknie.
+116[de]:»Aufwachen!«, rief sie laut und zog die Vorhänge zurück.
+--
+128[pl]:- Hermiono... nie powinnaś wchodzić do sypialni dla chłopców - powiedział Ron, zasłaniając sobie oczy przed światłem.
+117[de]:»Hermine, du darfst eigentlich nicht hier drin sein sagte Ron und hob die Hand gegen das Licht.
+--
+129[pl]:- Wesołych świąt! - zawołała Hermiona, rzucając w niego prezentem.
+118[de]:»Ebenfalls frohe Weihnachten«, sagte Hermine und warf ihm ein Geschenk zu.
+--
+130[pl]:- Jestem już na nogach od godziny, dodałam do eliksiru trochę much siatkoskrzydłych.
+119[de]:»Ich bin schon fast eine Stunde auf den Beinen und hab noch ein paar Florfliegen in den Zaubertrank gemischt.
+--
+131[pl]:Jest gotowy.
+120[de]:Er ist fertig.«
+--
+132[pl]:Harry usiadł gwałtownie, całkowicie rozbudzony.
+121[de]:Harry, plötzlich hellwach, setzte sich auf.
+--
+133[pl]:- Jesteś pewna?
+122[de]:»Bist du sicher?«
+--
+134[pl]:- Absolutnie - oznajmiła Hermiona, podnosząc szczura Parszywka, żeby móc usiąść w nogach łóżka.
+123[de]:»Vollkommen«, sagte Hermine und schob Krätze, die Ratte, beiseite, so dass sie sich ans Ende seines Himmelbetts setzen konnte.
+--
+135[pl]:- Jeśli mamy to zrobić, to możemy dziś wieczorem.
+124[de]:»Wenn wir's versuchen, dann würd ich sagen, heute Abend.«
+--
+136-137[pl]:W tym momencie do pokoju wleciała Hedwiga, niosąc w dziobie bardzo małą paczuszkę.
+125-127[de]:In diesem Augenblick schwebte Hedwig herein.
 [de] Im Schnabel trug sie ein sehr kleines Päckchen.
 ~^
-131-132[pl]:- Cześć! - powitał ją uradowany Harry, kiedy wylądowała na łóżku.
-126-127[de]:»Hallo«, sagte Harry glücklich, als sie auf seinem Bett landete.
-~^
-132-133[pl]:- Już nie jesteś na mnie obrażona?
-127-128[de]:»Sprichst du wieder mit mir?«
-~^
-133-135[pl]:Uszczypnęła go pieszczotliwie w ucho, co było o wiele milszym prezentem niż to, co mu przyniosła, a był to prezent od Dursleyów.
-[pl] Przysłali mu wykałaczkę i krótki liścik, w którym zapytywali, czy uda mu się pozostać w Hogwarcie również przez całe lato.
-128-131[de]:Zutraulich knabberte sie an seinem Ohr, was ein viel besseres Geschenk war als das, was sie ihm brachte.
+137[pl]:- Cześć! - powitał ją uradowany Harry, kiedy wylądowała na łóżku.
+127[de]:»Hallo«, sagte Harry glücklich, als sie auf seinem Bett landete.
+--
+138[pl]:- Już nie jesteś na mnie obrażona?
+128[de]:»Sprichst du wieder mit mir?«
+--
+139-140[pl]:Uszczypnęła go pieszczotliwie w ucho, co było o wiele milszym prezentem niż to, co mu przyniosła, a był to prezent od Dursleyów.
+129-131[de]:Zutraulich knabberte sie an seinem Ohr, was ein viel besseres Geschenk war als das, was sie ihm brachte.
 [de] Denn wie sich herausstellte, kam es von den Dursleys.
-[de] Sie hatten Harry  einen Zahnstocher geschickt und einen Zettel, auf dem es hieß, er solle fragen, ob er auch während der Sommerferien in Hogwarts bleiben könne.
 ~^
-135-136[pl]:Pozostałe prezenty były o wiele przyjemniejsze.
-131-132[de]:Die übrigen Weihnachtsgeschenke für Harry waren um einiges erfreulicher.
-~^
-136-137[pl]:Hagrid przysłał mu dużą puszkę karmelowej krajanki, którą Harry postanowił zmiękczyć przez podgrzanie.
-132-133[de]:Hagrid hatte ihm eine große Dose mit Sirupbonbons geschickt, die Harry am Feuer etwas weicher machen wollte, bevor er sie aß.
-~^
-137-138[pl]:Ron dał mu książkę pod tytułem W powietrzu z Armatami, pełną bardzo ciekawych faktów o jego ulubionej drużynie quidditcha, a Hermiona kupiła mu luksusowe orle pióro.
-133-135[de]:Ron hatte ihm ein Buch geschenkt, Aufjagd mit den Cannons, voll interessanter Geschichten über seine Lieblings-Quidditch-Mannschaft.
+140[pl]:Przysłali mu wykałaczkę i krótki liścik, w którym zapytywali, czy uda mu się pozostać w Hogwarcie również przez całe lato.
+131[de]:Sie hatten Harry  einen Zahnstocher geschickt und einen Zettel, auf dem es hieß, er solle fragen, ob er auch während der Sommerferien in Hogwarts bleiben könne.
+--
+141[pl]:Pozostałe prezenty były o wiele przyjemniejsze.
+132[de]:Die übrigen Weihnachtsgeschenke für Harry waren um einiges erfreulicher.
+--
+142[pl]:Hagrid przysłał mu dużą puszkę karmelowej krajanki, którą Harry postanowił zmiękczyć przez podgrzanie.
+133[de]:Hagrid hatte ihm eine große Dose mit Sirupbonbons geschickt, die Harry am Feuer etwas weicher machen wollte, bevor er sie aß.
+--
+143-144[pl]:Ron dał mu książkę pod tytułem W powietrzu z Armatami, pełną bardzo ciekawych faktów o jego ulubionej drużynie quidditcha, a Hermiona kupiła mu luksusowe orle pióro.
+134-136[de]:Ron hatte ihm ein Buch geschenkt, Aufjagd mit den Cannons, voll interessanter Geschichten über seine Lieblings-Quidditch-Mannschaft.
 [de] Von Hermine bekam er einen prächtigen Adlerfederkiel.
 ~^
-138-140[pl]:W ostatniej paczce znalazł nowy, ręcznie robiony sweter i wielki placek ze śliwkami od pani Weasley.
-[pl] Kiedy wziął do ręki jej kartkę, przeszyło go poczucie winy, bo pomyślał o samochodzie pana Weasleya, którego nikt nie widział od czasu pamiętnej kraksy, i o punktach regulaminu szkolnego, które on i Ron właśnie zamierzali złamać.
-135-139[de]:Harry öffnete das letzte Päckchen und fand einen neuen, selbst gestrickten Pullover von Mrs Weasley und einen großen Pflaumenkuchen.
-[de] Mit einem neuen Anflug von Schuldgefühlen las er ihre Karte.
-[de] Er dachte an
-[de] Mr Weasleys Wagen, der seit ihrer Bruchlandung verschollen war, und das ganze Bündel von Regelbrüchen, die er und Ron schon wieder ausheckten.
+144[pl]:W ostatniej paczce znalazł nowy, ręcznie robiony sweter i wielki placek ze śliwkami od pani Weasley.
+136[de]:Harry öffnete das letzte Päckchen und fand einen neuen, selbst gestrickten Pullover von Mrs Weasley und einen großen Pflaumenkuchen.
+--
+145-146[pl]:Kiedy wziął do ręki jej kartkę, przeszyło go poczucie winy, bo pomyślał o samochodzie pana Weasleya, którego nikt nie widział od czasu pamiętnej kraksy, i o punktach regulaminu szkolnego, które on i Ron właśnie zamierzali złamać.
+137-139[de]:Mit einem neuen Anflug von Schuldgefühlen las er ihre Karte.
+[de] Er dachte an Mr Weasleys Wagen, der seit ihrer Bruchlandung verschollen war, und das ganze Bündel von Regelbrüchen, die er und Ron schon wieder ausheckten.
 ~^
-140-141[pl]:Nikt, nawet ci, którzy planowali wypicie Eliksiru Wielosokowego, nie mogli nie cieszyć się na bożonarodzeniowy obiad w Hogwarcie.
-139-140[de]:Keiner konnte umhin, das Weihnachtsessen in Hogwarts nicht zu genießen, nicht einmal einer, den es davor grauste, später den Vielsaft-Trank zu schlucken.
-~^
-141-143[pl]:Wielka Sala wyglądała naprawdę wspaniale.
-[pl] Pod ścianami stało kilkanaście okrytych śnieżnym puchem choinek, z sufitu zwieszały się grube festony ostrokrzewu i jemioły, padał zaczarowany śnieg, suchy i ciepły.
-140-143[de]:Die Große Halle war herrlich geschmückt.
-[de] Da waren nicht nur das Dutzend- mit Eiskristallen gezuckerter Weihnachtsbäume und die dicht geflochtenen Bänder aus Stechpalmenzweigen und Misteln, die kreuz und quer unter die Decke gespannt waren;
+146[pl]:Nikt, nawet ci, którzy planowali wypicie Eliksiru Wielosokowego, nie mogli nie cieszyć się na bożonarodzeniowy obiad w Hogwarcie.
+139[de]:Keiner konnte umhin, das Weihnachtsessen in Hogwarts nicht zu genießen, nicht einmal einer, den es davor grauste, später den Vielsaft-Trank zu schlucken.
+--
+147[pl]:Wielka Sala wyglądała naprawdę wspaniale.
+140[de]:Die Große Halle war herrlich geschmückt.
+--
+148-149[pl]:Pod ścianami stało kilkanaście okrytych śnieżnym puchem choinek, z sufitu zwieszały się grube festony ostrokrzewu i jemioły, padał zaczarowany śnieg, suchy i ciepły.
+141-143[de]:Da waren nicht nur das Dutzend- mit Eiskristallen gezuckerter Weihnachtsbäume und die dicht geflochtenen Bänder aus Stechpalmenzweigen und Misteln, die kreuz und quer unter die Decke gespannt waren;
 [de] auch verzauberter Schnee rieselte herab, weich und trocken.
 ~^
-143-144[pl]:Dumbledore odśpiewał z nimi kilka swoich ulubionych kolęd, a Hagrid promieniał coraz bardziej (i głośniej) z każdym pucharem gorącego wina z korzeniami i koglem-moglem.
-143-144[de]:Dumbledore stimmte mit ihnen ein paar seiner liebsten Weihnachtslieder an, wobei Hagrid mit jedem Becher Eierpunsch, den er schluckte, lauter dröhnte.
+149[pl]:Dumbledore odśpiewał z nimi kilka swoich ulubionych kolęd, a Hagrid promieniał coraz bardziej (i głośniej) z każdym pucharem gorącego wina z korzeniami i koglem-moglem.
+143[de]:Dumbledore stimmte mit ihnen ein paar seiner liebsten Weihnachtslieder an, wobei Hagrid mit jedem Becher Eierpunsch, den er schluckte, lauter dröhnte.
+--
+150[pl]:Percy, który nie zauważył, że Fred zaczarował mu odznakę, tak że teraz zamiast słowa „Prefekt” widniał na niej napis: „Pierdek”, wciąż ich pytał, co tym razem knują.
+144[de]:Percy, der nicht bemerkt hatte, dass Fred sein Vertrauensschülerabzeichen verzaubert hatte, so dass nun »Eierkopf« darauf zu lesen war, fragte sie andauernd, worüber sie denn kicherten.
+--
+151[pl]:Harry nie zwracał uwagi nawet na Malfoya, który robił głośne i obraźliwe uwagi na temat jego nowego swetra.
+145[de]:Harry störte es nicht einmal, dass Draco Malfoy drüben  am Tisch der Slytherins mit lauter Stimme abfällige Bemerkungen über seinen neuen Pullover machte.
+--
+152[pl]:Wiedział, że przy odrobinie szczęścia za parę godzin dowiedzą się o Malfoyu wszystkiego.
+146[de]:Mit ein wenig Glück würde er es Malfoy in ein paar Stunden heimzahlen.
+--
+153[pl]:Ledwo Harry i Ron pochłonęli trzecią dokładkę bożonarodzeniowego puddingu, Hermiona dała im znak, żeby za nią wyszli.
+147[de]:Harry und Ron hatten kaum ihren dritten Nachschlag Weihnachtspudding aufgegessen, als Hermine sie aus der Halle winkte, um ein letztes Mal den Plan für diesen Abend durchzugehen.
+--
+154[pl]:- Musimy jeszcze zdobyć odrobinę tych, w których się zamienicie - powiedziała rzeczowym tonem, jakby wysyłała ich do sklepu po proszek do prania.
+148[de]:»Wir brauchen immer noch Stückchen von den Leuten, in die ihr euch verwandeln wollt«, sagte Hermine ganz sachlich, als schickte sie die beiden in den Laden, um Waschpulver zu kaufen.
+--
+155[pl]:- Chyba jest oczywiste, że chodzi o Crabbe’a i Goyle’a, to jego najlepsi przyjaciele i im powie wszystko.
+149[de]:»Und natürlich wäre es am besten, wenn ihr etwas von Crabbe und Goyle abkriegt, die sind Malfoys beste Freunde, denen wird er alles erzählen.
+--
+156-157[pl]:Musicie zdobyć parę ich włosów.
 ~^
-144-146[pl]:Percy, który nie zauważył, że Fred zaczarował mu odznakę, tak że teraz zamiast słowa „Prefekt” widniał na niej napis: „Pierdek”, wciąż ich pytał, co tym razem knują.
-[pl] Harry nie zwracał uwagi nawet na Malfoya, który robił głośne i obraźliwe uwagi na temat jego nowego swetra.
-144-146[de]:Percy, der nicht bemerkt hatte, dass Fred sein Vertrauensschülerabzeichen verzaubert hatte, so dass nun »Eierkopf« darauf zu lesen war, fragte sie andauernd, worüber sie denn kicherten.
-[de] Harry störte es nicht einmal, dass Draco Malfoy drüben  am Tisch der Slytherins mit lauter Stimme abfällige Bemerkungen über seinen neuen Pullover machte.
-~^
-146-147[pl]:Wiedział, że przy odrobinie szczęścia za parę godzin dowiedzą się o Malfoyu wszystkiego.
-146-147[de]:Mit ein wenig Glück würde er es Malfoy in ein paar Stunden heimzahlen.
-~^
-147-148[pl]:Ledwo Harry i Ron pochłonęli trzecią dokładkę bożonarodzeniowego puddingu, Hermiona dała im znak, żeby za nią wyszli.
-147-148[de]:Harry und Ron hatten kaum ihren dritten Nachschlag Weihnachtspudding aufgegessen, als Hermine sie aus der Halle winkte, um ein letztes Mal den Plan für diesen Abend durchzugehen.
-~^
-148-149[pl]:- Musimy jeszcze zdobyć odrobinę tych, w których się zamienicie - powiedziała rzeczowym tonem, jakby wysyłała ich do sklepu po proszek do prania.
-148-149[de]:»Wir brauchen immer noch Stückchen von den Leuten, in die ihr euch verwandeln wollt«, sagte Hermine ganz sachlich, als schickte sie die beiden in den Laden, um Waschpulver zu kaufen.
-~^
-149-151[pl]:- Chyba jest oczywiste, że chodzi o Crabbe’a i Goyle’a, to jego najlepsi przyjaciele i im powie wszystko.
-[pl] Musicie zdobyć parę ich włosów.
-149-150[de]:»Und natürlich wäre es am besten, wenn ihr etwas von Crabbe und Goyle abkriegt, die sind Malfoys beste Freunde, denen wird er alles erzählen.
-~^
-151-153[pl]:No i musimy być pewni, że prawdziwi Crabbe i Goyle nie wpadną na nas, kiedy będziemy wypytywać Malfoya.
-[pl] - Wszystko już obmyśliłam - dodała, nie zwracając uwagi na ich ogłupiałe miny.
-150-152[de]:Und wir müssen auch dafür sorgen, dass die echten Crabbe und Goyle nicht hereinplatzen, während wir ihn befragen.
-[de] Ich hab alles genau geplant«, fuhr sie gelassen fort und achtete nicht im Geringsten auf Harrys und Rons verdutzte Gesichter.
-~^
-153-154[pl]:Pokazała im dwa nieco rozmiękłe ciasteczka czekoladowe.
-152-153[de]:Sie hielt zwei üppige Schokoladenkuchen hoch.
-~^
-154-155[pl]:- Nasyciłam je Eliksirem Słodkiego Snu.
-153-154[de]:»Die hab ich mit einem einfachen Schlafmittel gefüllt.
-~^
-155-156[pl]:Musicie tylko zadbać, żeby Crabbe i Goyle gdzieś się na nie natknęli.
-154-155[de]:Ihr müsst nur dafür sorgen, dass Crabbe und Goyle sie finden.
-~^
-156-157[pl]:Wiecie, jacy są łakomi, zjedzą je na pewno.
-155-156[de]:Ihr wisst, wie gierig sie sind, die können gar nicht anders, als sie aufzufuttern.
-~^
-157-158[pl]:A kiedy zasną, wyrwiecie im po parę włosów, a ich samych ukryjecie w komórce na miotły.
-156-157[de]:Sobald sie eingeschlafen sind, rupft ihr ihnen ein paar Haare aus und versteckt sie im Besenschrank.«
-~^
-158-159[pl]:Harry i Ron spojrzeli na siebie wytrzeszczonymi oczami.
-157-158[de]:Harry und Ron sahen sich ungläubig an.
-~^
-159-161[pl]:- Hermiono, nie sądzę...
+157[pl]:No i musimy być pewni, że prawdziwi Crabbe i Goyle nie wpadną na nas, kiedy będziemy wypytywać Malfoya.
+150[de]:Und wir müssen auch dafür sorgen, dass die echten Crabbe und Goyle nicht hereinplatzen, während wir ihn befragen.
+--
+158[pl]:- Wszystko już obmyśliłam - dodała, nie zwracając uwagi na ich ogłupiałe miny.
+151[de]:Ich hab alles genau geplant«, fuhr sie gelassen fort und achtete nicht im Geringsten auf Harrys und Rons verdutzte Gesichter.
+--
+159[pl]:Pokazała im dwa nieco rozmiękłe ciasteczka czekoladowe.
+152[de]:Sie hielt zwei üppige Schokoladenkuchen hoch.
+--
+160[pl]:- Nasyciłam je Eliksirem Słodkiego Snu.
+153[de]:»Die hab ich mit einem einfachen Schlafmittel gefüllt.
+--
+161[pl]:Musicie tylko zadbać, żeby Crabbe i Goyle gdzieś się na nie natknęli.
+154[de]:Ihr müsst nur dafür sorgen, dass Crabbe und Goyle sie finden.
+--
+162[pl]:Wiecie, jacy są łakomi, zjedzą je na pewno.
+155[de]:Ihr wisst, wie gierig sie sind, die können gar nicht anders, als sie aufzufuttern.
+--
+163[pl]:A kiedy zasną, wyrwiecie im po parę włosów, a ich samych ukryjecie w komórce na miotły.
+156[de]:Sobald sie eingeschlafen sind, rupft ihr ihnen ein paar Haare aus und versteckt sie im Besenschrank.«
+--
+164[pl]:Harry i Ron spojrzeli na siebie wytrzeszczonymi oczami.
+157[de]:Harry und Ron sahen sich ungläubig an.
+--
+165-167[pl]:- Hermiono, nie sądzę...
 [pl] - To się nie uda...
 158-159[de]:»Hermine, ich glaub nicht -« »Das könnte übel ausgehen -«
 ~^
-161-162[pl]:Ale w oczach Hermiony dostrzegli stalowy błysk, bardzo przypominający spojrzenie profesor McGonagall, kiedy ktoś próbował się jej sprzeciwić.
-159-160[de]:Doch Hermine hatte einen Blick aus Stahl, nicht unähnlich dem, den Professor McGonagall manchmal zeigte.
-~^
-162-163[pl]:- Bez włosów Crabbe’a i Goyle’a eliksir będzie bezużyteczny - oświadczyła stanowczo.
-160-161[de]:»Der Trank ist nutzlos ohne Crabbes und Goyles Haare«, sagte sie entschieden.
-~^
-163-166[pl]:- Chcecie wypytać Malfoya, czy nie chcecie?
-[pl] - No dobra już, dobra - powiedział Harry.
+167[pl]:Ale w oczach Hermiony dostrzegli stalowy błysk, bardzo przypominający spojrzenie profesor McGonagall, kiedy ktoś próbował się jej sprzeciwić.
+159[de]:Doch Hermine hatte einen Blick aus Stahl, nicht unähnlich dem, den Professor McGonagall manchmal zeigte.
+--
+168[pl]:- Bez włosów Crabbe’a i Goyle’a eliksir będzie bezużyteczny - oświadczyła stanowczo.
+160[de]:»Der Trank ist nutzlos ohne Crabbes und Goyles Haare«, sagte sie entschieden.
+--
+169[pl]:- Chcecie wypytać Malfoya, czy nie chcecie?
+161[de]:»Ihr wollt doch Malfoy aushorchen, oder?«
+--
+170-172[pl]:- No dobra już, dobra - powiedział Harry.
 [pl] - A ty?
-161-163[de]:»Ihr wollt doch Malfoy aushorchen, oder?«
-[de] »Ja, schon, klar«, sagte Harry »aber was ist mit dir?
+162-163[de]:»Ja, schon, klar«, sagte Harry »aber was ist mit dir?
 ~^
-166-168[pl]:Komu wyrwiesz włos?
-[pl] - Ja już swój mam! - zawołała beztrosko Hermiona, wyciągając z kieszeni małą szklaną fiolkę i pokazując im zamknięty w niej włos.
-163-167[de]:Wem rupfst du die Haare aus?«  
-[de] »Ich hab meines schon!«, sagte Hermine strahlend und zog ein Fläschchen aus ihrer Tasche.
+172[pl]:Komu wyrwiesz włos?
+163[de]:Wem rupfst du die Haare aus?«  
+--
+173-174[pl]:- Ja już swój mam! - zawołała beztrosko Hermiona, wyciągając z kieszeni małą szklaną fiolkę i pokazując im zamknięty w niej włos.
+164-166[de]:»Ich hab meines schon!«, sagte Hermine strahlend und zog ein Fläschchen aus ihrer Tasche.
 [de] Es enthielt ein einziges Haar.
-[de] »
 ~^
-168-169[pl]:- Pamiętacie tę Milicentę Bulstrode, która walczyła ze mną na pierwszym zebraniu klubu pojedynków?
-167-168[de]:Wisst ihr noch, wie Millicent Bulstrode sich in der Duellierstunde mit mir gekloppt hat?
-~^
-169-170[pl]:Zostawiła go na mojej szacie, kiedy próbowała rozłożyć mnie na łopatki!
-168-169[de]:Das hat sie auf meinem Umhang hinterlassen, als sie versucht hat, mich zu erwürgen!
-~^
-170-173[pl]:I pojechała do domu...
+174[pl]:- Pamiętacie tę Milicentę Bulstrode, która walczyła ze mną na pierwszym zebraniu klubu pojedynków?
+166[de]:»Wisst ihr noch, wie Millicent Bulstrode sich in der Duellierstunde mit mir gekloppt hat?
+--
+175[pl]:Zostawiła go na mojej szacie, kiedy próbowała rozłożyć mnie na łopatki!
+167[de]:Das hat sie auf meinem Umhang hinterlassen, als sie versucht hat, mich zu erwürgen!
+--
+176-178[pl]:I pojechała do domu...
 [pl] więc muszę tylko powiedzieć Ślizgonom, że postanowiłam wrócić.
-[pl] Hermiona pobiegła, by po raz ostatni sprawdzić Eliksir Wielosokowy, a kiedy Ron odwrócił się do Harry’ego, na jego twarzy malowało się przeczucie klęski.
-169-172[de]:Und über Weihnachten ist sie nach Hause gefahren - also muss ich den Slytherins nur sagen, dass ich beschlossen habe zurückzukommen.«
-[de] Hermine wirbelte davon, um noch einmal nach dem Vielsaft-Trank zu schauen.
+168-169[de]:Und über Weihnachten ist sie nach Hause gefahren - also muss ich den Slytherins nur sagen, dass ich beschlossen habe zurückzukommen.«
+~^
+178-179[pl]:Hermiona pobiegła, by po raz ostatni sprawdzić Eliksir Wielosokowy, a kiedy Ron odwrócił się do Harry’ego, na jego twarzy malowało się przeczucie klęski.
+169-171[de]:Hermine wirbelte davon, um noch einmal nach dem Vielsaft-Trank zu schauen.
 [de] Ron und Harry sahen sich an, als ob ihre letzte Stunde geschlagen hätte.
 ~^
-173-174[pl]:- Słyszałeś kiedy o planie, w którym aż tyle rzeczy może nie wyjść? - zapytał złowieszczo.
-172-173[de]:»Hast du je von einem Plan gehört, bei dem so vieles schief gehen kann?«
-~^
-174-175[pl]:Ku głębokiemu zdumieniu Rona i Harry’ego, pierwsza faza operacji przebiegła tak gładko, jak to przewidziała Hermiona.
-173-174[de]:Doch zu Harrys und Rons kompletter Verblüffung verlief Phase eins ihrer Operation genau so reibungslos, wie Hermine gesagt hatte.
-~^
-175-176[pl]:Po świątecznym podwieczorku zaczaili się w sali wejściowej, czekając na Crabbe’a i Goyle’a, którzy zostali sami przy stole Ślizgonów, nałożywszy sobie czwartą porcję biszkoptowego ciasta z owocami i kremem.
-174-175[de]:Nach dem Weihnachtstee schlichen sie in die verlassene Eingangshalle, um auf Crabbe und Goyle zu warten, die allein am Slytherin-Tisch zurückgeblieben waren, wo sie die vierte Portion Pudding vernichteten.
-~^
-176-177[pl]:Harry położył czekoladowe ciasteczka na końcu szerokiej poręczy marmurowych schodów.
-175-176[de]:Harry hatte die Schokokuchen auf das Ende des Treppengeländers gestellt.
-~^
-177-182[pl]:Kiedy zauważyli, że Crabbe i Goyle wychodzą z Wielkiej Sali, schowali się szybko za zbroją tuż obok frontowych drzwi.
-[pl] - Myślisz, że można być jeszcze głupszym? - szepnął uradowany Ron, kiedy Crabbe pokazał Goyle'owi ciasteczka.
-[pl] Obaj porwali je i bez wahania wepchnęli sobie do wielkich ust.
-[pl] Przez chwilę żuli je smakowicie, z wyrazem błogości na pulchnych gębach, a potem, nie zmieniając wyrazu twarzy, padli na posadzkę jak dwa worki tłuczonych ziemniaków.
-[pl] Najtrudniejsze okazało się zaciągnięcie ich do komórki na narzędzia.
-176-182[de]:Als sie Crabbe und Goyle aus der Großen Halle kommen sahen, verschwanden Harry und Ron rasch hinter einer Rüstung neben der Eingangstür.
-[de] »Wie dick kann man eigentlich werden?«, flüsterte Ron begeistert, als Crabbe schadenfroh auf die Kuchen deutete und sie sich schnappte.
-[de] Dumm grinsend stopften sie sich alles auf einmal in die großen Münder.
+179[pl]:- Słyszałeś kiedy o planie, w którym aż tyle rzeczy może nie wyjść? - zapytał złowieszczo.
+171[de]:»Hast du je von einem Plan gehört, bei dem so vieles schief gehen kann?«
+--
+180[pl]:Ku głębokiemu zdumieniu Rona i Harry’ego, pierwsza faza operacji przebiegła tak gładko, jak to przewidziała Hermiona.
+172[de]:Doch zu Harrys und Rons kompletter Verblüffung verlief Phase eins ihrer Operation genau so reibungslos, wie Hermine gesagt hatte.
+--
+181[pl]:Po świątecznym podwieczorku zaczaili się w sali wejściowej, czekając na Crabbe’a i Goyle’a, którzy zostali sami przy stole Ślizgonów, nałożywszy sobie czwartą porcję biszkoptowego ciasta z owocami i kremem.
+173[de]:Nach dem Weihnachtstee schlichen sie in die verlassene Eingangshalle, um auf Crabbe und Goyle zu warten, die allein am Slytherin-Tisch zurückgeblieben waren, wo sie die vierte Portion Pudding vernichteten.
+--
+182[pl]:Harry położył czekoladowe ciasteczka na końcu szerokiej poręczy marmurowych schodów.
+174[de]:Harry hatte die Schokokuchen auf das Ende des Treppengeländers gestellt.
+--
+183[pl]:Kiedy zauważyli, że Crabbe i Goyle wychodzą z Wielkiej Sali, schowali się szybko za zbroją tuż obok frontowych drzwi.
+175[de]:Als sie Crabbe und Goyle aus der Großen Halle kommen sahen, verschwanden Harry und Ron rasch hinter einer Rüstung neben der Eingangstür.
+--
+184[pl]:- Myślisz, że można być jeszcze głupszym? - szepnął uradowany Ron, kiedy Crabbe pokazał Goyle'owi ciasteczka.
+176[de]:»Wie dick kann man eigentlich werden?«, flüsterte Ron begeistert, als Crabbe schadenfroh auf die Kuchen deutete und sie sich schnappte.
+--
+185-186[pl]:Obaj porwali je i bez wahania wepchnęli sobie do wielkich ust.
+177-179[de]:Dumm grinsend stopften sie sich alles auf einmal in die großen Münder.
 [de] Gierig und mit triumphierendem Blick kauten sie eine Weile.
-[de] Dann, ohne auch nur die Miene zu verziehen, gingen beide in die Knie und sackten zu Boden.
-[de] Der bei weitem schwierigste Teil war nun, Crabbe und Goyle im Schrank auf der anderen Seite der Halle zu ver stecken.
 ~^
-182-183[pl]:Kiedy już złożyli ich uśpione ciała między wiadrami i mopami, Harry wyrwał parę włosów ze szczeciny pokrywającej czoło Goyle’a, a Ron zrobił to samo z Crabbe’em.
-182-183[de]:Sobald sie sicher zwischen den Eimern und Wischern verstaut waren, riss Harry ein paar der Borsten aus, die auf Goyles Stirn wuchsen, und Ron nahm sich ein paar Haare von Crabbe.
+186-188[pl]:Przez chwilę żuli je smakowicie, z wyrazem błogości na pulchnych gębach, a potem, nie zmieniając wyrazu twarzy, padli na posadzkę jak dwa worki tłuczonych ziemniaków.
+[pl] Najtrudniejsze okazało się zaciągnięcie ich do komórki na narzędzia.
+179-180[de]:Dann, ohne auch nur die Miene zu verziehen, gingen beide in die Knie und sackten zu Boden.
 ~^
-183-184[pl]:Zabrali im też buty, bo ich własne były o wiele za małe, by pomieścić stopy Crabbe’a i Goyle’a.
-183-184[de]:Außerdem stahlen sie ihre Schuhe, denn ihre eigenen waren einige Nummern zu klein für die Füße von Crabbe und Goyle.
+180-181[de]:Der bei weitem schwierigste Teil war nun, Crabbe und Goyle im Schrank auf der anderen Seite der Halle zu ver stecken.
 ~^
-184-185[pl]:A potem, trochę oszołomieni tym, co właśnie zrobili, pobiegli na górę do toalety Jęczącej Marty.
-184-185[de]:Dann, immer noch verblüfft über das, was ihnen gerade gelungen war, spurteten sie hoch ins Klo der Maulenden Myrte.
+188[pl]:Kiedy już złożyli ich uśpione ciała między wiadrami i mopami, Harry wyrwał parę włosów ze szczeciny pokrywającej czoło Goyle’a, a Ron zrobił to samo z Crabbe’em.
+181[de]:Sobald sie sicher zwischen den Eimern und Wischern verstaut waren, riss Harry ein paar der Borsten aus, die auf Goyles Stirn wuchsen, und Ron nahm sich ein paar Haare von Crabbe.
+--
+189[pl]:Zabrali im też buty, bo ich własne były o wiele za małe, by pomieścić stopy Crabbe’a i Goyle’a.
+182[de]:Außerdem stahlen sie ihre Schuhe, denn ihre eigenen waren einige Nummern zu klein für die Füße von Crabbe und Goyle.
+--
+190[pl]:A potem, trochę oszołomieni tym, co właśnie zrobili, pobiegli na górę do toalety Jęczącej Marty.
+183[de]:Dann, immer noch verblüfft über das, was ihnen gerade gelungen war, spurteten sie hoch ins Klo der Maulenden Myrte.
+--
+191[pl]:Wewnątrz było aż gęsto od czarnego dymu buchającego z kabiny, w której Hermiona warzyła swój eliksir.
+184[de]:Dicker schwarzer Qualm drang aus der Kabine, in der Hermine den Kessel rührte.
+--
+192-193[pl]:Zasłonili sobie twarze skrajem szat i zapukali cicho do drzwi.
+185-187[de]:Sie konnten kaum etwas sehen.
+[de] Sie zogen sich die Umhänge über die Gesichter und klopften sachte an die Tür.
 ~^
-185-186[pl]:Wewnątrz było aż gęsto od czarnego dymu buchającego z kabiny, w której Hermiona warzyła swój eliksir.
-185-187[de]:Dicker schwarzer Qualm drang aus der Kabine, in der Hermine den Kessel rührte.
-[de] Sie konnten kaum etwas sehen.
-~^
-186-191[pl]:Zasłonili sobie twarze skrajem szat i zapukali cicho do drzwi.
-[pl] - Hermiono!
-[pl] Zgrzytnął zamek i pojawiła się Hermiona, spocona i z obłędem w oczach.
-[pl] Zza jej pleców dobiegał donośny bulgot, jakby ktoś warzył melasę.
-[pl] Na umywalce stały przygotowane trzy szklane kubki.
-187-193[de]:Sie zogen sich die Umhänge über die Gesichter und klopften sachte an die Tür.
-[de] »Hermine?«
-[de] Mit einem scharrenden Geräusch wurde der Riegel zurückgeschoben und Hermine tauchte vor ihnen auf.
+193[pl]:- Hermiono!
+187[de]:»Hermine?«
+--
+194-195[pl]:Zgrzytnął zamek i pojawiła się Hermiona, spocona i z obłędem w oczach.
+188-190[de]:Mit einem scharrenden Geräusch wurde der Riegel zurückgeschoben und Hermine tauchte vor ihnen auf.
 [de] Ihr Gesicht glänzte und wirkte angespannt.
-[de] Hinter ihr hörten sie das Blubb, Blubb des sirupdicken Zaubertranks.
-[de] Drei Trinkgläser standen auf dem Toilettensitz bereit.
 ~^
-191-192[pl]:- Macie? - zapytała bez tchu Hermiona.
-193-194[de]:»Habt ihr sie?«, fragte Hermine außer Atem.
-~^
-192-194[pl]:Harry pokazał jej włosy Goyle’a.
-[pl] - Dobra.
-194-196[de]:Harry zeigte ihr Goyles Haare.
-[de] »Gut.
-~^
-194-197[pl]:A ja zwinęłam z pralni zapasowe ciuchy.
-[pl] - Wskazała na mały tobołek.
+195[pl]:Zza jej pleców dobiegał donośny bulgot, jakby ktoś warzył melasę.
+190[de]:Hinter ihr hörten sie das Blubb, Blubb des sirupdicken Zaubertranks.
+--
+196[pl]:Na umywalce stały przygotowane trzy szklane kubki.
+191[de]:Drei Trinkgläser standen auf dem Toilettensitz bereit.
+--
+197[pl]:- Macie? - zapytała bez tchu Hermiona.
+192[de]:»Habt ihr sie?«, fragte Hermine außer Atem.
+--
+198[pl]:Harry pokazał jej włosy Goyle’a.
+193[de]:Harry zeigte ihr Goyles Haare.
+--
+199[pl]:- Dobra.
+194[de]:»Gut.
+--
+200[pl]:A ja zwinęłam z pralni zapasowe ciuchy.
+195[de]:Und ich hab diese Umhänge aus der Wäsche stibitzt«, sagte Hermine und hielt einen kleinen Sack hoch.
+--
+201-203[pl]:- Wskazała na mały tobołek.
 [pl] - Będą wam potrzebne większe, skoro macie być tymi gorylami.
-196-198[de]:Und ich hab diese Umhänge aus der Wäsche stibitzt«, sagte Hermine und hielt einen kleinen Sack hoch.
-[de] »Ihr braucht andere Größen, sobald ihr Crabbe und Goyle seid.«
+196-197[de]:»Ihr braucht andere Größen, sobald ihr Crabbe und Goyle seid.«
 ~^
-197-198[pl]:Wszyscy troje zajrzeli do kociołka.
-198-199[de]:Die drei starrten in den Kessel.
+203[pl]:Wszyscy troje zajrzeli do kociołka.
+197[de]:Die drei starrten in den Kessel.
+--
+204[pl]:Z bliska wywar wyglądał jak gęsty szlam, bulgocący leniwie.
+198[de]:Aus der Nähe sah der Zaubertrank wie dicker, dunkler, träge blubbernder Schlamm aus.
+--
+205[pl]:- Jestem pewna, że wszystko zrobiłam jak należy - powiedziała Hermiona, zerkając nerwowo na pomiętą stronicę Najsilniejszych eliksirów.
+199[de]:»Ich bin mir sicher, dass ich alles richtig gemacht habe«, sagte Hermine und las noch einmal nervös die bekleckerte Seite von Höchst potente Zaubertränke durch.
+--
+206-207[pl]:- I wygląda tak, jak tutaj piszą...
 ~^
-198-199[pl]:Z bliska wywar wyglądał jak gęsty szlam, bulgocący leniwie.
-199-200[de]:Aus der Nähe sah der Zaubertrank wie dicker, dunkler, träge blubbernder Schlamm aus.
-~^
-199-201[pl]:- Jestem pewna, że wszystko zrobiłam jak należy - powiedziała Hermiona, zerkając nerwowo na pomiętą stronicę Najsilniejszych eliksirów.
-[pl] - I wygląda tak, jak tutaj piszą...
-200-201[de]:»Ich bin mir sicher, dass ich alles richtig gemacht habe«, sagte Hermine und las noch einmal nervös die bekleckerte Seite von Höchst potente Zaubertränke durch.
-~^
-201-202[pl]:Kiedy wypijemy, będziemy mieć dokładnie godzinę, zanim z powrotem zamienimy się w siebie.
-201-202[de]:»Sieht genauso aus, wie es das Buch vorschreibt ... wenn wir ihn getrunken haben, bleibt uns exakt eine Stunde, bis wir uns wieder in uns selbst verwandeln.«
-~^
-202-203[pl]:- Co teraz? - szepnął Ron.
-202-203[de]:»Und was nun?«, flüsterte Ron.  
-~^
-203-205[pl]:- Porozlewamy go do trzech kubków i dodamy włosy.
-[pl] Hermiona nalała gęstego płynu do kubków, a potem lekko drżącą ręką wytrząsnęła włos Milicenty Bulstrode do pierwszego kubka.
-203-207[de]:»Wir teilen ihn auf drei Gläser auf und fügen die Haare hinzu.«
-[de] Hermine füllte große Schöpflöffel mit Zaubertrank in die Gläser.
+207[pl]:Kiedy wypijemy, będziemy mieć dokładnie godzinę, zanim z powrotem zamienimy się w siebie.
+200[de]:»Sieht genauso aus, wie es das Buch vorschreibt ... wenn wir ihn getrunken haben, bleibt uns exakt eine Stunde, bis wir uns wieder in uns selbst verwandeln.«
+--
+208[pl]:- Co teraz? - szepnął Ron.
+201[de]:»Und was nun?«, flüsterte Ron.  
+--
+209[pl]:- Porozlewamy go do trzech kubków i dodamy włosy.
+202[de]:»Wir teilen ihn auf drei Gläser auf und fügen die Haare hinzu.«
+--
+210-211[pl]:Hermiona nalała gęstego płynu do kubków, a potem lekko drżącą ręką wytrząsnęła włos Milicenty Bulstrode do pierwszego kubka.
+203-205[de]:Hermine füllte große Schöpflöffel mit Zaubertrank in die Gläser.
 [de] Dann schüttelte sie mit zitternder Hand Millicent Bulstrodes Haar aus dem Fläschchen in das erste Glas.
-[de] Der Trank zischte laut wie ein Wasserkessel und schäumte bedrohlich auf.
 ~^
-205-207[pl]:Napój zasyczał, zabulgotał i spienił się gwałtownie, a po chwili przybrał jadowicie żółtą barwę.
-[pl] - Uhhh...
-207-208[de]:Eine Sekunde später nahm er einen Übelkeit erregenden Gelbton an.
+211-212[pl]:Napój zasyczał, zabulgotał i spienił się gwałtownie, a po chwili przybrał jadowicie żółtą barwę.
+205-207[de]:Der Trank zischte laut wie ein Wasserkessel und schäumte bedrohlich auf.
+[de] Eine Sekunde später nahm er einen Übelkeit erregenden Gelbton an.
 ~^
-207-208[pl]:esencja Milicenty Bulstrode - skrzywił się Ron, przyglądając się płynowi z odrazą.
-208-209[de]:»Uääh - Essenz von Millicent Bulstrode«, sagte Ron mit ekelerfülltem Blick.
+212-213[pl]:- Uhhh...
 ~^
-208-210[pl]:- Założę się, że smakuje jeszcze gorzej.
-[pl] - Wrzućcie swoje włosy - powiedziała Hermiona.
-209-211[de]:»Wette, es schmeckt widerlich.«
-[de] »Tut jetzt eure rein«, sagte Hermine.
-~^
-210-212[pl]:Harry wrzucił szczecinę Goyle’a do środkowego, a Ron włosy Crabbe’a do ostatniego kubka.
-[pl] W obu płyn zasyczał i spienił się wściekle; esencja Goyle’a zrobiła się zgniłozielona, a Crabbe’a ciemnobrązowa.
-211-214[de]:Harry warf Goyles Haare ins mittlere, Ron die Crabbes ins letzte Glas.
-[de] Beide Gläser zischten und schäumten:
-[de] Goyles Glas nahm den khakifarbenen Ton eines Nasenpopels an, Crabbes ein dunkles, trübes Braun.
-~^
-212-213[pl]:- Poczekajcie - powiedział Harry, kiedy Ron i Hermiona sięgnęli po swoje kubki.
-214-215[de]:»Wartet«, sagte Harry, als Ron und Hermine nach ihren Gläsern griffen.
-~^
-213-217[pl]:- Lepiej nie pijmy tego świństwa razem, bo jak się zamienimy w Crabbe’a i Goyle’a, już stąd nie wyjdziemy.
-[pl] Milicenta też nie jest skrzatem.
-[pl] - Racja - rzekł Ron, otwierając drzwi.
-[pl] - Zajmiemy osobne kabiny.
-215-220[de]:»Wir trinken sie besser nicht alle drei hier drin ...
+213[pl]:esencja Milicenty Bulstrode - skrzywił się Ron, przyglądając się płynowi z odrazą.
+207[de]:»Uääh - Essenz von Millicent Bulstrode«, sagte Ron mit ekelerfülltem Blick. »
+--
+214[pl]:- Założę się, że smakuje jeszcze gorzej.
+208[de]:Wette, es schmeckt widerlich.«
+--
+215[pl]:- Wrzućcie swoje włosy - powiedziała Hermiona.
+209[de]:»Tut jetzt eure rein«, sagte Hermine.
+--
+216[pl]:Harry wrzucił szczecinę Goyle’a do środkowego, a Ron włosy Crabbe’a do ostatniego kubka.
+210[de]:Harry warf Goyles Haare ins mittlere, Ron die Crabbes ins letzte Glas.
+--
+217[pl]:W obu płyn zasyczał i spienił się wściekle; esencja Goyle’a zrobiła się zgniłozielona, a Crabbe’a ciemnobrązowa.
+211[de]:Beide Gläser zischten und schäumten: Goyles Glas nahm den khakifarbenen Ton eines Nasenpopels an, Crabbes ein dunkles, trübes Braun.
+--
+218[pl]:- Poczekajcie - powiedział Harry, kiedy Ron i Hermiona sięgnęli po swoje kubki.
+212[de]:»Wartet«, sagte Harry, als Ron und Hermine nach ihren Gläsern griffen.
+--
+219-220[pl]:- Lepiej nie pijmy tego świństwa razem, bo jak się zamienimy w Crabbe’a i Goyle’a, już stąd nie wyjdziemy.
+213-215[de]:»Wir trinken sie besser nicht alle drei hier drin ...
 [de] Sobald wir uns in Crabbe und Goyle verwandeln, passen wir nicht mehr hier rein.
-[de] Und Millicent Bulstrode ist auch nicht gerade eine Elfe.«
-[de] »Kluger Junge«, sagte Ron und schob den Riegel zurück.
-[de] »jeder nimmt eine Kabine.«
 ~^
-217-221[pl]:Uważając, by nie wylać ani kropli Eliksiru Wielosokowego, Harry wśliznął się do środkowej kabiny.
-[pl] - Gotowi? - zawołał.
-[pl] - Gotowi - usłyszał głosy Rona i Hermiony.
-[pl] - Raz... dwa... trzy...
-220-223[de]:Harry, sorgsam darauf achtend, keinen Tropfen seines Vielsaft-Tranks zu verschütten, glitt in die mittlere Kabine.
-[de] »Fertig?«, rief er.
-[de] »Fertig«, kam es von Ron und Hermine zurück.
+220[pl]:Milicenta też nie jest skrzatem.
+215[de]:Und Millicent Bulstrode ist auch nicht gerade eine Elfe.«
+--
+221[pl]:- Racja - rzekł Ron, otwierając drzwi.
+216[de]:»Kluger Junge«, sagte Ron und schob den Riegel zurück.
+--
+222[pl]:- Zajmiemy osobne kabiny.
+217[de]:»jeder nimmt eine Kabine.«
+--
+223[pl]:Uważając, by nie wylać ani kropli Eliksiru Wielosokowego, Harry wśliznął się do środkowej kabiny.
+218[de]:Harry, sorgsam darauf achtend, keinen Tropfen seines Vielsaft-Tranks zu verschütten, glitt in die mittlere Kabine.
+--
+224[pl]:- Gotowi? - zawołał.
+219[de]:»Fertig?«, rief er.
+--
+225[pl]:- Gotowi - usłyszał głosy Rona i Hermiony.
+220[de]:»Fertig«, kam es von Ron und Hermine zurück.
+--
+226-228[pl]:- Raz... dwa... trzy...
+[pl] Harry zatkał sobie nos i wypił eliksir dwoma wielkimi łykami.
+221-222[de]:»Eins - zwei - drei -« Harry klemmte sich die Nase zu und trank das Gebräu in zwei großen Schlucken.
 ~^
-221-222[pl]:Harry zatkał sobie nos i wypił eliksir dwoma wielkimi łykami.
-223-224[de]:»Eins - zwei - drei -« Harry klemmte sich die Nase zu und trank das Gebräu in zwei großen Schlucken.
-~^
-222-230[pl]:Smakował jak rozgotowana kapusta.
-[pl] Nagle wnętrzności skręciły mu się, jakby połknął żywe węże.
+228[pl]:Smakował jak rozgotowana kapusta.
+222[de]:Es schmeckte wie zerkochter Kohl.
+--
+229-231[pl]:Nagle wnętrzności skręciły mu się, jakby połknął żywe węże.
 [pl] Zgiął się wpół, oczekując ataku mdłości, ale zamiast nich poczuł przebiegającą od żołądka po czubki palców rąk i nóg falę ostrego, piekącego bólu.
-[pl] Zaraz potem coś strasznego powaliło go na kolana...
+223-224[de]:Sogleich begannen seine Eingeweide sich zu winden, als ob er lebende Schlangen geschluckt hätte - zusammengekrümmt fragte er sich, ob er sich übergeben würde -, dann breitete sich ein Brennen von seinem Magen rasch bis in  seine Fingerspitzen und Zehen aus - als Nächstes, er lag nun keuchend auf allen Vieren, kam ein fürchterliches Gefühl, als ob er schmelze, und die Haut an seinem Körper blähte sich wie heißes Wachs - vor seinen Augen begannen seine Hände zu wachsen, die Finger verdickten sich, die Nägel wurden breiter, die Knöchel traten hervor wie Bolzen -seine Schultern dehnten sich schmerzhaft und ein Prickeln auf seiner Stirn sagte ihm, dass sein Haar bis zu seinen Augenbrauen hinunterkroch - sein Umhang zerriss, als seine Brust sich ausdehnte wie ein Fass, das seine Reifen sprengte -seine Füße quälten sich in Schuhen, die vier Nummern zu klein waren So schnell es begonnen hatte, hörte es auch wieder auf.
+~^
+231-234[pl]:Zaraz potem coś strasznego powaliło go na kolana...
 [pl] jakby skóra na całym ciele roztopiła się jak gorący wosk... i oto na jego oczach ręce zaczęły mu rosnąć, palce grubieć, paznokcie poszerzać się, a knykcie puchnąć i twardnieć.
 [pl] Ramiona rozciągnęły mu się boleśnie, a po mrowieniu na czole poznał, że włosy sięgają mu teraz brwi; jego szata pękła z trzaskiem na piersiach, które wydęły się jak beczka; poczuł potworny ból w stopach, które tkwiły w butach o cztery numery za małych...
-[pl] I tak nagle, jak się zaczęło, wszystko ustało.
+~^
+234-236[pl]:I tak nagle, jak się zaczęło, wszystko ustało.
 [pl] Harry leżał na zimnej kamiennej posadzce, słysząc żałosne pojękiwania Marty w końcu łazienki.
-224-228[de]:Es schmeckte wie zerkochter Kohl.
-[de] Sogleich begannen seine Eingeweide sich zu winden, als ob er lebende Schlangen geschluckt hätte - zusammengekrümmt fragte er sich, ob er sich übergeben würde -, dann breitete sich ein Brennen von seinem Magen rasch bis in  seine Fingerspitzen und Zehen aus - als Nächstes, er lag nun keuchend auf allen Vieren, kam ein fürchterliches Gefühl, als ob er schmelze, und die Haut an seinem Körper blähte sich wie heißes Wachs - vor seinen Augen begannen seine Hände zu wachsen, die Finger verdickten sich, die Nägel wurden breiter, die Knöchel traten hervor wie Bolzen
-[de] -seine Schultern dehnten sich schmerzhaft und ein Prickeln auf seiner Stirn sagte ihm, dass sein Haar bis zu seinen Augenbrauen hinunterkroch - sein Umhang zerriss, als seine Brust sich ausdehnte wie ein Fass, das seine Reifen sprengte -seine Füße quälten sich in Schuhen, die vier Nummern zu klein waren So schnell es begonnen hatte, hörte es auch wieder auf.
-[de] Harry lag mit dem Gesicht nach unten auf dem steinkalten Boden und hörte Myrte im hinteren Klo verdrießlich gurgeln.
+224-225[de]:Harry lag mit dem Gesicht nach unten auf dem steinkalten Boden und hörte Myrte im hinteren Klo verdrießlich gurgeln.
 ~^
-230-233[pl]:Nie bez trudności ściągnął buty i wstał.
-[pl] A więc tak się człowiek czuje, kiedy jest Goyle'em...
-[pl] Drżącymi łapami ściągnął swoje stare szaty, wciągnął nowe i nałożył wielkie jak kajaki buty Goyle’a.
-228-230[de]:Mühsam zog er sich die Schuhe aus und stand auf So fühlte es sich also an, wenn man Goyle war.
-[de] Mit seiner großen zitternden Hand warf er den Umhang ab, der einen halben Meter über seinen Knöcheln hing, zog den anderen an und schlüpfte in Goyles bootgroße Schuhe.
-~^
-233-234[pl]:Sięgnął odruchowo ręką, by odgarnąć sobie włosy z oczu, ale wyczuł tylko krótką i sztywną szczecinę zarastającą mu całe czoło.
-230-231[de]:Er hob die Hand, um sich das Haar vor den Augen wegzuwischen, traf aber nur den kurzen drahtigen Stoppelwuchs tief auf seiner Stirn.
-~^
-234-238[pl]:Potem zdał sobie sprawę, że widzi jak przez mgłę, i zrozumiał, że Goyle nie nosi okularów, bo ich nie potrzebuje.
+236[pl]:Nie bez trudności ściągnął buty i wstał.
+225[de]:Mühsam zog er sich die Schuhe aus und stand auf So fühlte es sich also an, wenn man Goyle war.
+--
+237[pl]:A więc tak się człowiek czuje, kiedy jest Goyle'em... Drżącymi łapami ściągnął swoje stare szaty, wciągnął nowe i nałożył wielkie jak kajaki buty Goyle’a.
+226[de]:Mit seiner großen zitternden Hand warf er den Umhang ab, der einen halben Meter über seinen Knöcheln hing, zog den anderen an und schlüpfte in Goyles bootgroße Schuhe.
+--
+238[pl]:Sięgnął odruchowo ręką, by odgarnąć sobie włosy z oczu, ale wyczuł tylko krótką i sztywną szczecinę zarastającą mu całe czoło.
+227[de]:Er hob die Hand, um sich das Haar vor den Augen wegzuwischen, traf aber nur den kurzen drahtigen Stoppelwuchs tief auf seiner Stirn.
+--
+239-241[pl]:Potem zdał sobie sprawę, że widzi jak przez mgłę, i zrozumiał, że Goyle nie nosi okularów, bo ich nie potrzebuje.
 [pl] Zdjął je i zawołał: - No jak, w porządku?
-[pl] Wzdrygnął się na dźwięk swojego głosu: było to ochrypłe warknięcie.
-[pl] - Taaa - usłyszał równie gruby i ordynarny głos z kabiny po prawej stronie.
-231-234[de]:Dann erkannte er, dass seine Brille ihm den Blick vernebelte, weil Goyle sie offenbar nicht brauchte - er nahm sie ab und rief: »Seid ihr okay?«
-[de] Goyles leise Raspelstimme drang aus seinem Mund.
-[de] »ja«, hörte er Crabbes tiefes Grunzen zu seiner Rechten.
+228-229[de]:Dann erkannte er, dass seine Brille ihm den Blick vernebelte, weil Goyle sie offenbar nicht brauchte - er nahm sie ab und rief: »Seid ihr okay?«
 ~^
-238-239[pl]:Harry otworzył drzwi i podszedł do popękanego lustra.
-234-235[de]:Harry öffnete seine Tür und trat vor den zerbrochenen Spiegel.
-~^
-239-240[pl]:Goyle spojrzał na niego swoimi głupawymi, głęboko osadzonymi oczkami.
-235-236[de]:Aus dumpfen, tief liegenden Augen starrte ihn Goyle an.
-~^
-240-241[pl]:Harry podrapał się w ucho.
-236-237[de]:Harry kratzte sich am Ohr.
-~^
-241-244[pl]:Goyle uczynił to samo.
-[pl] Otworzyły się drzwi od kabiny Rona.
+241[pl]:Wzdrygnął się na dźwięk swojego głosu: było to ochrypłe warknięcie.
+229[de]:Goyles leise Raspelstimme drang aus seinem Mund.
+--
+242[pl]:- Taaa - usłyszał równie gruby i ordynarny głos z kabiny po prawej stronie.
+230[de]:»ja«, hörte er Crabbes tiefes Grunzen zu seiner Rechten.
+--
+243[pl]:Harry otworzył drzwi i podszedł do popękanego lustra.
+231[de]:Harry öffnete seine Tür und trat vor den zerbrochenen Spiegel.
+--
+244[pl]:Goyle spojrzał na niego swoimi głupawymi, głęboko osadzonymi oczkami.
+232[de]:Aus dumpfen, tief liegenden Augen starrte ihn Goyle an.
+--
+245[pl]:Harry podrapał się w ucho.
+233[de]:Harry kratzte sich am Ohr.
+--
+246[pl]:Goyle uczynił to samo.
+234[de]:Goyle tat es ihm gleich.
+--
+247-249[pl]:Otworzyły się drzwi od kabiny Rona.
 [pl] Wytrzeszczyli na siebie oczy.
-237-239[de]:Goyle tat es ihm gleich.
-[de] Rons Tür ging auf Sie starrten sich an.
+235-236[de]:Rons Tür ging auf Sie starrten sich an.
 ~^
-244-245[pl]:Ron był blady i wstrząśnięty, ale nie można go było odróżnić od Crabbe’a - od podgolonego łba po długie ramiona małpy.
-239-240[de]:Ron sah blass und  entsetzt aus, war aber sonst von Crabbe nicht zu unterscheiden, vom puddingförmigen Haarschnitt bis zu den langen Gorillaarmen.
-~^
-245-246[pl]:- To jest zupełnie niewiarygodne - powiedział Ron, pochodząc do lustra i gładząc się po płaskim nosie Crabbe’a.
-240-242[de]:»Das ist unglaublich«, sagte Ron.
+249[pl]:Ron był blady i wstrząśnięty, ale nie można go było odróżnić od Crabbe’a - od podgolonego łba po długie ramiona małpy.
+236[de]:Ron sah blass und  entsetzt aus, war aber sonst von Crabbe nicht zu unterscheiden, vom puddingförmigen Haarschnitt bis zu den langen Gorillaarmen.
+--
+250-251[pl]:- To jest zupełnie niewiarygodne - powiedział Ron, pochodząc do lustra i gładząc się po płaskim nosie Crabbe’a.
+237-239[de]:»Das ist unglaublich«, sagte Ron.
 [de] Er trat vor den Spiegel und tippte sich gegen Crabbes platte Nase.
 ~^
-246-248[pl]:- Niewiarygodne.
-[pl] - Lepiej się stąd zmywajmy - rzekł Harry, poluzowując sobie zegarek, który werżnął się głęboko w tłusty przegub.
-242-244[de]:»Unglaublich.«
-[de] »Wir sollten uns beeilen«, sagte Harry und lockerte sein Uhrband, das tief in Goyles Handgelenk schnitt.
+251[pl]:- Niewiarygodne.
+239[de]:»Unglaublich.«
+--
+252[pl]:- Lepiej się stąd zmywajmy - rzekł Harry, poluzowując sobie zegarek, który werżnął się głęboko w tłusty przegub.
+240[de]:»Wir sollten uns beeilen«, sagte Harry und lockerte sein Uhrband, das tief in Goyles Handgelenk schnitt.
+--
+253[pl]:- Musimy jeszcze znaleźć salon Ślizgonów, przecież nigdy tam nie byliśmy...
+241[de]:»Wir müssen erst noch rauskriegen, wo der Gemeinschaftsraum der Slytherins ist.
+--
+254[pl]:Może ktoś tam będzie szedł, to my za nim...
+242[de]:Hoffentlich finden wir jemanden, dem wir folgen können.«
+--
+255-257[pl]:Ron wpatrywał się w niego ze zdumieniem.
+[pl] - Nie masz pojęcia, jakie to dziwne uczucie... widzieć Goyle’a myślącego.
+243-244[de]:Ron, der Harry sprachlos angestarrt hatte, sagte: »Du ahnst nicht, wie seltsam es aussieht, Goyle denken zu sehen.«
 ~^
-248-249[pl]:- Musimy jeszcze znaleźć salon Ślizgonów, przecież nigdy tam nie byliśmy...
-244-245[de]:»Wir müssen erst noch rauskriegen, wo der Gemeinschaftsraum der Slytherins ist.
+257[pl]:- Zastukał do drzwi kabiny Hermiony.
+244[de]:Er klopfte gegen Hermines Tür.
+--
+258[pl]:- Wyłaź, musimy już iść...
+245[de]:»Komm schon, wir müssen gehen -«
+--
+259-260[pl]:- Ja...
 ~^
-249-253[pl]:Może ktoś tam będzie szedł, to my za nim...
-[pl] Ron wpatrywał się w niego ze zdumieniem.
-[pl] - Nie masz pojęcia, jakie to dziwne uczucie...
-[pl] widzieć Goyle’a myślącego.
-245-247[de]:Hoffentlich finden wir jemanden, dem wir folgen können.«
-[de] Ron, der Harry sprachlos angestarrt hatte, sagte: »Du ahnst nicht, wie seltsam es aussieht, Goyle denken zu sehen.«
-~^
-253-254[pl]:- Zastukał do drzwi kabiny Hermiony.
-247-248[de]:Er klopfte gegen Hermines Tür.
-~^
-254-256[pl]:- Wyłaź, musimy już iść...
-[pl] - Ja... ja chyba jednak z wami nie pójdę - rozległ się piskliwy głos.
-248-251[de]:»Komm schon, wir müssen gehen -«
-[de] Eine schrille Stimme antwortete.
+260-261[pl]:ja chyba jednak z wami nie pójdę - rozległ się piskliwy głos.
+246-248[de]:Eine schrille Stimme antwortete.
 [de] »Ich - ich glaube, ich geh doch nicht mit.
 ~^
-256-261[pl]:- Idźcie beze mnie.
-[pl] - Hermiono, przecież wiemy, że Milicenta Bulstrode jest brzydka, nikt nie będzie wiedział, że to ty.
-[pl] - Nie... naprawdę... chyba nie pójdę.
+261[pl]:- Idźcie beze mnie.
+248[de]:Ihr könnt doch ohne mich gehen.«
+--
+262[pl]:- Hermiono, przecież wiemy, że Milicenta Bulstrode jest brzydka, nikt nie będzie wiedział, że to ty.
+249[de]:»Hermine, wir wissen, dass Millicent Bulstrode hässlich ist, es weiß doch keiner, dass du es bist -«
+--
+263-265[pl]:- Nie... naprawdę... chyba nie pójdę.
 [pl] Wy lećcie, tracicie tylko czas.
-[pl] Harry spojrzał na Rona w osłupieniu.
-251-253[de]:Ihr könnt doch ohne mich gehen.«
-[de] »Hermine, wir wissen, dass Millicent Bulstrode hässlich ist, es weiß doch keiner, dass du es bist -« »Nein - im Ernst - ich geh lieber nicht mit - beeilt euch, ihr beiden, ihr vertrödelt die Zeit -« Harry sah Ron verwirrt an.
+250-251[de]:»Nein - im Ernst - ich geh lieber nicht mit - beeilt euch, ihr beiden, ihr vertrödelt die Zeit -«
 ~^
-261-262[pl]:- To mi wygląda bardziej na Goyle’a - wyjąkał Ron.
-253-254[de]:jetzt siehst du eher nach Goyle aus«, sagte Ron.
-~^
-262-263[pl]:- Tak się zachowuje za każdym razem, kiedy nauczyciel zada mu jakieś pytanie.
-254-255[de]:»So guckt er immer, wenn ein Lehrer ihn was fragt.«
-~^
-263-267[pl]:- Hermiono, nic ci nie jest? - zapytał Harry przez drzwi.
-[pl] - Nie, w porządku...
+265[pl]:Harry spojrzał na Rona w osłupieniu.
+251[de]:Harry sah Ron verwirrt an.
+--
+266[pl]:- To mi wygląda bardziej na Goyle’a - wyjąkał Ron.
+252[de]:jetzt siehst du eher nach Goyle aus«, sagte Ron.
+--
+267[pl]:- Tak się zachowuje za każdym razem, kiedy nauczyciel zada mu jakieś pytanie.
+253[de]:»So guckt er immer, wenn ein Lehrer ihn was fragt.«
+--
+268[pl]:- Hermiono, nic ci nie jest? - zapytał Harry przez drzwi.
+254[de]:»Hermine, alles in Ordnung mit dir?«, rief Harry durch die Tür.
+--
+269-271[pl]:- Nie, w porządku...
 [pl] Idźcie...
-[pl] Harry spojrzał na zegarek.
-255-257[de]:»Hermine, alles in Ordnung mit dir?«, rief Harry durch die Tür.
-[de] »Ja - mir geht's gut - los, geht schon -« Harry sah auf die Uhr.
+255-256[de]:»Ja - mir geht's gut - los, geht schon -«
 ~^
-267-268[pl]:Minęło już pięć albo sześć cennych minut.
-257-258[de]:Von ihren wertvollen sechzig Minuten waren fünf schon verstrichen.
-~^
-268-277[pl]:- Spotkamy się tutaj, dobra? - powiedział i ruszyli do drzwi.
-[pl] Otworzyli je ostrożnie, sprawdzili, czy nikogo nie ma, i ruszyli korytarzem.
-[pl] - Nie machaj tak tymi łapami - mruknął Harry do Rona.
-[pl] - Co?
+271[pl]:Harry spojrzał na zegarek.
+256[de]:Harry sah auf die Uhr.
+--
+272[pl]:Minęło już pięć albo sześć cennych minut.
+257[de]:Von ihren wertvollen sechzig Minuten waren fünf schon verstrichen.
+--
+273[pl]:- Spotkamy się tutaj, dobra? - powiedział i ruszyli do drzwi.
+258[de]:»Wir treffen uns wieder hier, hörst du?«, sagte er.
+--
+274[pl]:Otworzyli je ostrożnie, sprawdzili, czy nikogo nie ma, i ruszyli korytarzem.
+259[de]:Harry und Ron öffneten vorsichtig die Tür zum Gang, prüften, ob die Luft rein war, und machten sich auf den Weg.  
+--
+275[pl]:- Nie machaj tak tymi łapami - mruknął Harry do Rona.
+260[de]:»Schwing die Arme nicht so durch die Luft«, murmelte Harry Ron zu.
+--
+276-278[pl]:- Co?
 [pl] - Crabbe trzyma je tak jakoś sztywno...
-[pl] - Może tak?
-[pl] - Tak, teraz lepiej.
+261-262[de]:»Was?« »Crabbe hält sie irgendwie steif ...«
+~^
+278[pl]:- Może tak?
+262[de]:»So vielleicht?«
+--
+279-281[pl]:- Tak, teraz lepiej.
 [pl] Zeszli po marmurowych schodach.
-[pl] Teraz musieli znaleźć jakiegoś Ślizgona, za którym mogliby pójść.
-258-264[de]:»Wir treffen uns wieder hier, hörst du?«, sagte er.
-[de] Harry und Ron öffneten vorsichtig die Tür zum Gang, prüften, ob die Luft rein war, und machten sich auf den Weg.  
-[de] »Schwing die Arme nicht so durch die Luft«, murmelte Harry Ron zu.
-[de] »Was?« »Crabbe hält sie irgendwie steif ...«
-[de] »So vielleicht?« Ja, schon besser ...« Sie stiegen die Marmortreppe hinunter.
-[de] Was sie jetzt unbedingt brauchten, war ein Slytherin, dem sie in seinen Gemeinschaftsraum folgen konnten.
+263-264[de]:Ja, schon besser ...« Sie stiegen die Marmortreppe hinunter.
 ~^
-277-278[pl]:W pobliżu nie było jednak nikogo.
-264-265[de]:Doch keiner war unterwegs.
-~^
-278-279[pl]:- Masz jakiś pomysł? - mruknął Harry.
-265-266[de]:»Hast du eine Idee?«, murmelte Harry.
-~^
-279-281[pl]:- Ślizgoni zawsze wychodzą na śniadanie stąd.
+281[pl]:Teraz musieli znaleźć jakiegoś Ślizgona, za którym mogliby pójść.
+264[de]:Was sie jetzt unbedingt brauchten, war ein Slytherin, dem sie in seinen Gemeinschaftsraum folgen konnten.
+--
+282[pl]:W pobliżu nie było jednak nikogo.
+265[de]:Doch keiner war unterwegs.
+--
+283[pl]:- Masz jakiś pomysł? - mruknął Harry.
+266[de]:»Hast du eine Idee?«, murmelte Harry.
+--
+284-286[pl]:- Ślizgoni zawsze wychodzą na śniadanie stąd.
 [pl] - Ron wskazał na wejście do lochów.
-266-267[de]:»Die Slytherins kommen zum Frühstück immer von dort«, sagte Ron und nickte zum Eingang der Kerker hinüber.
+267-268[de]:»Die Slytherins kommen zum Frühstück immer von dort«, sagte Ron und nickte zum Eingang der Kerker hinüber.
 ~^
-281-282[pl]:Zaledwie skończył, kiedy w wejściu pojawiła się dziewczyna z długimi kręconymi włosami.
-267-269[de]:Kaum hatte er den Mund zugemacht, kam auch schon ein Mädchen mit langem Lockenhaar aus der Tür.
-[de] Ron hastete auf sie zu.
+286[pl]:Zaledwie skończył, kiedy w wejściu pojawiła się dziewczyna z długimi kręconymi włosami.
+268[de]:Kaum hatte er den Mund zugemacht, kam auch schon ein Mädchen mit langem Lockenhaar aus der Tür.
+--
+287-288[pl]:- Przepraszam - powiedział Ron, podbiegając do niej - zapomnieliśmy, gdzie jest nasz pokój wspólny.
+269-271[de]:Ron hastete auf sie zu.
+[de] »Verzeihung«, sagte er, »wir haben vergessen, wie wir in unseren Gemeinschaftsraum kommen.«
 ~^
-282-285[pl]:- Przepraszam - powiedział Ron, podbiegając do niej - zapomnieliśmy, gdzie jest nasz pokój wspólny.
-[pl] - Słucham? - odrzekła wyniośle.
-[pl] - Nasz pokój wspólny?
-269-272[de]:»Verzeihung«, sagte er, »wir haben vergessen, wie wir in unseren Gemeinschaftsraum kommen.«
-[de] »Wie bitte?«, sagte das Mädchen steif.
-[de] »Unseren Gemeinschaftsraum?
-~^
-285-286[pl]:Ja jestem z Ravenclawu.
-272-273[de]:Ich bin eine Ravenclaw.«
-~^
-286-287[pl]:I odeszła, oglądając się na nich podejrzliwie.
-273-274[de]:Misstrauisch blickte sie über die Schulter und ging davon.
-~^
-287-288[pl]:Harry i Ron zeszli po kamiennych schodach, dudniąc wielkimi buciorami.
-274-275[de]:Harry und Ron rannten die steinernen Stufen hinunter in die Dunkelheit, und ihre Tritte hallten besonders laut wider, denn es waren Crabbes und Goyles Füße, die auf die Steine krachten.
-~^
-288-289[pl]:Czuli, że nie będzie tak łatwo, jak mieli nadzieję.
-275-276[de]:Sie hatten das Gefühl, es würde doch nicht so einfach werden, wie sie gehofft hatten.
-~^
-289-290[pl]:Mroczny labirynt był opustoszały.
-276-277[de]:Die labyrinthischen Gänge waren menschenleer.
-~^
-290-291[pl]:Zagłębiali się coraz bardziej w podziemia, wciąż zerkając na zegarki, żeby sprawdzić, ile im zostało czasu.
-277-278[de]:Immer weiter drangen sie hinunter in die Tiefen unter der Schule, und mit raschen Blicken auf ihre Uhren prüften sie, wie viel Zeit ihnen noch blieb.
-~^
-291-293[pl]:Po kwadransie, kiedy już zaczęła ogarniać ich rozpacz, usłyszeli przed sobą czyjeś kroki.
-[pl] - Dobra! - szepnął podniecony Ron.
-278-280[de]:Eine Viertelstunde war vergangen und schon kroch die Verzweiflung in ihnen hoch, da hörten sie plötzlich, wie sich vor ihnen etwas bewegte.
-[de] »Ha!«, sagte Ron aufgeregt.
-~^
-293-295[pl]:- Jest jeden z nich!
-[pl] Z bocznej komnaty wyszła jakaś postać.
-280-282[de]:»Da ist endlich einer von ihnen!«  
-[de] Die Gestalt kam aus einem Nebenzimmer.
-~^
-295-298[pl]:Podeszli bliżej i serca im zamarły.
-[pl] To nie był żaden Ślizgon.
+288[pl]:- Słucham? - odrzekła wyniośle.
+271[de]:»Wie bitte?«, sagte das Mädchen steif.
+--
+289[pl]:- Nasz pokój wspólny?
+272[de]:»Unseren Gemeinschaftsraum?
+--
+290[pl]:Ja jestem z Ravenclawu.
+273[de]:Ich bin eine Ravenclaw.«
+--
+291[pl]:I odeszła, oglądając się na nich podejrzliwie.
+274[de]:Misstrauisch blickte sie über die Schulter und ging davon.
+--
+292[pl]:Harry i Ron zeszli po kamiennych schodach, dudniąc wielkimi buciorami.
+275[de]:Harry und Ron rannten die steinernen Stufen hinunter in die Dunkelheit, und ihre Tritte hallten besonders laut wider, denn es waren Crabbes und Goyles Füße, die auf die Steine krachten.
+--
+293[pl]:Czuli, że nie będzie tak łatwo, jak mieli nadzieję.
+276[de]:Sie hatten das Gefühl, es würde doch nicht so einfach werden, wie sie gehofft hatten.
+--
+294[pl]:Mroczny labirynt był opustoszały.
+277[de]:Die labyrinthischen Gänge waren menschenleer.
+--
+295[pl]:Zagłębiali się coraz bardziej w podziemia, wciąż zerkając na zegarki, żeby sprawdzić, ile im zostało czasu.
+278[de]:Immer weiter drangen sie hinunter in die Tiefen unter der Schule, und mit raschen Blicken auf ihre Uhren prüften sie, wie viel Zeit ihnen noch blieb.
+--
+296[pl]:Po kwadransie, kiedy już zaczęła ogarniać ich rozpacz, usłyszeli przed sobą czyjeś kroki.
+279[de]:Eine Viertelstunde war vergangen und schon kroch die Verzweiflung in ihnen hoch, da hörten sie plötzlich, wie sich vor ihnen etwas bewegte.
+--
+297[pl]:- Dobra! - szepnął podniecony Ron.
+280[de]:»Ha!«, sagte Ron aufgeregt.
+--
+298[pl]:- Jest jeden z nich!
+281[de]:»Da ist endlich einer von ihnen!«  
+--
+299[pl]:Z bocznej komnaty wyszła jakaś postać.
+282[de]:Die Gestalt kam aus einem Nebenzimmer.
+--
+300[pl]:Podeszli bliżej i serca im zamarły.
+283[de]:Sie rannten auf sie zu, doch das Herz sank ihnen in die Hosentasche.
+--
+301-303[pl]:To nie był żaden Ślizgon.
 [pl] To był Percy.
-282-284[de]:Sie rannten auf sie zu, doch das Herz sank ihnen in die Hosentasche.
-[de] Es war kein Slytherin, es war Percy.
+284-285[de]:Es war kein Slytherin, es war Percy.
 ~^
-298-300[pl]:- Co ty tutaj robisz? - zapytał zaskoczony Ron.
-[pl] Percy zrobił obrażoną minę.
-284-286[de]:»Was machst du denn hier?«, sagte Ron überrascht.
-[de] Percy sah beleidigt aus.
+303[pl]:- Co ty tutaj robisz? - zapytał zaskoczony Ron.
+285[de]:»Was machst du denn hier?«, sagte Ron überrascht.
+--
+304[pl]:Percy zrobił obrażoną minę.
+286[de]:Percy sah beleidigt aus.
+--
+305[pl]:- Nie twój interes - odpowiedział sucho.
+287[de]:»Das«, sagte er steif, »geht dich nichts an.
+--
+306-307[pl]:- Crabbe, tak? - Jaki... och, tak - wyjąkał Ron ochrypłym głosem.
+288-290[de]:Du bist Crabbe, nicht wahr?«
+[de] »Wa... - o ja«, sagte Ron.
 ~^
-300-303[pl]:- Nie twój interes - odpowiedział sucho.
-[pl] - Crabbe, tak?
-[pl] - Jaki... och, tak - wyjąkał Ron ochrypłym głosem.
-286-288[de]:»Das«, sagte er steif, »geht dich nichts an.
-[de] Du bist Crabbe, nicht wahr?« »Wa... - o ja«, sagte Ron.
-~^
-303-304[pl]:- No to zjeżdżajcie do swoich sypialni - oświadczył Percy przemądrzałym tonem.
-288-289[de]:»Nun - schleicht euch in den Schlafsaal«, sagte Percy streng.
-~^
-304-305[pl]:- Dobrze wiecie, że ostatnio nie jest bezpiecznie włóczyć się po korytarzach.
-289-290[de]:»Zur Zeit ist es keine gute Idee, in dunklen Gängen herumzustreunen.«
-~^
-305-306[pl]:- A ty to co? - zapytał wojowniczo Ron.
-290-291[de]:»Das tust du gerade«, ermahnte ihn Ron.
-~^
-306-307[pl]:- Ja - odpowiedział Percy, wypinając pierś z odznaką - jestem prefektem.
-291-292[de]:»Ich«, sagte Percy und richtete sich auf, »ich bin Vertrauensschüler.
-~^
-307-308[pl]:Mnie nic nie zaatakuje.
-292-293[de]:Mich greift niemand an.«
-~^
-308-311[pl]:Nagle za plecami Harry’ego i Rona odbił się echem czyjś głos.
-[pl] Obejrzeli się i zobaczyli Dracona Malfoya.
+307[pl]:- No to zjeżdżajcie do swoich sypialni - oświadczył Percy przemądrzałym tonem.
+290[de]:»Nun - schleicht euch in den Schlafsaal«, sagte Percy streng.
+--
+308[pl]:- Dobrze wiecie, że ostatnio nie jest bezpiecznie włóczyć się po korytarzach.
+291[de]:»Zur Zeit ist es keine gute Idee, in dunklen Gängen herumzustreunen.«
+--
+309[pl]:- A ty to co? - zapytał wojowniczo Ron.
+292[de]:»Das tust du gerade«, ermahnte ihn Ron.
+--
+310[pl]:- Ja - odpowiedział Percy, wypinając pierś z odznaką - jestem prefektem.
+293[de]:»Ich«, sagte Percy und richtete sich auf, »ich bin Vertrauensschüler.
+--
+311[pl]:Mnie nic nie zaatakuje.
+294[de]:Mich greift niemand an.«
+--
+312[pl]:Nagle za plecami Harry’ego i Rona odbił się echem czyjś głos.
+295[de]:Plötzlich ertönte eine Stimme hinter Harry und Ron.
+--
+313-315[pl]:Obejrzeli się i zobaczyli Dracona Malfoya.
 [pl] Po raz pierwszy w życiu Harry ucieszył się na jego widok.
-293-295[de]:Plötzlich ertönte eine Stimme hinter Harry und Ron.
-[de] Draco Malfoy stolzierte auf sie zu, und zum ersten Mal in seinem Leben freute sich Harry, ihn zu sehen.
+296-297[de]:Draco Malfoy stolzierte auf sie zu, und zum ersten Mal in seinem Leben freute sich Harry, ihn zu sehen.
 ~^
-311-315[pl]:- A, tu jesteście - powiedział, patrząc na nich.
-[pl] - Nażarliście się wreszcie?
-[pl] Szukałem was, mam wam do pokazania coś naprawdę super.
-[pl] Obrzucił Percy’ego pogardliwym spojrzeniem.
-295-299[de]:»Da seid ihr ja«, raunzte er und sah sie an.
+315-316[pl]:- A, tu jesteście - powiedział, patrząc na nich.
+297-299[de]:»Da seid ihr ja«, raunzte er und sah sie an.
 [de] »Habt ihr beiden die ganze Zeit in der Großen Halle rumgefuttert?
-[de] Ich hab euch gesucht, ich muss euch was zeigen, da lacht ihr euch tot.«
-[de] Malfoy warf Percy einen vernichtenden Blick zu.
 ~^
-315-317[pl]:- A co ty tutaj robisz, Weasley? - zapytał drwiącym tonem.
-[pl] Percy zrobił obrażoną minę.
-299-301[de]:»Und was machst du eigentlich hier unten, Weasley«, höhnte er.
-[de] Percy war außer sich.
+316-318[pl]:- Nażarliście się wreszcie?
+[pl] Szukałem was, mam wam do pokazania coś naprawdę super.
+299-300[de]:Ich hab euch gesucht, ich muss euch was zeigen, da lacht ihr euch tot.«
 ~^
-317-318[pl]:- Trochę szacunku dla prefekta! - powiedział.
-301-302[de]:»Etwas mehr Respekt vor einem Vertrauensschüler, bitte!«, sagte er.
+318[pl]:Obrzucił Percy’ego pogardliwym spojrzeniem.
+300[de]:Malfoy warf Percy einen vernichtenden Blick zu.
+--
+319[pl]:- A co ty tutaj robisz, Weasley? - zapytał drwiącym tonem.
+301[de]:»Und was machst du eigentlich hier unten, Weasley«, höhnte er.
+--
+320[pl]:Percy zrobił obrażoną minę.
+302[de]:Percy war außer sich.
+--
+321[pl]:- Trochę szacunku dla prefekta! - powiedział.
+303[de]:»Etwas mehr Respekt vor einem Vertrauensschüler, bitte!«, sagte er.
+--
+322[pl]:- Nie podoba mi się twoje zachowanie!
+304[de]:»Deine Haltung gefällt mir nicht!«
+--
+323[pl]:Malfoy parsknął śmiechem i skinął na Harry’ego i Rona, żeby za nim poszli.
+305[de]:Malfoy grinste hämisch und wies Harry und Ron mit einer Handbewegung an, ihm zu folgen.
+--
+324[pl]:Harry już chciał Percy’emu powiedzieć coś na swoje usprawiedliwienie, ale w ostatniej chwili ugryzł się w język.
+306[de]:Harry hätte Percy beinahe ein entschuldigendes Wort zugerufen, fing sich jedoch gerade noch rechtzeitig.
+--
+325[pl]:Ruszyli za Malfoyem, który skręcił w boczny korytarz.
+307[de]:Er und Ron eilten Malfoy nach.
+--
+326-328[pl]:- Ten Peter Weasley... - zaczął Malfoy.
+[pl] - Percy - poprawił go automatycznie Ron.
+308-309[de]:»Dieser Peter Weasley -«, sagte Malfoy, als sie in den nächsten Durchgang eingebogen waren.  »Percy«, korrigierte ihn Ron wie von selbst. »Wie auch immer«, sagte Malfoy.
 ~^
-318-319[pl]:- Nie podoba mi się twoje zachowanie!
-302-303[de]:»Deine Haltung gefällt mir nicht!«
-~^
-319-320[pl]:Malfoy parsknął śmiechem i skinął na Harry’ego i Rona, żeby za nim poszli.
-303-304[de]:Malfoy grinste hämisch und wies Harry und Ron mit einer Handbewegung an, ihm zu folgen.
-~^
-320-322[pl]:Harry już chciał Percy’emu powiedzieć coś na swoje usprawiedliwienie, ale w ostatniej chwili ugryzł się w język.
-[pl] Ruszyli za Malfoyem, który skręcił w boczny korytarz.
-304-306[de]:Harry hätte Percy beinahe ein entschuldigendes Wort zugerufen, fing sich jedoch gerade noch rechtzeitig.
-[de] Er und Ron eilten Malfoy nach.
-~^
-322-323[pl]:- Ten Peter Weasley... - zaczął Malfoy.
-306-307[de]:»Dieser Peter Weasley -«, sagte Malfoy, als sie in den nächsten Durchgang eingebogen waren.  
-~^
-323-326[pl]:- Percy - poprawił go automatycznie Ron.
-[pl] - A niech mu tam będzie Percy.
+328-330[pl]:- A niech mu tam będzie Percy.
 [pl] Ostatnio za bardzo węszy.
-307-310[de]:»Percy«, korrigierte ihn Ron wie von selbst.
-[de] »Wie auch immer«, sagte Malfoy.
-[de] »Ich seh ihn in letzter Zeit viel herumschleichen.
+309-310[de]:»Ich seh ihn in letzter Zeit viel herumschleichen.
 ~^
-326-328[pl]:Założę się, że wiem, czego szuka.
-[pl] Myśli, że sam złapie dziedzica Slytherina.
-310-312[de]:Und ich wette, ich weiß, was er vorhat.
-[de] Er glaubt, er könnte den Erben von Slytherin ganz alleine fassen.«
-~^
-328-330[pl]:Zaśmiał się drwiąco.
-[pl] Harry i Ron wymienili spojrzenia.
-312-314[de]:Er gab ein kurzes, abfälliges Lachen von sich.
-[de] Harry und Ron tauschten aufgeregte Blicke.
-~^
-330-331[pl]:Malfoy zatrzymał się przed nagą, wilgotną ścianą.
-314-315[de]:Malfoy hielt vor einer nackten, feuchten Steinwand an.
-~^
-331-336[pl]:- Jakie jest to nowe hasło? - zapytał Harry’ego.
-[pl] - Eee... - Och, tak...
+330[pl]:Założę się, że wiem, czego szuka.
+310[de]:Und ich wette, ich weiß, was er vorhat.
+--
+331[pl]:Myśli, że sam złapie dziedzica Slytherina.
+311[de]:Er glaubt, er könnte den Erben von Slytherin ganz alleine fassen.«
+--
+332[pl]:Zaśmiał się drwiąco.
+312[de]:Er gab ein kurzes, abfälliges Lachen von sich.
+--
+333[pl]:Harry i Ron wymienili spojrzenia.
+313[de]:Harry und Ron tauschten aufgeregte Blicke.
+--
+334[pl]:Malfoy zatrzymał się przed nagą, wilgotną ścianą.
+314[de]:Malfoy hielt vor einer nackten, feuchten Steinwand an.
+--
+335[pl]:- Jakie jest to nowe hasło? - zapytał Harry’ego.
+315[de]:»Wie war noch mal das neue Passwort?«, sagte er zu Harry.
+--
+336-338[pl]:- Eee... - Och, tak...
 [pl] Czysta krew\ - zawołał Malfoy, nie zwracając na Harry’ego uwagi.
-[pl] W ścianie otworzyły się kamienne drzwi.
+316-317[de]:»Ähm -«, sagte Harry.
+~^
+338-340[pl]:W ścianie otworzyły się kamienne drzwi.
 [pl] Weszli przez nie za Malfoyem.
-315-318[de]:»Wie war noch mal das neue Passwort?«, sagte er zu Harry.
-[de] »Ähm -«, sagte Harry.
-[de] »Ach ja - Reinblüter!«, sagte Malfoy achtlos, und eine in der Wand versteckte steinerne Tür glitt auf Malfoy schritt hindurch und Harry und Ron folgten ihm.
+317-318[de]:»Ach ja - Reinblüter!«, sagte Malfoy achtlos, und eine in der Wand versteckte steinerne Tür glitt auf Malfoy schritt hindurch und Harry und Ron folgten ihm.
 ~^
-336-337[pl]:Pokój wspólny Ślizgonów był długim, nisko sklepionym lochem o kamiennych ścianach.
-318-319[de]:Der Gemeinschaftsraum der Slytherins war ein lang gezogenes unterirdisches Verlies mit rohen Steinwänden.
+340[pl]:Pokój wspólny Ślizgonów był długim, nisko sklepionym lochem o kamiennych ścianach.
+318[de]:Der Gemeinschaftsraum der Slytherins war ein lang gezogenes unterirdisches Verlies mit rohen Steinwänden.
+--
+341[pl]:Z sufitu zwieszały się na łańcuchach zielonkawe lampy.
+319[de]:Grünliche Kugellampen hingen an Ketten von der Decke.
+--
+342[pl]:Wewnątrz bogato zdobionego kominka płonął ogień, a w rzeźbionych krzesłach z poręczami siedziało kilku Ślizgonów.
+320[de]:Ein Feuer prasselte unter einem kunstvoll gemeißelten Kaminsims vor ihnen, und im Umkreis des Feuers erkannten sie die Silhouetten mehrerer Slytherins, die in hohen Lehnstühlen saßen.
+--
+343[pl]:- Poczekajcie tu - rozkazał Malfoy Harry’emu i Ronowi, wskazując im parę pustych krzeseł koło kominka.
+321[de]:»Wartet hier«, sagte Malfoy zu Harry und Ron und deutete auf ein Paar freier Stühle, die etwas entfernt vom Kamin standen.
+--
+344-345[pl]:- Zaraz to przyniosę...
 ~^
-337-338[pl]:Z sufitu zwieszały się na łańcuchach zielonkawe lampy.
-319-320[de]:Grünliche Kugellampen hingen an Ketten von der Decke.
+345-347[pl]:ojciec właśnie mi przysłał...
+[pl] Harry i Ron usiedli, usiłując sprawiać wrażenie, że czują się jak u siebie w domu, ciekawi, co im Malfoy chce pokazać.
+322-323[de]:»Ich geh und hol es - mein Vater hat es mir gerade geschickt -« Neugierig, was Malfoy ihnen zeigen würde, setzten sich Harry und Ron auf die Stühle und taten ihr Bestes, um den Eindruck zu erwecken, sie fühlten sich wie zu Hause.
 ~^
-338-339[pl]:Wewnątrz bogato zdobionego kominka płonął ogień, a w rzeźbionych krzesłach z poręczami siedziało kilku Ślizgonów.
-320-321[de]:Ein Feuer prasselte unter einem kunstvoll gemeißelten Kaminsims vor ihnen, und im Umkreis des Feuers erkannten sie die Silhouetten mehrerer Slytherins, die in hohen Lehnstühlen saßen.
+347[pl]:Wrócił minutę później, trzymając coś, co wyglądało jak wycinek z gazety.
+323[de]:Eine Minute später kehrte Malfoy mit einem Zeitungsausschnitt in der Hand zurück.
+--
+348[pl]:Podsunął to Ronowi pod nos.
+324[de]:Er hielt ihn Ron unter die Nase.
+--
+349-350[pl]:- Skonasz ze śmiechu!
 ~^
-339-340[pl]:- Poczekajcie tu - rozkazał Malfoy Harry’emu i Ronowi, wskazując im parę pustych krzeseł koło kominka.
-321-322[de]:»Wartet hier«, sagte Malfoy zu Harry und Ron und deutete auf ein Paar freier Stühle, die etwas entfernt vom Kamin standen.
-~^
-340-341[pl]:- Zaraz to przyniosę... ojciec właśnie mi przysłał...
-322-323[de]:»Ich geh und hol es - mein Vater hat es mir gerade geschickt -«
-~^
-341-342[pl]:Harry i Ron usiedli, usiłując sprawiać wrażenie, że czują się jak u siebie w domu, ciekawi, co im Malfoy chce pokazać.
-323-324[de]:Neugierig, was Malfoy ihnen zeigen würde, setzten sich Harry und Ron auf die Stühle und taten ihr Bestes, um den Eindruck zu erwecken, sie fühlten sich wie zu Hause.
-~^
-342-343[pl]:Wrócił minutę później, trzymając coś, co wyglądało jak wycinek z gazety.
-324-325[de]:Eine Minute später kehrte Malfoy mit einem Zeitungsausschnitt in der Hand zurück.
-~^
-343-346[pl]:Podsunął to Ronowi pod nos.
-[pl] - Skonasz ze śmiechu!
-[pl] Harry zobaczył, jak Ronowi rozszerzają się oczy.
-325-328[de]:Er hielt ihn Ron unter die Nase.
-[de] »Ein Lacher für dich«, sagte er.
+350-351[pl]:Harry zobaczył, jak Ronowi rozszerzają się oczy.
+325-327[de]:»Ein Lacher für dich«, sagte er.
 [de] Harry sah, wie sich Rons Augen vor Schreck weiteten.
 ~^
-346-348[pl]:Przeczytał szybko wycinek, parsknął wymuszonym śmiechem i wręczył go Harry’emu.
-[pl] Była to informacja z „Proroka Codziennego”.
-328-329[de]:Rasch las er den Zeitungsausschnitt durch, würgte ein sehr gezwungenes Lachen hervor und reichte ihn Harry.  
+351[pl]:Przeczytał szybko wycinek, parsknął wymuszonym śmiechem i wręczył go Harry’emu.
+327[de]:Rasch las er den Zeitungsausschnitt durch, würgte ein sehr gezwungenes Lachen hervor und reichte ihn Harry.  
+--
+352-353[pl]:Była to informacja z „Proroka Codziennego”.
 ~^
-348-349[pl]:DOCHODZENIE W MINISTERSTWIE MAGII Artur Weasley, kierownik Urzędu Niewłaściwego Użycia Produktów Mugoli, został dzisiaj ukarany grzywną w wysokości pięćdziesięciu galeonów za zaczarowanie mugolskiego samochodu.
-329-330[de]:Es war ein Ausschnitt aus dem Tagespropheten: Untersuchung im Zaubereiministerium Arthur Weasley, Chef des Amts für den Missbrauch von Muggelartefakten, wurde heute wegen der Verzauberung eines Muggelwagens zu einer Geldbuße von fünfzig Galleonen verurteilt.
-~^
-349-350[pl]:Pan Lucjusz Malfoy, przewodniczący rady nadzorczej Szkoły Magii i Czarodziejstwa w Hogwarcie, wezwał pana Weasleya do rezygnacji ze stanowiska.
-330-331[de]:Mr Lucius Malfoy, ein Beirat der Hogwarts-Schule für Hexerei und Zauberei, wo der verzauberte Wagen vor einigen Monaten einen Unfall verursachte, forderte Mr Weasley zum Rücktritt auf.
-~^
-350-351[pl]:„Weasley okrył hańbą ministerstwo”, powiedział pan Malfoy naszemu reporterowi.
-331-332[de]:»Weasley hat das Ministerium in Misskredit gebracht«, sagte Mr Malfoy einem unserer Reporter.
-~^
-351-353[pl]:„To oczywiste, że nie nadaje się na strażnika naszego prawa, a jego żałosna Ustawa o Ochronie Mugoli powinna być natychmiast anulowana”.
-[pl] Pan Weasley uchylił się od komentarza, a jego żona powiedziała reporterom, żeby opuścili jej dom, bo poszczuje na nich rodzinnego ghula.
-332-335[de]:»Er ist offensichtlich ungeeignet, für uns Gesetze zu entwickeln, und sein lächerliches Muggelschutzgesetz sollte sofort gestrichen werden.«
-[de] Mr Weasley war in dieser Sache nicht zu sprechen.
+353[pl]:DOCHODZENIE W MINISTERSTWIE MAGII Artur Weasley, kierownik Urzędu Niewłaściwego Użycia Produktów Mugoli, został dzisiaj ukarany grzywną w wysokości pięćdziesięciu galeonów za zaczarowanie mugolskiego samochodu.
+328[de]:Es war ein Ausschnitt aus dem Tagespropheten: Untersuchung im Zaubereiministerium Arthur Weasley, Chef des Amts für den Missbrauch von Muggelartefakten, wurde heute wegen der Verzauberung eines Muggelwagens zu einer Geldbuße von fünfzig Galleonen verurteilt.
+--
+354[pl]:Pan Lucjusz Malfoy, przewodniczący rady nadzorczej Szkoły Magii i Czarodziejstwa w Hogwarcie, wezwał pana Weasleya do rezygnacji ze stanowiska.
+329[de]:Mr Lucius Malfoy, ein Beirat der Hogwarts-Schule für Hexerei und Zauberei, wo der verzauberte Wagen vor einigen Monaten einen Unfall verursachte, forderte Mr Weasley zum Rücktritt auf.
+--
+355[pl]:„Weasley okrył hańbą ministerstwo”, powiedział pan Malfoy naszemu reporterowi.
+330[de]:»Weasley hat das Ministerium in Misskredit gebracht«, sagte Mr Malfoy einem unserer Reporter.
+--
+356[pl]:„To oczywiste, że nie nadaje się na strażnika naszego prawa, a jego żałosna Ustawa o Ochronie Mugoli powinna być natychmiast anulowana”.
+331[de]:»Er ist offensichtlich ungeeignet, für uns Gesetze zu entwickeln, und sein lächerliches Muggelschutzgesetz sollte sofort gestrichen werden.«
+--
+357-358[pl]:Pan Weasley uchylił się od komentarza, a jego żona powiedziała reporterom, żeby opuścili jej dom, bo poszczuje na nich rodzinnego ghula.
+332-334[de]:Mr Weasley war in dieser Sache nicht zu sprechen.
 [de] Allerdings wies seine Frau die Reporter an zu verschwinden, oder sie würde den Familienghul auf sie hetzen.
 ~^
-353-356[pl]:- No i co? - zapytał niecierpliwie Malfoy, kiedy Harry oddał mu wycinek.
-[pl] - Ale ubaw, co?
-[pl] - Ha, ha - mruknął Harry.
-335-337[de]:»Nun?«, sagte Malfoy ungeduldig, als Harry ihm den Ausschnitt zurückgab.
-[de] »Ist das nicht witzig?« »Haha«, sagte Harry tonlos.
+358[pl]:- No i co? - zapytał niecierpliwie Malfoy, kiedy Harry oddał mu wycinek.
+334[de]:»Nun?«, sagte Malfoy ungeduldig, als Harry ihm den Ausschnitt zurückgab.
+--
+359-360[pl]:- Ale ubaw, co? - Ha, ha - mruknął Harry.
+335-337[de]:»Ist das nicht witzig?«
+[de] »Haha«, sagte Harry tonlos.
 ~^
-356-357[pl]:- Artur Weasley tak uwielbia mugoli, że powinien przełamać swoją różdżkę i przyłączyć się do tych gnojków - powiedział Malfoy pogardliwym tonem.
-337-338[de]:»Arthur Weasley hat ein so großes Herz für die Muggel, dass er seinen Zauberstab zerbrechen und zu ihnen gehen sollte«, sagte Malfoy verächtlich.
+360[pl]:- Artur Weasley tak uwielbia mugoli, że powinien przełamać swoją różdżkę i przyłączyć się do tych gnojków - powiedział Malfoy pogardliwym tonem.
+337[de]:»Arthur Weasley hat ein so großes Herz für die Muggel, dass er seinen Zauberstab zerbrechen und zu ihnen gehen sollte«, sagte Malfoy verächtlich.
+--
+361[pl]:- Sądząc po zachowaniu Weasleyów, nigdy bym nie powiedział, że są czystej krwi.
+338[de]:»Man sollte nicht meinen, dass die Weasleys Reinblüter sind, so wie die sich aufführen.«
+--
+362[pl]:Twarz Rona - a raczej Crabbe’a - wykrzywił grymas wściekłości.
+339[de]:Rons - oder vielmehr Crabbes - Gesicht hatte sich vor Wut verzerrt.
+--
+363[pl]:- Co jest z tobą, Crabbe? - warknął Malfoy.
+340[de]:»Was ist los mit dir, Crabbe?«, fuhr ihn Malfoy an.
+--
+364[pl]:- Brzuch mnie rozbolał - odpowiedział chrapliwie Ron.
+341[de]:»Magenschmerzen«, grunzte Ron.
+--
+365[pl]:- No to idź do skrzydła szpitalnego i przykop ode mnie tym wszystkim szlamom – powiedział Malfoy, parskając śmiechem.
+342[de]:»Na dann geh hoch in den Krankenflügel und gib all diesen Schlammblütern einen Tritt von mir«, sagte Malfoy kichernd. »
+--
+366-367[pl]:- Wiecie co?
 ~^
-357-358[pl]:- Sądząc po zachowaniu Weasleyów, nigdy bym nie powiedział, że są czystej krwi.
-338-340[de]:»Man sollte nicht meinen, dass die Weasleys Reinblüter sind, so wie die sich aufführen.
+367[pl]:Dziwię się, dlaczego „Prorok Codzienny” nie donosi o tych napaściach w naszej budzie.
+343[de]:Wisst ihr, es wundert mich, dass der Tagesprophet noch nichts  über diese Angriffe gebracht hat«, fuhr er nachdenklich fort
+--
+368[pl]:Założę się, że Dumbledore próbuje wszystko zatuszować.
+344[de]:»Ich vermute, Dumbledore will alles vertuschen.
+--
+369[pl]:Jak dojdzie do nowych ataków, będzie wykończony.
+345[de]:Er wird entlassen, wenn der Spuk nicht bald aufhört.
+--
+370[pl]:Ojciec zawsze powtarza, że Dumbledore to klęska dla szkoły.
+346[de]:Vater hat schon immer gesagt, dass Dumbledore das Schlimmste ist, was dieser Schule passieren konnte.
+--
+371[pl]:Szlamy to jego pupilki.
+347[de]:Er mag Muggelstämmige.
+--
+372-373[pl]:Przyzwoity dyrektor Hogwartu nie powinien pozwolić, by plątały się tutaj takie szlamy jak ten Creevey.
+348-350[de]:Ein anständiger Schulleiter hätte nie solchen Schleim wie Creevey zugelassen.
 [de] «
 ~^
-358-359[pl]:Twarz Rona - a raczej Crabbe’a - wykrzywił grymas wściekłości.
-340-341[de]:Rons - oder vielmehr Crabbes - Gesicht hatte sich vor Wut verzerrt.
+373[pl]:Malfoy zaczął udawać, że pstryka zdjęcia i zapiszczał głosem Colina: - Potter, mogę ci zrobić zdjęcie, co?
+350[de]:Malfoy begann mit einer eingebildeten Kamera Bilder zu knipsen und ahmte Colin auf grausame, aber treffende Art nach: »Potter, kann ich ein Bild von dir haben, Potter?
+--
+374[pl]:Mógłbym dostać twój autograf?
+351[de]:Krieg ich ein Autogramm von dir?
+--
+375[pl]:A może mógłbym wylizać ci buty, co, Potter?
+352[de]:Kann ich dir die Schuhe lecken, bitte, Potter?«
+--
+376-377[pl]:Błagam...
 ~^
-359-361[pl]:- Co jest z tobą, Crabbe? - warknął Malfoy.
-[pl] - Brzuch mnie rozbolał - odpowiedział chrapliwie Ron.
-341-343[de]:»Was ist los mit dir, Crabbe?«, fuhr ihn Malfoy an.
-[de] »Magenschmerzen«, grunzte Ron.
-~^
-361-363[pl]:- No to idź do skrzydła szpitalnego i przykop ode mnie tym wszystkim szlamom – powiedział Malfoy, parskając śmiechem.
-[pl] - Wiecie co?
-343-345[de]:»Na dann geh hoch in den Krankenflügel und gib all diesen Schlammblütern einen Tritt von mir«, sagte Malfoy kichernd.
-[de] »
-~^
-363-364[pl]:Dziwię się, dlaczego „Prorok Codzienny” nie donosi o tych napaściach w naszej budzie.
-345-346[de]:Wisst ihr, es wundert mich, dass der Tagesprophet noch nichts  über diese Angriffe gebracht hat«, fuhr er nachdenklich fort
-~^
-364-365[pl]:Założę się, że Dumbledore próbuje wszystko zatuszować.
-346-347[de]:»Ich vermute, Dumbledore will alles vertuschen.
-~^
-365-366[pl]:Jak dojdzie do nowych ataków, będzie wykończony.
-347-348[de]:Er wird entlassen, wenn der Spuk nicht bald aufhört.
-~^
-366-369[pl]:Ojciec zawsze powtarza, że Dumbledore to klęska dla szkoły.
-[pl] Szlamy to jego pupilki.
-[pl] Przyzwoity dyrektor Hogwartu nie powinien pozwolić, by plątały się tutaj takie szlamy jak ten Creevey.
-348-351[de]:Vater hat schon immer gesagt, dass Dumbledore das Schlimmste ist, was dieser Schule passieren konnte.
-[de] Er mag Muggelstämmige.
-[de] Ein anständiger Schulleiter hätte nie solchen Schleim wie Creevey zugelassen.«
-~^
-369-370[pl]:Malfoy zaczął udawać, że pstryka zdjęcia i zapiszczał głosem Colina: - Potter, mogę ci zrobić zdjęcie, co?
-351-352[de]:Malfoy begann mit einer eingebildeten Kamera Bilder zu knipsen und ahmte Colin auf grausame, aber treffende Art nach: »Potter, kann ich ein Bild von dir haben, Potter?
-~^
-370-371[pl]:Mógłbym dostać twój autograf?
-352-353[de]:Krieg ich ein Autogramm von dir?
-~^
-371-373[pl]:A może mógłbym wylizać ci buty, co, Potter?
-[pl] Błagam...
-353-354[de]:Kann ich dir die Schuhe lecken, bitte, Potter?«
-~^
-373-375[pl]:Opuścił ręce i spojrzał na Harry’ego i Rona.
-[pl] - Co jest z wami, chłopaki?
-354-356[de]:Er ließ die Hände sinken und sah Harry und Ron an.
-[de] »Was ist eigentlich los mit euch beiden?«
-~^
-375-376[pl]:Harry i Ron zmusili się do mocno spóźnionego śmiechu, ale Malfoyowi najwyraźniej to wystarczyło.
-356-357[de]:Viel zu spät zwangen sich Harry und Ron zum Lachen, doch Malfoy schien zufrieden damit.
-~^
-376-377[pl]:Prawdopodobnie Crabbe i Goyle zawsze potrzebowali trochę czasu, aby zareagować.
-357-358[de]:Vielleicht waren Crabbe und Goyle immer etwas schwer von Begriff.
-~^
-377-378[pl]:- Święty Potter, przyjaciel szlam - wycedził Malfoy.
-358-359[de]:»Der heilige Potter, Freund der Schlammblüter«, sagte Malfoy langsam.
-~^
-378-379[pl]:- Nie ma za grosz instynktu prawdziwego czarodzieja, bo gdyby miał, to by nie chodził z tą porąbaną szlamą Granger.
-359-360[de]:»Noch so einer ohne das anständige Zaubererempfinden, oder er würde nicht mit dieser hochnäsigen Schlammblüterin Granger herumlaufen.
-~^
-379-380[pl]:A ludzie myślą, że to on jest dziedzicem Slytherina!
-360-361[de]:Und die Leute halten ihn auch noch für den Erben Slytherins!«
-~^
-380-383[pl]:Harry i Ron czekali, wstrzymując oddech.
-[pl] Malfoy na pewno zaraz im powie, że to on jest prawdziwym dziedzicem...
+377[pl]:Opuścił ręce i spojrzał na Harry’ego i Rona.
+353[de]:Er ließ die Hände sinken und sah Harry und Ron an.
+--
+378[pl]:- Co jest z wami, chłopaki?
+354[de]:»Was ist eigentlich los mit euch beiden?«
+--
+379[pl]:Harry i Ron zmusili się do mocno spóźnionego śmiechu, ale Malfoyowi najwyraźniej to wystarczyło.
+355[de]:Viel zu spät zwangen sich Harry und Ron zum Lachen, doch Malfoy schien zufrieden damit.
+--
+380[pl]:Prawdopodobnie Crabbe i Goyle zawsze potrzebowali trochę czasu, aby zareagować.
+356[de]:Vielleicht waren Crabbe und Goyle immer etwas schwer von Begriff.
+--
+381[pl]:- Święty Potter, przyjaciel szlam - wycedził Malfoy.
+357[de]:»Der heilige Potter, Freund der Schlammblüter«, sagte Malfoy langsam.
+--
+382[pl]:- Nie ma za grosz instynktu prawdziwego czarodzieja, bo gdyby miał, to by nie chodził z tą porąbaną szlamą Granger.
+358[de]:»Noch so einer ohne das anständige Zaubererempfinden, oder er würde nicht mit dieser hochnäsigen Schlammblüterin Granger herumlaufen.
+--
+383[pl]:A ludzie myślą, że to on jest dziedzicem Slytherina!
+359[de]:Und die Leute halten ihn auch noch für den Erben Slytherins!«
+--
+384[pl]:Harry i Ron czekali, wstrzymując oddech.
+360[de]:Harry und Ron warteten mit angehaltenem Atem:
+--
+385-387[pl]:Malfoy na pewno zaraz im powie, że to on jest prawdziwym dziedzicem...
 [pl] - Bardzo bym chciał wiedzieć, kto nim jest - powiedział Malfoy ze złością.
-361-363[de]:Harry und Ron warteten mit angehaltenem Atem:
-[de] Gewiss würde Malfoy ihnen in ein paar Sekunden sagen, er selbst sei es - doch dann »Wenn ich nur wüsste, wer es ist«, sagte Malfoy gereizt.
+361-362[de]:Gewiss würde Malfoy ihnen in ein paar Sekunden sagen, er selbst sei es - doch dann »Wenn ich nur wüsste, wer es ist«, sagte Malfoy gereizt.
 ~^
-383-384[pl]:- Mógłbym im pomóc.
-363-364[de]:»Ich könnte ihm helfen.«
-~^
-384-388[pl]:Ronowi opadła szczęka, tak że twarz Crabbe’a wyglądała jeszcze bardziej głupkowato niż zazwyczaj.
-[pl] Na szczęście Malfoy niczego nie zauważył, a Harry wypalił bez zastanowienia: - Przecież musisz podejrzewać, kto się za tym wszystkim kryje...
+387[pl]:- Mógłbym im pomóc.
+362[de]:»Ich könnte ihm helfen.«
+--
+388[pl]:Ronowi opadła szczęka, tak że twarz Crabbe’a wyglądała jeszcze bardziej głupkowato niż zazwyczaj.
+363[de]:Ron klappte der Unterkiefer herunter, so dass Crabbes Gesicht noch dümmlicher aussah als üblich.
+--
+389-391[pl]:Na szczęście Malfoy niczego nie zauważył, a Harry wypalił bez zastanowienia: - Przecież musisz podejrzewać, kto się za tym wszystkim kryje...
 [pl] - Wiesz dobrze, Goyle, że nie mam pojęcia.
-[pl] Ile razy mam ci to powtarzać? - warknął Malfoy.
-364-366[de]:Ron klappte der Unterkiefer herunter, so dass Crabbes Gesicht noch dümmlicher aussah als üblich.
-[de] Glücklicherweise bemerkte Malfoy nichts, und Harry, der schnell überlegte, sagte: »Du musst doch irgendeine Vermutung haben, wer hinter alldem steckt ...«  »Du weißt, ich hab keine Ahnung, Goyle, wie oft soll ich dir das noch sagen?«, fuhr ihn Malfoy an.»Und
+364-365[de]:Glücklicherweise bemerkte Malfoy nichts, und Harry, der schnell überlegte, sagte: »Du musst doch irgendeine Vermutung haben, wer hinter alldem steckt ...«  »Du weißt, ich hab keine Ahnung, Goyle, wie oft soll ich dir das noch sagen?«, fuhr ihn Malfoy an.»Und
 ~^
-388-389[pl]:- A ojciec nie powiedział mi nic o tym ostatnim otwarciu Komnaty.
-366-367[de]:Vater will mir nichts über das letzte Mal erzählen, als die Kammer geöffnet wurde.
+391-392[pl]:Ile razy mam ci to powtarzać? - warknął Malfoy.
 ~^
-389-391[pl]:Tak, to było pięćdziesiąt lat temu, nie jego czasy, ale doskonale wie, co się wtedy wydarzyło.
+392[pl]:- A ojciec nie powiedział mi nic o tym ostatnim otwarciu Komnaty.
+365[de]:Vater will mir nichts über das letzte Mal erzählen, als die Kammer geöffnet wurde.
+--
+393-395[pl]:Tak, to było pięćdziesiąt lat temu, nie jego czasy, ale doskonale wie, co się wtedy wydarzyło.
 [pl] Zawsze powtarza, że byłoby podejrzane, gdybym wiedział za dużo.
-367-368[de]:Natürlich, das war vor fünfzig Jahren, also vor seiner Zeit, aber er weiß alles darüber, und er Sagt, es wurde alles unter der Decke gehalten, und wenn ich zu viel darüber wüsste, würde das nur Verdacht erregen.
+366-367[de]:Natürlich, das war vor fünfzig Jahren, also vor seiner Zeit, aber er weiß alles darüber, und er Sagt, es wurde alles unter der Decke gehalten, und wenn ich zu viel darüber wüsste, würde das nur Verdacht erregen.
 ~^
-391-393[pl]:Ale wiem jedno: ostatnim razem, kiedy Komnata Tajemnic została otwarta, musiała zginąć jakaś szlama.
-[pl] I dlatego mogę się założyć, że i tym razem prędzej czy później stanie się to samo...
-368-369[de]:Aber eins weiß ich - das letzte Mal, als die Kammer des Schreckens geöffnet wurde, ist ein Schlammblüter gestorben.
-~^
-393-394[pl]:Mam nadzieję, że to będzie Granger.
-369-370[de]:Also wette ich, dass es nur eine Frage der Zeit ist, bis einer von ihnen diesmal umgebracht wird ... Ich hoffe, es ist die Granger«, sagte er genüßlich.
-~^
-394-395[pl]:Ron zaciskał wielkie pięści Crabbe’a.
-370-371[de]:Ron ballte Crabbes gigantische Faust zusammen.
-~^
-395-397[pl]:Gdyby rąbnął Malfoya, mogłoby to pokrzyżować ich plany, więc Harry rzucił mu ostrzegawcze spojrzenie i zapytał: - A złapano tego, kto otworzył Komnatę?
-[pl] - No pewnie...
-371-372[de]:Harry, der dachte, es wäre doch etwas verräterisch, wenn Ron Malfoy einen Faustschlag versetzen würde, warf ihm einen warnenden Blick zu und sagte: »Weißt du, ob derjenige, der die Kammer das letzte Mal geöffnet hat, erwischt wurde?«
-~^
-397-398[pl]:Nie wiem, kto to był, ale go wywalono ze szkoły - odpowiedział Malfoy.
-372-373[de]:»Oja ... wer immer es war, er wurde aus der Schule verbannt«, sagte Malfoy.
-~^
-398-400[pl]:- Pewnie nadal jest w Azkabanie.
-[pl] - W Azkabanie? - powtórzył Harry.
-373-376[de]:»Sitzt wahrscheinlich immer noch in Askaban.«
-[de] »Askaban?«, sagte Harry verdutzt.
-[de] »Askaban.
-~^
-400-401[pl]:- W Azkabanie, Goyle... w więzieniu dla czarodziejów - powiedział Malfoy, patrząc na niego z politowaniem.
-376-377[de]:- das Zauberergefängnis, Goyle«, sagte Malfoy und sah ihn ungläubig an.
-~^
-401-402[pl]:- Wiesz co, gdybyś jeszcze trochę wolniej myślał, to zacząłbyś się cofać.
-377-378[de]:»Ehrlich, wenn du noch langsamer wärst, würdest du rückwärts gehen.«
-~^
-402-403[pl]:Uniósł się niespokojnie w krześle i dodał: - Ojciec wciąż mi mówi, żebym siedział cicho i pozwolił działać dziedzicowi Slytherina.
-378-379[de]:Er rutschte unruhig auf seinem Stuhl herum und sagte: »Vater sagt, ich solle mich zurückhalten und den Erben von Slytherin machen lassen.
-~^
-403-405[pl]:Mówi, że trzeba oczyścić szkołę z tego całego szlamu, ale żebym się do tego nie mieszał.
-[pl] Ma swoje kłopoty.
-379-381[de]:Die Schule müsse von allen schmutzigen Schlammblütern gereinigt werden, doch ich soll mich nicht einmischen.
-[de] Natürlich hat er im Augenblick viel am Hals.
-~^
-405-406[pl]:Wiecie, że Ministerstwo Magii zrobiło u niego rewizję?
-381-382[de]:Wisst ihr, dass das Zaubereiministerium letzte Woche unseren Landsitz durchsucht hat?«
-~^
-406-409[pl]:Harry starał się za wszelką cenę przywołać zainteresowanie na głupkowatą twarz Goyle’a.
-[pl] - Taak... - rzekł Malfoy.
+395[pl]:Ale wiem jedno: ostatnim razem, kiedy Komnata Tajemnic została otwarta, musiała zginąć jakaś szlama.
+367[de]:Aber eins weiß ich - das letzte Mal, als die Kammer des Schreckens geöffnet wurde, ist ein Schlammblüter gestorben.
+--
+396[pl]:I dlatego mogę się założyć, że i tym razem prędzej czy później stanie się to samo...
+368[de]:Also wette ich, dass es nur eine Frage der Zeit ist, bis einer von ihnen diesmal umgebracht wird ...
+--
+397[pl]:Mam nadzieję, że to będzie Granger.
+369[de]:Ich hoffe, es ist die Granger«, sagte er genüßlich.
+--
+398[pl]:Ron zaciskał wielkie pięści Crabbe’a.
+370[de]:Ron ballte Crabbes gigantische Faust zusammen.
+--
+399[pl]:Gdyby rąbnął Malfoya, mogłoby to pokrzyżować ich plany, więc Harry rzucił mu ostrzegawcze spojrzenie i zapytał: - A złapano tego, kto otworzył Komnatę?
+371[de]:Harry, der dachte, es wäre doch etwas verräterisch, wenn Ron Malfoy einen Faustschlag versetzen würde, warf ihm einen warnenden Blick zu und sagte: »Weißt du, ob derjenige, der die Kammer das letzte Mal geöffnet hat, erwischt wurde?«
+--
+400[pl]:- No pewnie... Nie wiem, kto to był, ale go wywalono ze szkoły - odpowiedział Malfoy.
+372[de]:»Oja ... wer immer es war, er wurde aus der Schule verbannt«, sagte Malfoy.
+--
+401[pl]:- Pewnie nadal jest w Azkabanie.
+373[de]:»Sitzt wahrscheinlich immer noch in Askaban.«
+--
+402[pl]:- W Azkabanie? - powtórzył Harry.
+374[de]:»Askaban?«, sagte Harry verdutzt.
+--
+403[pl]:- W Azkabanie, Goyle... w więzieniu dla czarodziejów - powiedział Malfoy, patrząc na niego z politowaniem.
+375[de]:»Askaban. - das Zauberergefängnis, Goyle«, sagte Malfoy und sah ihn ungläubig an.
+--
+404[pl]:- Wiesz co, gdybyś jeszcze trochę wolniej myślał, to zacząłbyś się cofać.
+376[de]:»Ehrlich, wenn du noch langsamer wärst, würdest du rückwärts gehen.«
+--
+405[pl]:Uniósł się niespokojnie w krześle i dodał: - Ojciec wciąż mi mówi, żebym siedział cicho i pozwolił działać dziedzicowi Slytherina.
+377[de]:Er rutschte unruhig auf seinem Stuhl herum und sagte: »Vater sagt, ich solle mich zurückhalten und den Erben von Slytherin machen lassen.
+--
+406[pl]:Mówi, że trzeba oczyścić szkołę z tego całego szlamu, ale żebym się do tego nie mieszał.
+378[de]:Die Schule müsse von allen schmutzigen Schlammblütern gereinigt werden, doch ich soll mich nicht einmischen.
+--
+407[pl]:Ma swoje kłopoty.
+379[de]:Natürlich hat er im Augenblick viel am Hals.
+--
+408[pl]:Wiecie, że Ministerstwo Magii zrobiło u niego rewizję?
+380[de]:Wisst ihr, dass das Zaubereiministerium letzte Woche unseren Landsitz durchsucht hat?«
+--
+409[pl]:Harry starał się za wszelką cenę przywołać zainteresowanie na głupkowatą twarz Goyle’a.
+381[de]:Harry versuchte Goyles dumpfes Gesicht zu einem besorgten Blick zu zwingen.  
+--
+410-412[pl]:- Taak... - rzekł Malfoy.
 [pl] - Wiele im się nie udało znaleźć.
-382-384[de]:Harry versuchte Goyles dumpfes Gesicht zu einem besorgten Blick zu zwingen.  
-[de] »Tja ...«, sagte Malfoy, »glücklicherweise haben sie nicht viel gefunden.
+382-383[de]:»Tja ...«, sagte Malfoy, »glücklicherweise haben sie nicht viel gefunden.
 ~^
-409-410[pl]:Mój stary ma bardzo cenne czarnoksięskie przedmioty.
-384-385[de]:Vater hat ein paar sehr wertvolle Sachen für schwarze Magie.
+412[pl]:Mój stary ma bardzo cenne czarnoksięskie przedmioty.
+383[de]:Vater hat ein paar sehr wertvolle Sachen für schwarze Magie.
+--
+413[pl]:Ale, na szczęście, mamy własną tajną komnatę pod salonem...
+384[de]:Aber zum Glück haben wir unsere eigene Geheimkammer unter dem Fußboden des Salons »Ho!«, sagte Ron.
+--
+414-415[pl]:- Ach! - krzyknął Ron.
 ~^
-410-412[pl]:Ale, na szczęście, mamy własną tajną komnatę pod salonem...
-[pl] - Ach! - krzyknął Ron.
-385-386[de]:Aber zum Glück haben wir unsere eigene Geheimkammer unter dem Fußboden des Salons »Ho!«, sagte Ron.
-~^
-412-415[pl]:Malfoy spojrzał na niego.
-[pl] To samo zrobił Harry.
+415[pl]:Malfoy spojrzał na niego.
+385[de]:Malfoy sah ihn an.
+--
+416-418[pl]:To samo zrobił Harry.
 [pl] Ron zaczerwienił się.
-386-389[de]:Malfoy sah ihn an.
-[de] Und Harry ebenfalls.
-[de] Ron wurde rot.
+386-387[de]:Und Harry ebenfalls. Ron wurde rot.
 ~^
-415-419[pl]:Czerwone zrobiły mu się nawet włosy.
-[pl] Nos powoli mu się wydłużał - mijał okres działania eliksiru.
+418[pl]:Czerwone zrobiły mu się nawet włosy.
+387[de]:Selbst sein Haar wurde rot.
+--
+419-421[pl]:Nos powoli mu się wydłużał - mijał okres działania eliksiru.
 [pl] Ron zamieniał się z powrotem w Rona, a po przerażonej minie, jaką zrobił, patrząc na Harry’ego, Harry poznał, że i on wraca do swojej własnej postaci.
-[pl] Obaj zerwali się na nogi.
-389-391[de]:Selbst sein Haar wurde rot.
-[de] Auch seine Nase wurde fast unmerklich länger - ihre Zeit war um, Ron verwandelte sich wieder in sich selbst, und nach dem entsetzten Blick, den er Harry zuwarf, geschah dies auch mit ihm.
+388-389[de]:Auch seine Nase wurde fast unmerklich länger - ihre Zeit war um, Ron verwandelte sich wieder in sich selbst, und nach dem entsetzten Blick, den er Harry zuwarf, geschah dies auch mit ihm.
 ~^
-419-420[pl]:- Nie wytrzymam, muszę łyknąć jakieś prochy albo inne świństwo! - krzyknął Ron i obaj przebiegli pokój wspólny Ślizgonów, rzucili się na kamienną ścianę i wypadli na korytarz, mając rozpaczliwą nadzieję, że Malfoy niczego nie zauważył.
-391-392[de]:Beide sprangen auf, »Arznei für meinen Magen«, stöhnte Ron, und ohne noch ein Wort zu sagen, rannten sie durch den Gemeinschaftsraum der Slytherins, stürzten sich auf die feuchte Wand und spurteten den Gang entlang, in der Hoffnung, Malfoy habe nichts bemerkt.
+421-422[pl]:Obaj zerwali się na nogi.
 ~^
-420-421[pl]:Harry poczuł, że stopy ślizgają mu się w olbrzymich butach Goyle’a, a luźna szata opada mu z ramion.
-392-393[de]:Harrys Füße begannen in Goyles riesigen Schuhen zu rutschen und weil er schrumpfte, musste er seinen Umhang hochraffen.
-~^
-421-423[pl]:Wbiegli po schodach do ciemnej sali wejściowej i usłyszeli łomotanie w drzwi komórki, w której zamknęli Crabbe’a i Goyle’a.
-[pl] Zostawili buty pod drzwiami i pomknęli w skarpetkach do toalety Jęczącej Marty.
-393-395[de]:Sie rasten die Treppe hoch in die dunkle Eingangshalle; nicht zu überhören war das dumpfe Pochen aus dem Schrank, in den sie Crabbe und Goyle eingeschlossen hatten.
-[de] Sie ließen die Schuhe vor der Schranktür zurück und hasteten in Socken die marmorne Treppe zum Klo der Maulenden Myrte hoch.
-~^
-423-424[pl]:- No, ale nie była to całkowita strata czasu - wydyszał Ron, zamykając drzwi toalety.
-395-396[de]:»Na ja, es war nicht alles Zeitverschwendung«, keuchte Ron und schloss die Klotür hinter sich.
-~^
-424-425[pl]:- Tak, wiem, że nie odkryliśmy, kto się kryje za tymi napaściami, ale jutro napiszę do taty, żeby zbadał, co Malfoy ukrywa pod podłogą salonu.
-396-397[de]:»Ich weiß, wir haben immer noch nicht rausgefunden, wer für die Angriffe verantwortlich ist, aber morgen schreibe ich Dad, er soll unter Malfoys Salon nachschauen.«
-~^
-425-426[pl]:Harry sprawdził, jak wygląda, w popękanym lustrze.
-397-398[de]:Harry prüfte sein Gesicht in dem zerbrochenen Spiegel.
-~^
-426-427[pl]:Znowu był sobą.
-398-399[de]:Er war wieder er selbst.
-~^
-427-430[pl]:Założył okulary, a Ron zabębnił w drzwi kabiny Hermiony.
-[pl] - Hermiono, wyłaź, mamy ci kupę do opowiadania...
+422[pl]:- Nie wytrzymam, muszę łyknąć jakieś prochy albo inne świństwo! - krzyknął Ron i obaj przebiegli pokój wspólny Ślizgonów, rzucili się na kamienną ścianę i wypadli na korytarz, mając rozpaczliwą nadzieję, że Malfoy niczego nie zauważył.
+389[de]:Beide sprangen auf, »Arznei für meinen Magen«, stöhnte Ron, und ohne noch ein Wort zu sagen, rannten sie durch den Gemeinschaftsraum der Slytherins, stürzten sich auf die feuchte Wand und spurteten den Gang entlang, in der Hoffnung, Malfoy habe nichts bemerkt.
+--
+423[pl]:Harry poczuł, że stopy ślizgają mu się w olbrzymich butach Goyle’a, a luźna szata opada mu z ramion.
+390[de]:Harrys Füße begannen in Goyles riesigen Schuhen zu rutschen und weil er schrumpfte, musste er seinen Umhang hochraffen.
+--
+424[pl]:Wbiegli po schodach do ciemnej sali wejściowej i usłyszeli łomotanie w drzwi komórki, w której zamknęli Crabbe’a i Goyle’a.
+391[de]:Sie rasten die Treppe hoch in die dunkle Eingangshalle; nicht zu überhören war das dumpfe Pochen aus dem Schrank, in den sie Crabbe und Goyle eingeschlossen hatten.
+--
+425[pl]:Zostawili buty pod drzwiami i pomknęli w skarpetkach do toalety Jęczącej Marty.
+392[de]:Sie ließen die Schuhe vor der Schranktür zurück und hasteten in Socken die marmorne Treppe zum Klo der Maulenden Myrte hoch.
+--
+426[pl]:- No, ale nie była to całkowita strata czasu - wydyszał Ron, zamykając drzwi toalety.
+393[de]:»Na ja, es war nicht alles Zeitverschwendung«, keuchte Ron und schloss die Klotür hinter sich.
+--
+427[pl]:- Tak, wiem, że nie odkryliśmy, kto się kryje za tymi napaściami, ale jutro napiszę do taty, żeby zbadał, co Malfoy ukrywa pod podłogą salonu.
+394[de]:»Ich weiß, wir haben immer noch nicht rausgefunden, wer für die Angriffe verantwortlich ist, aber morgen schreibe ich Dad, er soll unter Malfoys Salon nachschauen.«
+--
+428[pl]:Harry sprawdził, jak wygląda, w popękanym lustrze.
+395[de]:Harry prüfte sein Gesicht in dem zerbrochenen Spiegel.
+--
+429[pl]:Znowu był sobą.
+396[de]:Er war wieder er selbst.
+--
+430[pl]:Założył okulary, a Ron zabębnił w drzwi kabiny Hermiony.
+397[de]:Er setzte seine Brille auf und Ron hämmerte gegen Hermines Kabine.
+--
+431-433[pl]:- Hermiono, wyłaź, mamy ci kupę do opowiadania...
 [pl] - Zostawcie mnie! - zapiszczała Hermiona.
-399-401[de]:Er setzte seine Brille auf und Ron hämmerte gegen Hermines Kabine.
-[de] »Hermine, komm raus, wir haben dir 'ne Menge zu erzählen -«  »Haut ab!«, quiekte Hermine.
+398-399[de]:»Hermine, komm raus, wir haben dir 'ne Menge zu erzählen -«  »Haut ab!«, quiekte Hermine.
 ~^
-430-434[pl]:Harry i Ron spojrzeli po sobie.
-[pl] - O co ci chodzi? - zapytał Ron.
-[pl] - Przecież musisz już wracać do siebie, my obaj...
-[pl] Przez drzwi ostatniej kabiny przepłynęła nagle postać Jęczącej Marty.
-401-405[de]:Harry und Ron sahen sich an.
-[de] »Was ist los mit dir?«, fragte Ron.
-[de] »Du musst doch inzwischen wieder du selbst sein, wie wir -«
-[de] Doch plötzlich glitt die Maulende Myrte durch die Kabinentür.
+433[pl]:Harry i Ron spojrzeli po sobie.
+399[de]:Harry und Ron sahen sich an.
+--
+434[pl]:- O co ci chodzi? - zapytał Ron.
+400[de]:»Was ist los mit dir?«, fragte Ron.
+--
+435[pl]:- Przecież musisz już wracać do siebie, my obaj...
+401[de]:»Du musst doch inzwischen wieder du selbst sein, wie wir -«
+--
+436[pl]:Przez drzwi ostatniej kabiny przepłynęła nagle postać Jęczącej Marty.
+402[de]:Doch plötzlich glitt die Maulende Myrte durch die Kabinentür.
+--
+437[pl]:Harry jeszcze nigdy nie widział jej tak uradowanej.
+403[de]:Harry hatte sie nie so glücklich gesehen.
+--
+438-439[pl]:- Ooooooch!
 ~^
-434-436[pl]:Harry jeszcze nigdy nie widział jej tak uradowanej.
-[pl] - Ooooooch!
-405-406[de]:Harry hatte sie nie so glücklich gesehen.
-~^
-436-437[pl]:Poczekajcie, aż sami zobaczycie - powiedziała.
-406-407[de]:»Ooooooh, wartet, bis ihr sie seht«, sagte sie.
-~^
-437-438[pl]:- To jest straszne!
-407-408[de]:»Es ist schrecklich -«
-~^
-438-440[pl]:Usłyszeli szczęk zamka i pojawiła się Hermiona.
+439[pl]:Poczekajcie, aż sami zobaczycie - powiedziała.
+404[de]:»Ooooooh, wartet, bis ihr sie seht«, sagte sie.
+--
+440[pl]:- To jest straszne!
+405[de]:»Es ist schrecklich -«
+--
+441-443[pl]:Usłyszeli szczęk zamka i pojawiła się Hermiona.
 [pl] Łkała głośno i miała szatę zarzuconą na głowę.
-408-409[de]:Sie hörten den Riegel zurückgleiten und heraus kam Hermine, den Umhang über den Kopf gezogen und schluchzend.
+406-407[de]:Sie hörten den Riegel zurückgleiten und heraus kam Hermine, den Umhang über den Kopf gezogen und schluchzend.
 ~^
-440-441[pl]:- Co jest? - zapytał niepewnie Ron.
-409-410[de]:»Was ist los?«, fragte Ron wieder.
-~^
-441-444[pl]:- Wciąż masz nos Milicenty?
-[pl] Hermiona pozwoliła, by szata opadła.
+443[pl]:- Co jest? - zapytał niepewnie Ron.
+407[de]:»Was ist los?«, fragte Ron wieder.
+--
+444[pl]:- Wciąż masz nos Milicenty?
+408[de]:»Hast immer noch Millicents Nase oder so was?«
+--
+445-447[pl]:Hermiona pozwoliła, by szata opadła.
 [pl] Ron cofnął się gwałtownie.
-410-412[de]:»Hast immer noch Millicents Nase oder so was?«
-[de] Hermine ließ den Umhang fallen und Ron zuckte so schnell zurück, dass er gegen das Waschbecken stieß.
+409-410[de]:Hermine ließ den Umhang fallen und Ron zuckte so schnell zurück, dass er gegen das Waschbecken stieß.
 ~^
-444-445[pl]:Jej twarz pokrywało czarne futerko.
-412-413[de]:Ihr Gesicht war mit schwarzem Fell überzogen.
+447[pl]:Jej twarz pokrywało czarne futerko.
+410[de]:Ihr Gesicht war mit schwarzem Fell überzogen.
+--
+448[pl]:Miała żółte oczy, a spomiędzy włosów na głowie wystawały ostro zakończone uszy.
+411[de]:Ihre Augen waren gelb, und lange spitze Ohren ragten aus ihrem Haar.
+--
+449[pl]:- To był... włos k-kota! - zawyła.
+412[de]:»Es war ein K-Katzenhaar!«, heulte sie.
+--
+450-451[pl]:- M-milicenta Bulstrode m-musi mieć kota!
+413-415[de]:»M-Millicent Bulstrode muss
+[de] eine Katze haben!
 ~^
-445-447[pl]:Miała żółte oczy, a spomiędzy włosów na głowie wystawały ostro zakończone uszy.
-[pl] - To był... włos k-kota! - zawyła.
-413-415[de]:Ihre Augen waren gelb, und lange spitze Ohren ragten aus ihrem Haar.
-[de] »Es war ein K-Katzenhaar!«, heulte sie.
+451[pl]:A t-tego eliksiru nie używa się do t-transmutacji zwierząt!
+415[de]:Und der Trank darf nicht für Verwandlungen in Tiere gebraucht werden!«
+--
+452[pl]:- Uau! - wykrzyknął Ron.
+416[de]:»Uh - oh«, sagte Ron.
+--
+453[pl]:- Ale się będą wyśmiewać z takiej szkarady - cieszyła się Marta.
+417[de]:»Da werden sie dich ganz fürchterlich triezen«, sagte Myrte glücklich.
+--
+454[pl]:- Hermiono, uspokój się - powiedział szybko Harry.
+418[de]:»Ist schon gut, Hermine«, sagte Harry rasch.
+--
+455-457[pl]:- Zaraz cię zaprowadzimy do skrzydła szpitalnego.
+[pl] Pani Pomfrey nigdy nie zadaje wielu pytań...
+419-420[de]:»Wir bringen dich hoch in den Krankenflügel, Madam Pomfrey stellt nie zu viele Fragen ...«
 ~^
-447-448[pl]:- M-milicenta Bulstrode m-musi mieć kota!
-415-416[de]:»M-Millicent Bulstrode muss eine Katze haben!
-~^
-448-450[pl]:A t-tego eliksiru nie używa się do t-transmutacji zwierząt!
-[pl] - Uau! - wykrzyknął Ron.
-416-418[de]:Und der Trank darf nicht für Verwandlungen in Tiere gebraucht werden!«
-[de] »Uh - oh«, sagte Ron.
-~^
-450-451[pl]:- Ale się będą wyśmiewać z takiej szkarady - cieszyła się Marta.
-418-419[de]:»Da werden sie dich ganz fürchterlich triezen«, sagte Myrte glücklich.
-~^
-451-453[pl]:- Hermiono, uspokój się - powiedział szybko Harry.
-[pl] - Zaraz cię zaprowadzimy do skrzydła szpitalnego.
-419-420[de]:»Ist schon gut, Hermine«, sagte Harry rasch.
-~^
-453-454[pl]:Pani Pomfrey nigdy nie zadaje wielu pytań...
-420-421[de]:»Wir bringen dich hoch in den Krankenflügel, Madam Pomfrey stellt nie zu viele Fragen ...«
-~^
-454-457[pl]:Długo trwało, zanim zdołali nakłonić Hermionę, by opuściła łazienkę.
-[pl] Jęcząca Marta poszybowała za nimi, zanosząc się śmiechem.
-[pl] - Poczekajcie, aż wszyscy zobaczą, że ona ma ogon!
-
-421-424[de]:Es dauerte lange, bis sie Hermine dazu überredet hatten, hinauszugehen.
-[de] Die Maulende Myrte machte ihnen mit schallendem Gelächter Beine.
-[de] »Wart nur, bis alle rausfinden, dass du einen Schwanz hast!«
-
+457[pl]:Długo trwało, zanim zdołali nakłonić Hermionę, by opuściła łazienkę.
+420[de]:Es dauerte lange, bis sie Hermine dazu überredet hatten, hinauszugehen.
+--
+458[pl]:Jęcząca Marta poszybowała za nimi, zanosząc się śmiechem.
+421[de]:Die Maulende Myrte machte ihnen mit schallendem Gelächter Beine.
+--
+459[pl]:- Poczekajcie, aż wszyscy zobaczą, że ona ma ogon!
+422[de]:»Wart nur, bis alle rausfinden, dass du einen Schwanz hast!«
+--
